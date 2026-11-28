@@ -286,9 +286,9 @@
       id: DeSYUMlGKY-
       mediaId: '17919312918451910'
       published: 2026-10-09-20-35-27
-      updated: 2026-11-21-18-21-37
+      updated: 2026-11-28-21-56-07
       followers: 3374
-      likes: 197
+      likes: 198
       comments: !c |-
         G9gAYIzEOEbyIpQ30tHNgAM67cGiZVvj/92cFOgSyRIPqNToILLliQbGX0FhWWiZJVo3mm4MQzWf
         oUHhfx/35266sdq1px+6mhDerX/s1Rzfqp4BFwU4nayrFFf9/Mdswbis4B8on1YdqYdEgIDzSwmh
@@ -12026,6 +12026,23 @@
       comments: !c |-
         ix2AkpPLQnmGh/dAAACwc2Npb24tb2YtYmFsYW5jZaTwn4ydk8tCeYZvqsqAAKtrYXdhemFreTIy
         M6Twn6WsAw==
+    - service: ig
+      id: DgTRlJwDBbN
+      mediaId: '18079239956770499'
+      published: 2026-11-28-21-58-36
+      followers: 4458
+    - service: vk
+      id: 3803
+      published: 2026-11-28-21-58-42
+      followers: 1465
+    - service: tg
+      id: 1400
+      published: 2026-11-28-21-58-47
+      followers: 953
+    - service: mx
+      id: '1795903131174'
+      published: 2026-11-28-21-58-51
+      followers: 45
 2018-08-07-spear-of-god:
   title: Spear of God
   titleRu: Копьё бога
@@ -14981,9 +14998,9 @@
       id: DeR30_VjDmD
       mediaId: '18050729162816928'
       published: 2026-10-09-15-51-32
-      updated: 2026-11-21-18-21-38
+      updated: 2026-11-28-21-56-08
       followers: 3363
-      likes: 180
+      likes: 179
 2018-09-27-sethan-ancestral-tomb:
   title: Sethan Ancestral Tomb
   titleRu: Родовая гробница Сетанов

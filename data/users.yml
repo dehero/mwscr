@@ -555,7 +555,7 @@ ansis:
   profiles:
     - service: tg
       id: '517050552'
-      updated: 2026-11-26-13-20-25
+      updated: 2026-11-28-21-56-06
       accessHash: '5231096655311395455'
       username: ansis
       name: ansis
@@ -3267,7 +3267,7 @@ ivan-uralov:
   profiles:
     - service: vk
       id: '16497155'
-      updated: 2026-11-28-14-38-41
+      updated: 2026-11-28-21-56-07
       username: id16497155
       name: Иван Уралов
       avatar: store:/avatars/vk-51775759.jpg
@@ -3341,7 +3341,7 @@ jaymescallen:
 jaysohnnn:
   profiles:
     - service: ig
-      updated: 2026-10-31-18-05-38
+      updated: 2026-11-28-21-58-25
       username: jaysohnnn
 jermor:
   profiles:
@@ -3806,10 +3806,10 @@ kydinov91:
   profiles:
     - service: vk
       id: '36104583'
-      updated: 2026-11-28-14-40-50
+      updated: 2026-11-28-21-56-21
       username: kydinov91
       name: Илья Кудинов
-      avatar: store:/avatars/vk-e102541d.jpg
+      avatar: store:/avatars/vk-03d8a48a.jpg
 l-iiiiiiiiiiiiiiiiiiiiiiiiiiiiiii:
   profiles:
     - service: tg
@@ -3835,7 +3835,7 @@ la-seta-errante:
 landscape-cartridge:
   profiles:
     - service: ig
-      updated: 2026-10-31-18-05-38
+      updated: 2026-11-28-21-58-25
       username: landscape_cartridge
 lann1-2:
   profiles:
@@ -4459,7 +4459,7 @@ mlennic:
   profiles:
     - service: tg
       id: '402884048'
-      updated: 2026-11-26-03-16-10
+      updated: 2026-11-28-21-56-07
       accessHash: '308008325024369067'
       username: mlennic
       name: Kosmos
@@ -5270,7 +5270,7 @@ petrushkachord:
   profiles:
     - service: vk
       id: '370043102'
-      updated: 2026-11-28-14-40-55
+      updated: 2026-11-28-21-56-38
       username: petrushkachord
       name: Данила Силкин
       avatar: store:/avatars/vk-166e4c44.jpg
@@ -5570,7 +5570,7 @@ ramm777:
 rampantwaves:
   profiles:
     - service: ig
-      updated: 2026-10-31-18-05-39
+      updated: 2026-11-28-21-58-25
       username: rampantwaves
 ranead:
   profiles:
@@ -6004,7 +6004,7 @@ sergey-b-2:
   profiles:
     - service: vk
       id: '1077446394'
-      updated: 2026-11-28-14-38-42
+      updated: 2026-11-28-21-56-08
       username: id1077446394
       name: Сергей Б
       avatar: store:/avatars/vk-01354d41.jpg
@@ -7959,7 +7959,7 @@ yellow-submarine:
   profiles:
     - service: vk
       id: '21865013'
-      updated: 2026-11-28-14-38-39
+      updated: 2026-11-28-21-56-06
       username: yellowsubm
       name: Yellow Submarine
       avatar: store:/avatars/vk-8254b201.jpg
