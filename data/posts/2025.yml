@@ -159,10 +159,10 @@
     - service: vk
       id: 3622
       published: 2026-10-16-19-21-50
-      updated: 2026-11-21-23-37-23
+      updated: 2026-11-29-02-44-29
       followers: 1456
       likes: 64
-      views: 630
+      views: 631
       reposts: 1
       comments: !c |-
         G1QCoK0OeDPmKqGmdgNkqreD8PH/9Bdbwje+fZDAE8+wSTDC5FxVlR33u+OeQOKYQOK4jJtoaVMb
@@ -174,10 +174,10 @@
     - service: tg
       id: 1345
       published: 2026-10-16-19-21-55
-      updated: 2026-11-21-23-37-18
+      updated: 2026-11-29-02-44-16
       followers: 951
       likes: 63
-      views: 593
+      views: 681
     - service: mx
       id: '1792178520043'
       published: 2026-10-16-19-22-02
@@ -998,7 +998,7 @@
       id: DeSzRVwmD3e
       mediaId: '17989612188060202'
       published: 2026-10-10-00-30-59
-      updated: 2026-11-21-23-37-18
+      updated: 2026-11-29-02-44-20
       followers: 3379
       likes: 357
 2025-03-29-bridle-of-foreigners:
@@ -1429,9 +1429,9 @@
       id: DgA3UW2jT8h
       mediaId: '18230498404337851'
       published: 2026-11-21-18-22-48
-      updated: 2026-11-27-23-02-20
+      updated: 2026-11-29-02-44-18
       followers: 4345
-      likes: 356
+      likes: 360
       comments: !c |-
         G8oBwIzTJfZhMnHHz/3Wv4X4r4GHhme3x5jo8WSaSGpZrKmFRkgrBZVKmpq6CfqAjw/CazUWYLwm
         BRR4ZK+N89DSbX4dT58wNT0cQWTQt5WV+9o4/y/EmHTAkBOGJupoOwpP+lBCnIuthgIEAleaM3po
@@ -1442,18 +1442,18 @@
     - service: vk
       id: 3782
       published: 2026-11-21-18-22-54
-      updated: 2026-11-27-23-02-31
+      updated: 2026-11-29-02-44-24
       followers: 1465
       likes: 54
-      views: 516
+      views: 518
       reposts: 1
     - service: tg
       id: 1394
       published: 2026-11-21-18-22-58
-      updated: 2026-11-27-23-02-17
+      updated: 2026-11-29-02-44-15
       followers: 951
-      likes: 44
-      views: 334
+      likes: 45
+      views: 350
     - service: mx
       id: '1795285385130'
       published: 2026-11-21-18-23-05

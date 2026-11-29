@@ -2960,16 +2960,16 @@
       id: DfKwr_GGOYi
       mediaId: '17912217960309140'
       published: 2026-10-31-18-05-53
-      updated: 2026-11-21-23-37-16
+      updated: 2026-11-29-02-44-19
       followers: 4055
       likes: 186
     - service: vk
       id: 3691
       published: 2026-10-31-18-06-02
-      updated: 2026-11-21-23-37-21
+      updated: 2026-11-29-02-44-27
       followers: 1462
       likes: 47
-      views: 731
+      views: 734
       reposts: 2
       comments: !c |-
         G8MBYK0KbGNRyiNdSjvvaOHRVQTmm0b/9PeM9IZvps8QZ4kFiRRhssfJZkjtNb8a2pznThFUtz1n
@@ -2980,10 +2980,10 @@
     - service: tg
       id: 1372
       published: 2026-10-31-18-06-07
-      updated: 2026-11-21-23-37-17
+      updated: 2026-11-29-02-44-15
       followers: 948
-      likes: 51
-      views: 414
+      likes: 52
+      views: 432
     - service: mx
       id: '1793469972471'
       published: 2026-10-31-18-06-13
@@ -12030,15 +12030,34 @@
       id: DgTRlJwDBbN
       mediaId: '18079239956770499'
       published: 2026-11-28-21-58-36
+      updated: 2026-11-29-02-44-11
       followers: 4458
+      likes: 169
+      comments: !c |-
+        iyeAkZPLQnoiSsXvAACqZmllbGRmbGFrZdk4Ui5JLlAuIFRoZSBEd2VtZXIgeW91IGd1eXMgd291
+        bGQndmUgbG92ZWQgQWthdmlyaSBNZWNoYXMD
     - service: vk
       id: 3803
       published: 2026-11-28-21-58-42
+      updated: 2026-11-29-02-44-17
       followers: 1465
+      likes: 8
+      views: 99
+      reposts: 1
+      comments: !c |-
+        G/UBwCwObBvS5egWyT9YYijsUHr6p79ncUIX6IM+8kAjakqsiSjZo7qJEfri7iEXrlko9AyKsLe8
+        fawmqYrYpXPP9tvjc9Iqt7G5uqMhBUFCQ3CsWYoUSZntgHm3v0EXjhNJd92mFke7sAtzqAAiyLbB
+        J7Fa32LZOzi2eX3+tSsVKd8Hj1/a2Pz/3yDbE5Mc0D4P+qfM1CFJzyn54ATUAB8bssDo2h9bkJEN
+        1+5TA0cZOfOkFml4W5ypJBsQ/HNJK/etYxrcMFHtqfnoFRhasdBRxlFJKw3E9nlfJGfH7ffEFRzS
+        DfWvYRPVcYFwDlR/o8mZi43JJMwHUqrhiS7D4DdJnoAsXRPsCAZ1RxO5BpL/TDA7+GYDLQEl3SgV
+        8CU65QI=
     - service: tg
       id: 1400
       published: 2026-11-28-21-58-47
+      updated: 2026-11-29-02-44-10
       followers: 953
+      likes: 20
+      views: 78
     - service: mx
       id: '1795903131174'
       published: 2026-11-28-21-58-51
