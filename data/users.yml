@@ -684,7 +684,7 @@ arya-stark:
   profiles:
     - service: vk
       id: '820702664'
-      updated: 2026-11-29-02-44-35
+      updated: 2026-11-29-11-09-37
       username: id820702664
       name: Арья Старк
       avatar: store:/avatars/vk-689aa89d.jpg
@@ -739,7 +739,7 @@ b-anton14:
   profiles:
     - service: tg
       id: '8256432725'
-      updated: 2026-11-22-20-01-29
+      updated: 2026-11-29-11-08-23
       accessHash: '3668354337295081600'
       username: BAnton14
       name: Soggio Guinta (#3)
@@ -1007,7 +1007,7 @@ boringhyena:
   profiles:
     - service: vk
       id: '253856686'
-      updated: 2026-11-29-02-44-17
+      updated: 2026-11-29-11-08-23
       username: boringhyena
       name: Гордей Алешин
       avatar: store:/avatars/vk-35b27bde.jpg
@@ -1617,7 +1617,7 @@ dehero:
       avatar: store:/avatars/gh-c8afe641.jpg
     - service: vk
       id: '3652910'
-      updated: 2026-11-29-02-47-21
+      updated: 2026-11-29-11-09-22
       username: dehero
       name: Антон Курьянов
       avatar: store:/avatars/vk-00bb5317.jpg
@@ -2323,7 +2323,7 @@ evil-kit:
   profiles:
     - service: vk
       id: '153155138'
-      updated: 2026-11-29-02-46-49
+      updated: 2026-11-29-11-09-22
       username: evil_kit
       name: Никита Метелкин
       avatar: store:/avatars/vk-adb64972.jpg
@@ -2657,7 +2657,7 @@ gleb-zheltuhin:
   profiles:
     - service: vk
       id: '29014473'
-      updated: 2026-11-29-02-44-22
+      updated: 2026-11-29-11-08-31
       username: gleb_zheltuhin
       name: Глеб Желтухин
       avatar: store:/avatars/vk-971eefc1.jpg
@@ -3267,7 +3267,7 @@ ivan-uralov:
   profiles:
     - service: vk
       id: '16497155'
-      updated: 2026-11-29-02-44-29
+      updated: 2026-11-29-11-08-31
       username: id16497155
       name: Иван Уралов
       avatar: store:/avatars/vk-51775759.jpg
@@ -4173,6 +4173,11 @@ mana-mocha:
       username: mana.mocha
       name: 🕹️ gaming + coffee ☕️
       avatar: store:/avatars/ig-55f78480.jpg
+manguydudefella:
+  profiles:
+    - service: ig
+      updated: 2026-11-29-11-08-22
+      username: manguydudefella
 manus-lord-of-the-abyss-2:
   profiles:
     - service: ig
@@ -4410,7 +4415,7 @@ miklas:
   profiles:
     - service: vk
       id: '9034950'
-      updated: 2026-11-22-03-42-51
+      updated: 2026-11-29-11-09-39
       username: miklas
       name: Михаил Шеголев
       avatar: store:/avatars/vk-ebae0a4a.jpg
@@ -4807,7 +4812,7 @@ nickoftimechaser:
 nickplush:
   profiles:
     - service: ig
-      updated: 2026-11-01-07-00-07
+      updated: 2026-11-29-11-09-39
       username: nickplush
 nicotheterrible:
   profiles:
@@ -5456,7 +5461,7 @@ pupochello:
   profiles:
     - service: tg
       id: '345124780'
-      updated: 2026-11-22-03-42-49
+      updated: 2026-11-29-11-08-23
       accessHash: '7383914265245401058'
       username: pupochello
       name: виктор иммануилович член
@@ -6004,7 +6009,7 @@ sergey-b-2:
   profiles:
     - service: vk
       id: '1077446394'
-      updated: 2026-11-29-02-44-35
+      updated: 2026-11-29-11-09-37
       username: id1077446394
       name: Сергей Б
       avatar: store:/avatars/vk-01354d41.jpg
@@ -6026,7 +6031,7 @@ sergey-venkov:
   profiles:
     - service: vk
       id: '217443112'
-      updated: 2026-11-29-02-44-17
+      updated: 2026-11-29-11-08-23
       username: id217443112
       name: Сергей Венков
       avatar: store:/avatars/vk-a77d1a73.jpg
@@ -7610,7 +7615,7 @@ vladimir-grachikov:
 vladimir-maiko:
   profiles:
     - service: ig
-      updated: 2026-11-01-07-00-07
+      updated: 2026-11-29-11-09-39
       username: vladimir_maiko
 vladimir-mazevich:
   profiles:
@@ -7959,7 +7964,7 @@ yellow-submarine:
   profiles:
     - service: vk
       id: '21865013'
-      updated: 2026-11-29-02-44-23
+      updated: 2026-11-29-11-08-27
       username: yellowsubm
       name: Yellow Submarine
       avatar: store:/avatars/vk-8254b201.jpg
