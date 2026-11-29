@@ -2556,6 +2556,23 @@
       likes: 65
       views: 577
       comments: !c iw+AkZPLQnlV2wIfgACvdmFpbC1hc3Rvci16a2l5pPCfmIID
+    - service: ig
+      id: DgVmRDXjWn-
+      mediaId: '18112095299370976'
+      published: 2026-11-29-19-37-52
+      followers: 4482
+    - service: vk
+      id: 3808
+      published: 2026-11-29-19-37-59
+      followers: 1465
+    - service: tg
+      id: 1401
+      published: 2026-11-29-19-38-06
+      followers: 954
+    - service: mx
+      id: '1795981090488'
+      published: 2026-11-29-19-38-10
+      followers: 46
 2020-11-07-mushroom-fields-forever:
   title: Mushroom Fields Forever
   titleRu: Вечно-грибные поля

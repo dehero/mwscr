@@ -555,7 +555,7 @@ ansis:
   profiles:
     - service: tg
       id: '517050552'
-      updated: 2026-11-28-21-56-06
+      updated: 2026-11-29-19-37-31
       accessHash: '5231096655311395455'
       username: ansis
       name: ansis
@@ -684,7 +684,7 @@ arya-stark:
   profiles:
     - service: vk
       id: '820702664'
-      updated: 2026-11-29-11-09-37
+      updated: 2026-11-29-19-37-27
       username: id820702664
       name: Арья Старк
       avatar: store:/avatars/vk-689aa89d.jpg
@@ -739,7 +739,7 @@ b-anton14:
   profiles:
     - service: tg
       id: '8256432725'
-      updated: 2026-11-29-11-08-23
+      updated: 2026-11-29-19-37-31
       accessHash: '3668354337295081600'
       username: BAnton14
       name: Soggio Guinta (#3)
@@ -1007,7 +1007,7 @@ boringhyena:
   profiles:
     - service: vk
       id: '253856686'
-      updated: 2026-11-29-11-08-23
+      updated: 2026-11-29-19-37-26
       username: boringhyena
       name: Гордей Алешин
       avatar: store:/avatars/vk-35b27bde.jpg
@@ -1912,7 +1912,7 @@ dremarretres:
   profiles:
     - service: vk
       id: '801308664'
-      updated: 2026-11-24-16-36-31
+      updated: 2026-11-29-19-37-27
       username: dremarretres
       name: Джон Шепард
       avatar: store:/avatars/vk-ac4f0700.jpg
@@ -3209,7 +3209,7 @@ irina-volkova:
   profiles:
     - service: vk
       id: '830649'
-      updated: 2026-11-23-01-15-15
+      updated: 2026-11-29-19-37-36
       username: id830649
       name: Ирина Волкова
       avatar: store:/avatars/vk-ab8016e5.jpg
@@ -3267,7 +3267,7 @@ ivan-uralov:
   profiles:
     - service: vk
       id: '16497155'
-      updated: 2026-11-29-11-08-31
+      updated: 2026-11-29-19-37-36
       username: id16497155
       name: Иван Уралов
       avatar: store:/avatars/vk-51775759.jpg
@@ -3559,7 +3559,7 @@ kaltesblut:
 kam1in:
   profiles:
     - service: ig
-      updated: 2026-11-01-13-57-03
+      updated: 2026-11-29-19-37-38
       username: kam1in
 karatedance:
   profiles:
@@ -3728,7 +3728,7 @@ konstantin-matrosov:
   profiles:
     - service: vk
       id: '93073669'
-      updated: 2026-11-24-16-36-08
+      updated: 2026-11-29-19-37-34
       username: id93073669
       name: Константин Матросов
       avatar: store:/avatars/vk-e24b1b77.jpg
@@ -4799,7 +4799,7 @@ neulovimiy-djo:
 nezz-nh:
   profiles:
     - service: ig
-      updated: 2026-11-01-13-56-57
+      updated: 2026-11-29-19-37-38
       username: nezz.nh
 nickoftimechaser:
   profiles:
@@ -6009,7 +6009,7 @@ sergey-b-2:
   profiles:
     - service: vk
       id: '1077446394'
-      updated: 2026-11-29-11-09-37
+      updated: 2026-11-29-19-37-38
       username: id1077446394
       name: Сергей Б
       avatar: store:/avatars/vk-01354d41.jpg
@@ -6031,7 +6031,7 @@ sergey-venkov:
   profiles:
     - service: vk
       id: '217443112'
-      updated: 2026-11-29-11-08-23
+      updated: 2026-11-29-19-37-27
       username: id217443112
       name: Сергей Венков
       avatar: store:/avatars/vk-a77d1a73.jpg
@@ -6137,6 +6137,11 @@ sibwiw808:
     - service: ig
       updated: 2026-11-27-23-05-10
       username: sibwiw808
+silverplayerpack:
+  profiles:
+    - service: ig
+      updated: 2026-11-29-19-37-27
+      username: silverplayerpack
 simon-kurek:
   profiles:
     - service: ig
@@ -6258,7 +6263,7 @@ smsakyr:
   profiles:
     - service: tg
       id: '829095409'
-      updated: 2026-11-28-14-38-36
+      updated: 2026-11-29-19-37-28
       accessHash: '7942946957771729928'
       username: smsakyr
       name: Fеdоr
@@ -7491,7 +7496,7 @@ vanya-letov:
   profiles:
     - service: tg
       id: '1368355493'
-      updated: 2026-11-26-03-16-06
+      updated: 2026-11-29-19-37-30
       accessHash: '304826905023030342'
       username: VanyaLetov
       name: Ваня Белошапкин
@@ -7964,7 +7969,7 @@ yellow-submarine:
   profiles:
     - service: vk
       id: '21865013'
-      updated: 2026-11-29-11-08-27
+      updated: 2026-11-29-19-37-32
       username: yellowsubm
       name: Yellow Submarine
       avatar: store:/avatars/vk-8254b201.jpg
