@@ -1215,7 +1215,7 @@
     - service: vk
       id: 3180
       published: 2026-03-15-18-52-27
-      updated: 2026-11-23-01-14-17
+      updated: 2026-11-30-10-44-57
       followers: 1619
       likes: 64
       views: 613
@@ -1285,13 +1285,13 @@
       id: DV1eIDRj_wD
       mediaId: '18332863219168153'
       published: 2026-03-13-18-57-07
-      updated: 2026-11-22-20-02-42
+      updated: 2026-11-30-10-43-10
       followers: 1617
       likes: 67
     - service: vk
       id: 3172
       published: 2026-03-13-18-57-14
-      updated: 2026-11-23-01-14-19
+      updated: 2026-11-30-10-45-00
       followers: 1617
       likes: 90
       views: 813
@@ -1357,16 +1357,16 @@
       id: DUEI4m9Duqi
       mediaId: '18100851613884451'
       published: 2026-01-28-18-37-18
-      updated: 2026-11-23-01-13-18
+      updated: 2026-11-30-10-43-53
       followers: 1606
       likes: 54
     - service: vk
       id: 3049
       published: 2026-01-28-18-37-23
-      updated: 2026-11-23-01-15-19
+      updated: 2026-11-30-10-46-02
       followers: 1591
       likes: 41
-      views: 816
+      views: 817
       reposts: 2
       comments: !c |-
         G0gB4C0LbOc1CMkIdptEaGLPf4URKp3+kRNL+LVJm1R4piNaJjbSyT2dztwIe+EuXNONrGdQINtm
@@ -1376,10 +1376,10 @@
     - service: tg
       id: 1134
       published: 2026-01-28-18-37-27
-      updated: 2026-11-23-01-13-00
+      updated: 2026-11-30-10-43-23
       followers: 888
       likes: 68
-      views: 604
+      views: 605
       comments: !c |-
         iyGAkpPLQnnAYpJjAACma2V2eS1jpPCfpoCTy0J5wF+uJwAArnBhaW5raWxsZXIxOTg2s9Cl0LvQ
         tdCxINC/0LXRh9GR0LwD
@@ -1505,7 +1505,7 @@
     - service: tg
       id: 1053
       published: 2025-11-12-18-17-12
-      updated: 2026-11-23-01-14-08
+      updated: 2026-11-30-10-44-43
       followers: 855
       likes: 73
       views: 696
@@ -2157,13 +2157,13 @@
       id: DVHKuVTjEyx
       mediaId: '18393004732195971'
       published: 2026-02-23-19-22-30
-      updated: 2026-11-23-01-12-57
+      updated: 2026-11-30-10-43-30
       followers: 1606
       likes: 46
     - service: vk
       id: 3105
       published: 2026-02-23-19-22-38
-      updated: 2026-11-23-01-14-49
+      updated: 2026-11-30-10-45-32
       followers: 1607
       likes: 56
       views: 1291
