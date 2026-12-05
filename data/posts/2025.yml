@@ -1043,18 +1043,18 @@
     - service: vk
       id: 3686
       published: 2026-10-30-18-20-39
-      updated: 2026-11-28-21-56-10
+      updated: 2026-12-05-23-31-29
       followers: 1462
       likes: 64
-      views: 663
+      views: 672
       reposts: 1
     - service: tg
       id: 1371
       published: 2026-10-30-18-20-44
-      updated: 2026-11-28-21-56-05
+      updated: 2026-12-05-23-31-29
       followers: 948
-      likes: 47
-      views: 449
+      likes: 48
+      views: 458
     - service: mx
       id: '1793384447549'
       published: 2026-10-30-18-20-48
@@ -1063,9 +1063,9 @@
       id: DfIrkbcFGcU
       mediaId: '18069122609610430'
       published: 2026-10-30-22-42-39
-      updated: 2026-11-28-21-56-06
+      updated: 2026-12-05-23-31-29
       followers: 4029
-      likes: 251
+      likes: 252
       comments: !c |-
         G2QAQBQhyezUza+Esh/ctHRR5/EYm/KiEglL+IGCDThwiiTQVTb9cDQmRGr5r5vqG0+5cwfP1tTd
         MCbJl7hFVAepwin1wh5bhMMG4PVqtwq7yG2asNPqx8Sxghh/WUQWIYQA
@@ -2463,6 +2463,23 @@
       followers: 743
       likes: 70
       views: 599
+    - service: ig
+      id: DgleDdyDDbK
+      mediaId: '17921621253467360'
+      published: 2026-12-05-23-33-58
+      followers: 4613
+    - service: vk
+      id: 3820
+      published: 2026-12-05-23-34-04
+      followers: 1466
+    - service: tg
+      id: 1403
+      published: 2026-12-05-23-34-09
+      followers: 954
+    - service: mx
+      id: '1796513654231'
+      published: 2026-12-05-23-34-14
+      followers: 47
 2025-06-06-1-lava-gorge:
   title: Lava Gorge
   titleRu: Лавовое ущелье
