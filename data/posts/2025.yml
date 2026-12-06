@@ -2467,27 +2467,32 @@
       id: DgleDdyDDbK
       mediaId: '17921621253467360'
       published: 2026-12-05-23-33-58
-      updated: 2026-12-06-04-30-04
+      updated: 2026-12-06-14-01-57
       followers: 4613
-      likes: 189
+      likes: 312
       comments: !c |-
-        G3UA+B2JcUzJCrEh2uv/v5+P8IL849H0GzxzGRzJs0oc+BMbyDJHKjtIYAMOnEIJiPJVbwCcwKYf
-        43aHpd4ajxD62IWVezXfKkuvRmJyKeJOmFEH5KKZu/DbH/7fFdS0oUbdYak3m3ITdO9ZceQQZZHm
-        0UW1QQHbAw==
+        G7UAAGTimk+4yvOIBvvuRXIkz6ptAx7QdCDTyQkfjL9TVpZgIPYs9jyHcjjdy7XErlafeMvyjjwH
+        wBkVSAYDASH561guItcRFhnUDaAhKaEqThhynabZpiEib1zmnx4APCAe5FAJAwUBlXyur28x0/N9
+        okw2DFle5RDDb735v2aGugoZJDIZRsOwa4EUCXsFnuHIQ5bXlRAK
     - service: vk
       id: 3820
       published: 2026-12-05-23-34-04
-      updated: 2026-12-06-04-30-03
+      updated: 2026-12-06-14-01-58
       followers: 1466
-      likes: 8
-      views: 130
+      likes: 22
+      views: 278
+      reposts: 1
+      comments: !c |-
+        G6IA6C0OeBPLZSUQd9SL6VFtjFDp8LzdjvCHQUcexbcVRG2HUcAlWBo3T97Dg5obpXSaISkbGz54
+        6sliFPpzOortdl2T1Hm+Sjs3NnDICfgxDUAiSrBVMEmN45QVZnJeP3Z6vyPdq/JgLW1a8GwUFgi7
+        IUnxgYBoOm7oQXoazZ75QE9dst8NuOZQjOIGQzqAwgwkgXB1zsFSQZCSZ9PI6wA=
     - service: tg
       id: 1403
       published: 2026-12-05-23-34-09
-      updated: 2026-12-06-04-30-03
+      updated: 2026-12-06-14-01-56
       followers: 954
-      likes: 9
-      views: 58
+      likes: 29
+      views: 135
     - service: mx
       id: '1796513654231'
       published: 2026-12-05-23-34-14
