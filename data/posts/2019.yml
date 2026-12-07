@@ -140,7 +140,7 @@
     - service: tg
       id: 1042
       published: 2025-11-06-18-17-09
-      updated: 2026-11-30-10-44-50
+      updated: 2026-12-07-14-23-02
       followers: 854
       likes: 66
       views: 668
@@ -894,14 +894,14 @@
       id: DTyH2LzDy0H
       mediaId: '18051578093693758'
       published: 2026-01-21-18-41-54
-      updated: 2026-11-30-10-43-59
+      updated: 2026-12-07-14-22-17
       followers: 1608
-      likes: 70
+      likes: 69
       comments: !c CxWAkZPLQnm+VpQNgACpc2hub3p3YXJktUkgY2FuIGhlYXIgdGhpcyBpbWFnZQM=
     - service: vk
       id: 3018
       published: 2026-01-21-18-42-05
-      updated: 2026-11-30-10-46-11
+      updated: 2026-12-07-14-24-17
       followers: 1581
       likes: 91
       views: 1667
@@ -918,7 +918,7 @@
     - service: tg
       id: 1127
       published: 2026-01-21-18-42-09
-      updated: 2026-11-30-10-43-37
+      updated: 2026-12-07-14-21-59
       followers: 886
       likes: 74
       views: 631
@@ -1271,7 +1271,7 @@
     - service: vk
       id: 3303
       published: 2026-04-21-19-21-54
-      updated: 2026-11-30-10-43-36
+      updated: 2026-12-07-14-21-47
       followers: 1434
       likes: 60
       views: 1039
@@ -1866,13 +1866,13 @@
       id: DVok6CZl7Ra
       mediaId: '17961921570046424'
       published: 2026-03-08-18-46-14
-      updated: 2026-11-30-10-43-15
+      updated: 2026-12-07-14-21-28
       followers: 1612
       likes: 50
     - service: vk
       id: 3160
       published: 2026-03-08-18-46-21
-      updated: 2026-11-30-10-45-10
+      updated: 2026-12-07-14-23-17
       followers: 1617
       likes: 49
       views: 511
@@ -2055,13 +2055,13 @@
       id: DVJmuxJgI_T
       mediaId: '18005203880851381'
       published: 2026-02-24-18-05-42
-      updated: 2026-11-30-10-43-29
+      updated: 2026-12-07-14-21-42
       followers: 1607
-      likes: 62
+      likes: 61
     - service: vk
       id: 3107
       published: 2026-02-24-18-05-50
-      updated: 2026-11-30-10-45-30
+      updated: 2026-12-07-14-23-37
       followers: 1607
       likes: 60
       views: 560
@@ -2425,9 +2425,9 @@
       id: DVmAB57Fy4Z
       mediaId: '18042578789732744'
       published: 2026-03-07-18-45-30
-      updated: 2026-11-30-10-43-16
+      updated: 2026-12-07-14-21-29
       followers: 1615
-      likes: 109
+      likes: 108
       comments: !c |-
         ixuAkZPLQnnMnI7BAACtamlyaS1hbGVrc2lpab5JIGNhbiBoZWFyIHRoaXMgaW1hZ2Ug8J+Zj/Cf
         j7sD
@@ -2449,7 +2449,7 @@
     - service: vk
       id: 3159
       published: 2026-03-07-19-31-33
-      updated: 2026-11-30-10-45-11
+      updated: 2026-12-07-14-23-19
       followers: 1615
       likes: 101
       views: 1280
@@ -2542,9 +2542,9 @@
       id: DgDnxiUDyIB
       mediaId: '17866947651696121'
       published: 2026-11-22-20-04-43
-      updated: 2026-11-30-10-43-07
+      updated: 2026-12-07-14-21-21
       followers: 4361
-      likes: 385
+      likes: 426
       comments: !c |-
         G3YAAOR/LneE/4DG9BM7HGPTveOxGxPzKPCA0kAKHHLg0MKEArMvCjbgwOJp2PqfljdfodkTq5GH
         ZbpqSHIfSfBT0BGSIqpKJIIZg+57nrh+lBDoxvAlx8xM3wMxhtinpZ+CN9UHzUF0FPjfD8330v5e
@@ -2552,11 +2552,11 @@
     - service: vk
       id: 3785
       published: 2026-11-22-20-04-51
-      updated: 2026-11-30-10-43-10
+      updated: 2026-12-07-14-21-23
       followers: 1465
-      likes: 61
-      views: 715
-      reposts: 3
+      likes: 62
+      views: 746
+      reposts: 4
       comments: !c |-
         GyUCAJwFdht1YLH8sRpsdqoA0fNwqCH8waTdSGtabYks0QFa3fdU3W6ERFxgZPe8od9YMYqpc4/y
         IhPYeZd+9CpoNsUvGvfJWzrAiQ5Av4e3ip+XvvONNKFAG/ZQlGGqZ363pWuGA6k68fT67dzNwTIY
@@ -2567,10 +2567,10 @@
     - service: tg
       id: 1395
       published: 2026-11-22-20-04-58
-      updated: 2026-11-30-10-43-01
+      updated: 2026-12-07-14-21-19
       followers: 951
-      likes: 49
-      views: 376
+      likes: 51
+      views: 431
     - service: mx
       id: '1795377902794'
       published: 2026-11-22-20-05-03
@@ -2627,7 +2627,7 @@
     - service: vk
       id: 3245
       published: 2026-04-02-18-40-57
-      updated: 2026-11-30-10-44-12
+      updated: 2026-12-07-14-22-21
       followers: 1628
       likes: 53
       views: 983
