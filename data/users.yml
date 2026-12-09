@@ -1353,10 +1353,10 @@ crazycyrodiliccat:
   profiles:
     - service: vk
       id: '90554843'
-      updated: 2026-12-07-03-55-22
+      updated: 2026-12-09-01-10-18
       username: crazycyrodiliccat
       name: Александр Невский
-      avatar: store:/avatars/vk-7c3052f8.jpg
+      avatar: store:/avatars/vk-0db1296b.jpg
 crazyeti:
   profiles:
     - service: vk
@@ -1637,14 +1637,14 @@ dehero:
       avatar: store:/avatars/gh-c8afe641.jpg
     - service: vk
       id: '3652910'
-      updated: 2026-12-08-15-00-55
+      updated: 2026-12-09-01-08-53
       username: dehero
       name: Антон Курьянов
       avatar: store:/avatars/vk-00bb5317.jpg
     - type: channel
       service: vk
       id: '138249959'
-      updated: 2026-12-08-15-01-16
+      updated: 2026-12-09-01-10-37
       username: mwscr
       name: Morrowind Screenshots
       avatar: store:/avatars/vk-8e97fd4f.jpg
@@ -3034,7 +3034,7 @@ iamwitd:
 ian21142114:
   profiles:
     - service: ig
-      updated: 2026-11-10-21-34-18
+      updated: 2026-12-09-01-10-38
       username: ian21142114
 ianrexach:
   profiles:
@@ -3278,7 +3278,7 @@ its-okey-dude:
   profiles:
     - service: vk
       id: '381549157'
-      updated: 2026-11-28-05-12-47
+      updated: 2026-12-09-01-09-14
       username: its_okey_dude
       name: Николай Гачимучев
       avatar: store:/avatars/vk-08ebd553.jpg
@@ -3830,7 +3830,7 @@ kurov-alexander:
   profiles:
     - service: vk
       id: '233557'
-      updated: 2026-11-28-14-38-50
+      updated: 2026-12-09-01-10-32
       username: kurov.alexander
       name: Александр Куров
       avatar: store:/avatars/vk-c64fc9de.jpg
@@ -3846,7 +3846,7 @@ kydinov91:
   profiles:
     - service: vk
       id: '36104583'
-      updated: 2026-12-07-03-54-58
+      updated: 2026-12-09-01-09-55
       username: kydinov91
       name: Илья Кудинов
       avatar: store:/avatars/vk-03d8a48a.jpg
@@ -4093,7 +4093,7 @@ lycanthropy:
   profiles:
     - service: vk
       id: '5386912'
-      updated: 2026-11-29-02-47-24
+      updated: 2026-12-09-01-09-49
       username: lycanthropy
       name: Филипп Суворов
       avatar: store:/avatars/vk-96cd2c06.jpg
@@ -4318,7 +4318,7 @@ max-tsei:
   profiles:
     - service: vk
       id: '353284524'
-      updated: 2026-12-06-22-10-11
+      updated: 2026-12-09-01-10-37
       username: id353284524
       avatar: store:/avatars/vk-7f160215.jpg
       deleted: true
@@ -5374,7 +5374,7 @@ pinchinium:
   profiles:
     - service: vk
       id: '178716135'
-      updated: 2026-12-05-23-33-34
+      updated: 2026-12-09-01-09-19
       username: pinchinium
       name: Агзам Мубаракшин
       avatar: store:/avatars/vk-77942374.jpg
@@ -7400,7 +7400,7 @@ user-34:
   profiles:
     - service: vk
       id: '266402374'
-      updated: 2026-11-28-05-13-16
+      updated: 2026-12-09-01-09-48
       username: id266402374
       avatar: store:/avatars/vk-7f160215.jpg
       deleted: true
@@ -7870,7 +7870,7 @@ whom-the-heck-is-batman:
 will-sell-soul-for-a-dorito:
   profiles:
     - service: ig
-      updated: 2026-11-10-21-34-18
+      updated: 2026-12-09-01-10-38
       username: will_sell_soul_for_a_dorito
 will-wise:
   profiles:
