@@ -1637,7 +1637,7 @@ dehero:
       avatar: store:/avatars/gh-c8afe641.jpg
     - service: vk
       id: '3652910'
-      updated: 2026-12-09-13-52-08
+      updated: 2026-12-10-04-47-40
       username: dehero
       name: Антон Курьянов
       avatar: store:/avatars/vk-00bb5317.jpg
@@ -1932,7 +1932,7 @@ dremarretres:
   profiles:
     - service: vk
       id: '801308664'
-      updated: 2026-12-08-15-01-45
+      updated: 2026-12-10-04-45-48
       username: dremarretres
       name: Джон Шепард
       avatar: store:/avatars/vk-ac4f0700.jpg
@@ -3064,7 +3064,7 @@ idalexeyvav:
   profiles:
     - service: vk
       id: '417783044'
-      updated: 2026-11-29-02-46-15
+      updated: 2026-12-10-04-47-41
       username: idalexeyvav
       name: Алексей Вавилов
       avatar: store:/avatars/vk-6717456e.jpg
@@ -3307,7 +3307,7 @@ ivan-uralov:
   profiles:
     - service: vk
       id: '16497155'
-      updated: 2026-12-08-14-59-01
+      updated: 2026-12-10-04-45-47
       username: id16497155
       name: Иван Уралов
       avatar: store:/avatars/vk-51775759.jpg
@@ -4174,7 +4174,7 @@ maks-perunov:
   profiles:
     - service: vk
       id: '35868942'
-      updated: 2026-12-08-15-00-12
+      updated: 2026-12-10-04-47-41
       username: id35868942
       name: Макс Перунов
       avatar: store:/avatars/vk-3bb92045.jpg
@@ -4363,7 +4363,7 @@ megachif1178896:
 mellowraccoon:
   profiles:
     - service: ig
-      updated: 2026-11-11-16-45-39
+      updated: 2026-12-10-04-47-47
       username: mellowraccoon
 mercure-adv:
   profiles:
@@ -5350,7 +5350,7 @@ petrushkachord:
   profiles:
     - service: vk
       id: '370043102'
-      updated: 2026-12-09-13-52-08
+      updated: 2026-12-10-04-45-52
       username: petrushkachord
       name: Данила Силкин
       avatar: store:/avatars/vk-166e4c44.jpg
@@ -6089,7 +6089,7 @@ sergey-b-2:
   profiles:
     - service: vk
       id: '1077446394'
-      updated: 2026-12-08-14-59-18
+      updated: 2026-12-10-04-45-46
       username: id1077446394
       name: Сергей Б
       avatar: store:/avatars/vk-01354d41.jpg
