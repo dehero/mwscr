@@ -280,6 +280,23 @@
         G7UAaJwJdqyVgbB04RFRt9KETpv5Xj1OEm0SyCDZG5z3nKHa6O7QJj/XxMSTJiwbHHLIB9HAMIIE
         2zKrBSAYT/F5f/8+W5PF+y7l9OfgMLQdRRwU15480hKggG5hucCHzjDRbcbZqjngED8X02FojmNB
         MYAm5hY7whDsSAs/0IIAueBAKIAltAM=
+    - service: ig
+      id: DgyAtTZIdhW
+      mediaId: '18458966644134542'
+      published: 2026-12-10-20-27-38
+      followers: 4640
+    - service: vk
+      id: 3827
+      published: 2026-12-10-20-27-44
+      followers: 1467
+    - service: tg
+      id: 1405
+      published: 2026-12-10-20-27-47
+      followers: 954
+    - service: mx
+      id: '1796934471583'
+      published: 2026-12-10-20-27-52
+      followers: 49
 2024-03-09-wandering-around-the-fort:
   title: Wandering Around the Fort
   titleRu: Прогулка по форту
@@ -423,10 +440,10 @@
     - service: tg
       id: 1315
       published: 2026-09-07-20-15-17
-      updated: 2026-12-03-13-59-22
+      updated: 2026-12-10-20-24-14
       followers: 944
       likes: 55
-      views: 518
+      views: 519
     - service: mx
       id: '1788812120345'
       published: 2026-09-07-20-15-20
@@ -699,7 +716,7 @@
     - service: vk
       id: 2462
       published: 2025-06-13-18-28-21
-      updated: 2026-12-03-14-01-00
+      updated: 2026-12-10-20-25-32
       followers: 1323
       likes: 76
       views: 625
@@ -1081,10 +1098,10 @@
     - service: tg
       id: 1245
       published: 2026-06-23-03-30-51
-      updated: 2026-12-03-14-00-16
+      updated: 2026-12-10-20-25-07
       followers: 918
       likes: 54
-      views: 567
+      views: 568
     - service: mx
       id: '1782185458988'
       published: 2026-06-23-03-30-59
@@ -1320,7 +1337,7 @@
     - service: vk
       id: 2458
       published: 2025-06-09-18-28-37
-      updated: 2026-12-03-14-01-04
+      updated: 2026-12-10-20-25-38
       followers: 1318
       likes: 45
       views: 392
@@ -1395,7 +1412,7 @@
     - service: vk
       id: 2479
       published: 2025-06-21-18-24-51
-      updated: 2026-12-03-14-00-50
+      updated: 2026-12-10-20-25-13
       followers: 1327
       likes: 59
       views: 523
@@ -1556,7 +1573,7 @@
     - service: tg
       id: 1219
       published: 2026-04-24-19-01-14
-      updated: 2026-12-03-14-00-30
+      updated: 2026-12-10-20-25-25
       followers: 900
       likes: 58
       views: 568
@@ -2799,10 +2816,10 @@
     - service: tg
       id: 1309
       published: 2026-09-02-18-14-02
-      updated: 2026-12-03-13-59-24
+      updated: 2026-12-10-20-24-17
       followers: 939
-      likes: 61
-      views: 628
+      likes: 62
+      views: 633
     - service: mx
       id: '1788372847916'
       published: 2026-09-02-18-14-08
@@ -2811,9 +2828,9 @@
       id: DeJgUFoDcIo
       mediaId: '18144655978561318'
       published: 2026-10-06-09-52-09
-      updated: 2026-12-03-13-59-43
+      updated: 2026-12-10-20-24-47
       followers: 3146
-      likes: 184
+      likes: 183
       comments: !c CxSAkZPLQnoREWrEgACpbXVtdWVlNGdms0kgbG92ZSB0aGlzIGFjY291bnQD
 2024-06-01-visiting-imperial-fort:
   title: Visiting Imperial Fort
@@ -2922,7 +2939,7 @@
     - service: vk
       id: 2466
       published: 2025-06-15-18-25-37
-      updated: 2026-12-03-14-00-57
+      updated: 2026-12-10-20-25-28
       followers: 1328
       likes: 56
       views: 527
@@ -3589,7 +3606,7 @@
     - service: tg
       id: 1243
       published: 2026-06-21-19-13-34
-      updated: 2026-12-03-14-00-17
+      updated: 2026-12-10-20-25-09
       followers: 918
       likes: 55
       views: 545
@@ -3906,7 +3923,7 @@
     - service: tg
       id: 1232
       published: 2026-05-19-19-04-19
-      updated: 2026-12-03-14-00-25
+      updated: 2026-12-10-20-25-19
       followers: 908
       likes: 54
       views: 601
@@ -4199,10 +4216,10 @@
     - service: tg
       id: 1246
       published: 2026-06-24-18-29-13
-      updated: 2026-12-03-14-00-15
+      updated: 2026-12-10-20-25-06
       followers: 918
       likes: 64
-      views: 565
+      views: 567
     - service: mx
       id: '1782325758589'
       published: 2026-06-24-18-29-18
