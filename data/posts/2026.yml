@@ -30,7 +30,7 @@
     - service: vk
       id: 2987
       published: 2026-01-03-19-20-38
-      updated: 2026-12-08-03-52-33
+      updated: 2026-12-16-05-18-57
       followers: 1558
       likes: 61
       views: 1649
@@ -77,7 +77,7 @@
     - service: vk
       id: 2988
       published: 2026-01-04-19-20-38
-      updated: 2026-12-08-03-52-31
+      updated: 2026-12-16-05-18-56
       followers: 1558
       likes: 28
       views: 609
@@ -125,7 +125,7 @@
     - service: vk
       id: 2992
       published: 2026-01-05-18-21-03
-      updated: 2026-12-08-03-52-29
+      updated: 2026-12-16-05-18-54
       followers: 1559
       likes: 80
       views: 1666
@@ -167,7 +167,7 @@
     - service: vk
       id: 2995
       published: 2026-01-06-18-47-08
-      updated: 2026-12-08-03-52-27
+      updated: 2026-12-16-05-18-53
       followers: 1561
       likes: 71
       views: 2674
@@ -207,10 +207,10 @@
     - service: vk
       id: 2996
       published: 2026-01-07-18-17-54
-      updated: 2026-12-08-03-52-26
+      updated: 2026-12-16-05-18-51
       followers: 1561
       likes: 108
-      views: 2243
+      views: 2245
       reposts: 13
     - service: tg
       id: 1117
@@ -296,7 +296,7 @@
     - service: vk
       id: 3006
       published: 2026-01-10-18-59-53
-      updated: 2026-12-07-14-24-25
+      updated: 2026-12-16-05-18-50
       followers: 1564
       likes: 60
       views: 1224
@@ -349,7 +349,7 @@
     - service: vk
       id: 3010
       published: 2026-01-12-19-21-23
-      updated: 2026-12-07-14-24-24
+      updated: 2026-12-16-05-18-48
       followers: 1570
       likes: 72
       views: 2036
@@ -395,7 +395,7 @@
     - service: vk
       id: 3013
       published: 2026-01-15-19-24-16
-      updated: 2026-12-07-14-24-23
+      updated: 2026-12-16-05-18-47
       followers: 1577
       likes: 87
       views: 982
