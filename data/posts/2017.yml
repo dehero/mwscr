@@ -3353,15 +3353,31 @@
       id: DhBxHDBHfcy
       mediaId: '17956277367050069'
       published: 2026-12-16-23-19-12
+      updated: 2026-12-17-03-40-42
       followers: 4673
+      likes: 231
+      comments: !c |-
+        G40AAB0HdizmfD/XjTyf99YIP84GNp/g1X1SwEXRjUUUUNarha4w4ZWEh05O9ICB8L+DtwDDb4FJ
+        0BkLUsDiF7fXOD30NJeQq/a0l1SFyqvSehU4zVM1QdaUSYIqNHmxuEUCgUxCTlcpVP8wh2FYJVwv
+        4hIa1AUfu3cgA6+QXywiOV/aAQ==
     - service: vk
       id: 3830
       published: 2026-12-16-23-19-20
+      updated: 2026-12-17-03-40-44
       followers: 1470
+      likes: 12
+      views: 114
+      comments: !c |-
+        G1gA+I2UbsI86L9dcUDhw7TJwmYSTDDJoiBqDvxMTvbjgQ5OyIKALi9oL8MRKK2kBSKa8j5fnTH0
+        4dyrk5z+RhFUPG2nyJYYzGGW2AEBts2DCFJcQNzbBQ==
     - service: tg
       id: 1407
       published: 2026-12-16-23-19-26
+      updated: 2026-12-17-03-40-43
       followers: 954
+      likes: 14
+      views: 60
+      comments: !c ixSAkZPLQnooFyKEAAClYW5zaXO4VGhlIGdob3N0IGlzIGFuY2VzdG9yaW5nAw==
     - service: mx
       id: '1797463171552'
       published: 2026-12-16-23-19-32
