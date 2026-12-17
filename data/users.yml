@@ -560,7 +560,7 @@ ansis:
   profiles:
     - service: tg
       id: '517050552'
-      updated: 2026-12-17-10-39-20
+      updated: 2026-12-17-16-59-28
       accessHash: '5231096655311395455'
       username: ansis
       name: ansis
@@ -578,7 +578,7 @@ antiorum:
   profiles:
     - service: vk
       id: '3571955'
-      updated: 2026-12-06-22-10-36
+      updated: 2026-12-17-17-01-48
       username: antiorum
       name: Андрей Барсуков
       avatar: store:/avatars/vk-d0c8748a.jpg
@@ -1353,7 +1353,7 @@ crazycyrodiliccat:
   profiles:
     - service: vk
       id: '90554843'
-      updated: 2026-12-17-10-41-39
+      updated: 2026-12-17-17-00-06
       username: crazycyrodiliccat
       name: Александр Невский
       avatar: store:/avatars/vk-0db1296b.jpg
@@ -1869,10 +1869,10 @@ dobryu-vecher:
   profiles:
     - service: vk
       id: '9284615'
-      updated: 2026-12-14-00-17-19
+      updated: 2026-12-17-17-00-15
       username: dobryu_vecher
       name: Маргарита Кузнецова
-      avatar: store:/avatars/vk-303ef0ab.jpg
+      avatar: store:/avatars/vk-bb4175b4.jpg
 dominik-starr:
   profiles:
     - service: tg
@@ -1948,7 +1948,7 @@ dropnz:
   profiles:
     - service: vk
       id: '142480'
-      updated: 2026-12-17-03-43-31
+      updated: 2026-12-17-17-00-10
       username: dropnz
       name: Вячеслав Беляев
       avatar: store:/avatars/vk-a7fd4520.jpg
@@ -2544,7 +2544,7 @@ fukkatsumy-kamikoto:
   profiles:
     - service: vk
       id: '172283748'
-      updated: 2026-12-06-22-10-27
+      updated: 2026-12-17-17-01-44
       username: fukkatsumy_kamikoto
       name: Фуккацуми Камикото
       avatar: store:/avatars/vk-d88f6ba3.jpg
@@ -3158,7 +3158,7 @@ ilyatamrielsky:
   profiles:
     - service: vk
       id: '450332094'
-      updated: 2026-12-16-23-17-34
+      updated: 2026-12-17-17-01-29
       username: ilyatamrielsky
       name: Илья Кудинов
       avatar: store:/avatars/vk-4dd811d3.jpg
@@ -3317,7 +3317,7 @@ ivan-uralov:
   profiles:
     - service: vk
       id: '16497155'
-      updated: 2026-12-17-10-39-23
+      updated: 2026-12-17-16-59-29
       username: id16497155
       name: Иван Уралов
       avatar: store:/avatars/vk-51775759.jpg
@@ -3558,7 +3558,7 @@ july31:
   profiles:
     - service: vk
       id: '1105909109'
-      updated: 2026-12-17-10-39-22
+      updated: 2026-12-17-16-59-28
       username: july31
       name: Иван Пластинин
       avatar: store:/avatars/vk-799f77a4.jpg
@@ -3861,7 +3861,7 @@ kydinov91:
   profiles:
     - service: vk
       id: '36104583'
-      updated: 2026-12-09-13-52-26
+      updated: 2026-12-17-17-01-50
       username: kydinov91
       name: Илья Кудинов
       avatar: store:/avatars/vk-03d8a48a.jpg
@@ -4338,7 +4338,7 @@ max-tsei:
   profiles:
     - service: vk
       id: '353284524'
-      updated: 2026-12-09-01-10-37
+      updated: 2026-12-17-17-01-30
       username: id353284524
       avatar: store:/avatars/vk-7f160215.jpg
       deleted: true
@@ -6119,7 +6119,7 @@ sergey-b-2:
   profiles:
     - service: vk
       id: '1077446394'
-      updated: 2026-12-17-10-39-22
+      updated: 2026-12-17-16-59-28
       username: id1077446394
       name: Сергей Б
       avatar: store:/avatars/vk-37ccb8f9.jpg
@@ -6257,6 +6257,16 @@ simon-kurek:
     - service: ig
       updated: 2026-11-27-23-05-10
       username: simon.kurek
+simsalabim-kevin:
+  profiles:
+    - service: tg
+      id: '7614272970'
+      updated: 2026-12-17-17-02-10
+      accessHash: '3411412207289952572'
+      username: simsalabim_kevin
+      botChatId: 7614272970
+      name: SIM SALABIM ● Kevin
+      avatar: store:/avatars/tg-4967825218172817021.jpg
 sir-waclove:
   profiles:
     - service: ig
@@ -7372,7 +7382,7 @@ user-27:
   profiles:
     - service: vk
       id: '223132255'
-      updated: 2026-12-17-03-43-06
+      updated: 2026-12-17-16-59-50
       username: id223132255
       avatar: store:/avatars/vk-7f160215.jpg
       deleted: true
@@ -7427,7 +7437,7 @@ user-33:
   profiles:
     - service: vk
       id: '489808016'
-      updated: 2026-12-06-14-04-44
+      updated: 2026-12-17-16-59-40
       username: id489808016
       avatar: store:/avatars/vk-7f160215.jpg
       deleted: true
@@ -7608,7 +7618,7 @@ vancleve:
   profiles:
     - service: vk
       id: '84634454'
-      updated: 2026-12-17-10-40-57
+      updated: 2026-12-17-16-59-40
       username: vancleve
       avatar: store:/avatars/vk-7f160215.jpg
       deleted: true
@@ -7791,7 +7801,7 @@ vladms:
   profiles:
     - service: vk
       id: '144316708'
-      updated: 2026-12-06-22-10-38
+      updated: 2026-12-17-17-01-49
       username: vladms
       name: Владислав Масленников
       avatar: store:/avatars/vk-6d6a6086.jpg

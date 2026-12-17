@@ -3353,21 +3353,22 @@
       id: DhBxHDBHfcy
       mediaId: '17956277367050069'
       published: 2026-12-16-23-19-12
-      updated: 2026-12-17-10-39-21
+      updated: 2026-12-17-16-59-27
       followers: 4673
-      likes: 343
+      likes: 400
       comments: !c |-
-        G9kAAB0HztktTtmR5PoJHDmz3aPtBjqB7W6CQTzgCoq6iyuSTPK/bpF+K6HiFbzu127dooGmkjWl
-        hEcLxOxEAwyEryVh1AJMfmt7IHp7qI1hMIV3pUMYX6U9ufoGA3b20mOdRVsX/Rqj0ySENsjqBUAV
-        RL6xODOIkU8gp9aJTP8YKS29kPOZSxDEHetx9cBNmHlDgEPKen553jKM+Bx55pxYu3YxiQaDM1Sf
-        Y81bfHSfyKOf+UeMhefPvgA=
+        G3MBQBwHbizayEOW/5tLyPM/p1P2OzBq2Bj5M2bbx+UnLCOXMBxyKINQdVxtdofWAk0Cqy2jS6wo
+        f6dvCY8WIpY70QAD4fu1tX+QFuBJ27cnCSMKKJAsqG0OLtObSMVR6dDX9fGzy9pNAu9DMglddO3N
+        zamoQQkCENTqDQAWSEvdIgWkyDNQp/U9WV64w+Bco5hGOoFMbyM+FkV8K4QrMiKG0cmspy5UxFKo
+        ZpzRV7VvEtIMqEEObOtt+/PoF71zbpQVlc2QAwZSkHYczySNNTWmDxg1YfqGylnzMKLyclR5JxtC
+        CmFw1dIXRUeWaeG2ayOJLfEX/ylckvBkqUnB1795Ag==
     - service: vk
       id: 3830
       published: 2026-12-16-23-19-20
-      updated: 2026-12-17-10-39-23
+      updated: 2026-12-17-16-59-29
       followers: 1470
-      likes: 27
-      views: 303
+      likes: 35
+      views: 368
       reposts: 1
       comments: !c |-
         G/MBACwKbOdk4UWnIB8Jv5QNqUb/xMGK8Gc1U4iNx0nCFXDQEZ7s07VVSrV/KHvuhtMBQrltOQvW
@@ -3379,10 +3380,10 @@
     - service: tg
       id: 1407
       published: 2026-12-16-23-19-26
-      updated: 2026-12-17-10-39-20
+      updated: 2026-12-17-16-59-28
       followers: 954
-      likes: 42
-      views: 159
+      likes: 48
+      views: 188
       comments: !c ixSAkZPLQnooFyKEAAClYW5zaXO4VGhlIGdob3N0IGlzIGFuY2VzdG9yaW5nAw==
     - service: mx
       id: '1797463171552'
