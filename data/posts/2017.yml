@@ -3353,37 +3353,39 @@
       id: DhBxHDBHfcy
       mediaId: '17956277367050069'
       published: 2026-12-16-23-19-12
-      updated: 2026-12-18-10-52-09
+      updated: 2026-12-18-16-32-23
       followers: 4673
-      likes: 487
+      likes: 508
       comments: !c |-
-        G3MBQBwHbizayEOW/5tLyPM/p1P2OzBq2Bj5M2bbx+UnLCOXMBxyKINQdVxtdofWAk0Cqy2jS6wo
-        f6dvCY8WIpY70QAD4fu1tX+QFuBJ27cnCSMKKJAsqG0OLtObSMVR6dDX9fGzy9pNAu9DMglddO3N
-        zamoQQkCENTqDQAWSEvdIgWkyDNQp/U9WV64w+Bco5hGOoFMbyM+FkV8K4QrMiKG0cmspy5UxFKo
-        ZpzRV7VvEtIMqEEObOtt+/PoF71zbpQVlc2QAwZSkHYczySNNTWmDxg1YfqGylnzMKLyclR5JxtC
-        CmFw1dIXRUeWaeG2ayOJLfEX/ylckvBkqUnB1795Ag==
+        G5gBAB0HjtssSZA8+CPUxJ0tF0ITT8bRJbaVNYrMXmm7N2Rnj2ZkE4Yg6cai27vP6fBCqyCQJAuf
+        6S720fGuLy1Vy50G+GB8t9/aBxbgS1vtScKIAgrC0m1en8mwGkvLo4fd7pWbynb2lsJTUYBpM3T3
+        0Eu55WGvc3CJ4cFASu25nheRE1HG0mTW+xshX/RASyqulkjPEILmNRKb0B2gwodsDiByUCkIPAth
+        pMULBhDQZ3OBXA0xGoopJKU9/vOkjAtATkRPW1NWNm2VMAvQPAhR6fhZDhfuye66Zc3EmCtdkQKh
+        4bZ6DWxRQt/6QFoCpb9UOUpUmgzuVuNrtCGIgkB5j6kPApbIaQ7aqhJRSfFf+0uCScS4lnJk66d/
+        zxE=
     - service: vk
       id: 3830
       published: 2026-12-16-23-19-20
-      updated: 2026-12-18-10-52-14
+      updated: 2026-12-18-16-32-27
       followers: 1470
-      likes: 41
-      views: 444
+      likes: 44
+      views: 468
       reposts: 2
       comments: !c |-
-        G/MBACwKbOdk4UWnIB8Jv5QNqUb/xMGK8Gc1U4iNx0nCFXDQEZ7s07VVSrV/KHvuhtMBQrltOQvW
-        /jcRBxsMczNU1W0v0VAMhgW1JeOFYxGFwwVNhlJfCiDrTiBJsAD0fWt71qV5JNkFH+m3LIc0DNNt
-        PoK3ZBTmEYsRGJmvz/94p3Azsm8ie80+f9aHPPznjTGJjLYu1RR2jJqGXZ4JaizoPfeVyPPb7yE6
-        5KKj+H9LgL4ssdWGeiLyJAp2BfyTDWW52hz13FYHlXDeCwPkBLuF0UyuuyE/tBNo1IQT8zNJcApy
-        Fi6jtxMMUGFYTEcp/NIuPqe1n0BDh7/74QVTnvt44p5hc0FmYhNcFlRU7IT3XbMRx9MPqJEUcOVB
-        WmPhUvIoTZHJuSW1agU=
+        G30CACwKbGPJ6GGhMC795h5lw523NfpHBhuZkj4NNoiRdTKFkgw6QzXoSMlyz8lmKdX+UDh+HmWb
+        ujlzPrz185A25SgoyHN7qFe3tWxYUFsyKgybgvCBJkOpa4ySlkZHNwWaggVgv+jKzo7DBXzWWxg+
+        YdMeuImUYNrWfAg+VbCMreiYjKBo8fP7f7wz9xD5OZFVzZ5/1geOH/5DiwZfyj77VSknRa7lFOzh
+        mUyOEb6O/b58ffl98kxejIr/GwjqOlcEhHoY05BH2E3wq5DCXst1mWM9J8tVCaZb1QSrwfowmk5V
+        N+Y/dAIooUgM52WywC7IXnRYuDvLACdqFzMgDb/oIbwk7ukfb3jfm0QhLohm6FWPcCZx5SOaBFPj
+        gocpC03SYK+rtPewJFcMc5gzFRmNZrp2lMPfQ30hdnK2nAqMhTnjkXgilwUVlU/SeW5Z1zutw1TB
+        wIJcjRiDZceh4NIFy+mUywUb
     - service: tg
       id: 1407
       published: 2026-12-16-23-19-26
-      updated: 2026-12-18-10-52-08
+      updated: 2026-12-18-16-32-22
       followers: 954
-      likes: 53
-      views: 255
+      likes: 54
+      views: 271
       comments: !c ixSAkZPLQnooFyKEAAClYW5zaXO4VGhlIGdob3N0IGlzIGFuY2VzdG9yaW5nAw==
     - service: mx
       id: '1797463171552'
@@ -5090,7 +5092,7 @@
       id: BSVOs-GDRSn
       mediaId: '17863197598090781'
       published: 2017-04-01-05-53-52
-      updated: 2026-12-10-04-47-04
+      updated: 2026-12-18-16-34-14
       followers: 166
       likes: 70
     - service: vk
@@ -5119,7 +5121,7 @@
       id: BSX8Vtyj2jW
       mediaId: '17876911774016574'
       published: 2017-04-02-07-11-07
-      updated: 2026-12-10-04-47-04
+      updated: 2026-12-18-16-34-13
       followers: 166
       likes: 52
     - service: vk
@@ -5210,7 +5212,7 @@
       id: BSat4lqjU7A
       mediaId: '17863265689080175'
       published: 2017-04-03-09-02-32
-      updated: 2026-12-10-04-47-03
+      updated: 2026-12-18-16-34-12
       followers: 166
       likes: 59
     - service: vk
@@ -5267,7 +5269,7 @@
       id: BSdM7ZVjesW
       mediaId: '17852622313190575'
       published: 2017-04-04-08-12-17
-      updated: 2026-12-10-04-47-02
+      updated: 2026-12-18-16-34-11
       followers: 167
       likes: 60
     - service: vk
@@ -5300,7 +5302,7 @@
       id: BSf1qaYDutm
       mediaId: '17864872294123830'
       published: 2017-04-05-08-46-42
-      updated: 2026-12-10-04-47-01
+      updated: 2026-12-18-16-34-10
       followers: 168
       likes: 58
     - service: vk
@@ -5326,7 +5328,7 @@
       id: BSiYUKaDJ-7
       mediaId: '17853701572157702'
       published: 2017-04-06-08-27-59
-      updated: 2026-12-10-04-47-01
+      updated: 2026-12-18-16-34-10
       followers: 169
       likes: 62
       comments: !c iw+AkZPLQnW0OMQYgACqamF1ZmZyZWphbalCZWF1dGlmdWwD
@@ -5389,7 +5391,7 @@
       id: BSk7oIVDpuC
       mediaId: '17863626082084114'
       published: 2017-04-07-08-15-02
-      updated: 2026-12-10-04-47-00
+      updated: 2026-12-18-16-34-08
       followers: 170
       likes: 62
       comments: !c |-
@@ -5479,7 +5481,7 @@
       id: BSnk9zGDdcT
       mediaId: '17865829969128271'
       published: 2017-04-08-08-54-44
-      updated: 2026-12-10-04-46-59
+      updated: 2026-12-18-16-34-07
       followers: 170
       likes: 65
     - service: vk
@@ -5537,7 +5539,7 @@
       id: BSqDBvDjJ9m
       mediaId: '17865748831111085'
       published: 2017-04-09-07-55-54
-      updated: 2026-12-10-04-46-58
+      updated: 2026-12-18-16-34-06
       followers: 171
       likes: 58
     - service: vk
@@ -5627,7 +5629,7 @@
       id: BSslZdoDQ7G
       mediaId: '17865886897110896'
       published: 2017-04-10-07-34-43
-      updated: 2026-12-10-04-46-57
+      updated: 2026-12-18-16-34-05
       followers: 171
       likes: 68
     - service: vk
@@ -5655,7 +5657,7 @@
       id: BSvOPsHDA_1
       mediaId: '17866072579097674'
       published: 2017-04-11-08-10-07
-      updated: 2026-12-10-04-46-57
+      updated: 2026-12-18-16-34-04
       followers: 172
       likes: 67
       comments: !c |-
@@ -5731,7 +5733,7 @@
       id: BSx5UgwjjSX
       mediaId: '17864071783083390'
       published: 2017-04-12-09-05-00
-      updated: 2026-12-10-04-46-56
+      updated: 2026-12-18-16-34-02
       followers: 172
       likes: 72
     - service: vk
@@ -5789,7 +5791,7 @@
       id: BS0c3hvDN7K
       mediaId: '17865977701114805'
       published: 2017-04-13-08-54-06
-      updated: 2026-12-10-04-46-55
+      updated: 2026-12-18-16-34-01
       followers: 172
       likes: 67
     - service: vk
@@ -5889,7 +5891,7 @@
       id: BS2876Vjqji
       mediaId: '17854820932146727'
       published: 2017-04-14-08-12-48
-      updated: 2026-12-10-04-46-54
+      updated: 2026-12-18-16-34-00
       followers: 172
       likes: 63
       comments: !c |-
@@ -5929,7 +5931,7 @@
       id: BS5nEbajBTx
       mediaId: '17853623317173590'
       published: 2017-04-15-08-59-26
-      updated: 2026-12-10-04-46-53
+      updated: 2026-12-18-16-33-59
       followers: 172
       likes: 75
     - service: vk
@@ -5985,7 +5987,7 @@
       id: BS8Glo-D80J
       mediaId: '17864327191091821'
       published: 2017-04-16-08-13-20
-      updated: 2026-12-10-04-46-52
+      updated: 2026-12-18-16-33-58
       followers: 172
       likes: 66
     - service: vk
@@ -6059,7 +6061,7 @@
       id: BS-u2CUD6k4
       mediaId: '17878775629046340'
       published: 2017-04-17-08-43-35
-      updated: 2026-12-10-04-46-52
+      updated: 2026-12-18-16-33-57
       followers: 172
       likes: 61
     - service: vk
@@ -6114,7 +6116,7 @@
       id: BTBTfg3Duvc
       mediaId: '17853864937171228'
       published: 2017-04-18-08-42-18
-      updated: 2026-12-10-04-46-51
+      updated: 2026-12-18-16-33-56
       followers: 172
       likes: 69
     - service: vk
@@ -6173,7 +6175,7 @@
       id: BTD3frqj8EU
       mediaId: '17869529611077503'
       published: 2017-04-19-08-35-23
-      updated: 2026-12-10-04-46-50
+      updated: 2026-12-18-16-33-55
       followers: 172
       likes: 51
     - service: vk
@@ -6199,7 +6201,7 @@
       id: BTGaltNjeiE
       mediaId: '17878904233046165'
       published: 2017-04-20-08-20-31
-      updated: 2026-12-10-04-46-49
+      updated: 2026-12-18-16-33-54
       followers: 172
       likes: 58
       comments: !c |-
@@ -6238,7 +6240,7 @@
       id: BTJC4w7DD1e
       mediaId: '17853951088184945'
       published: 2017-04-21-08-51-07
-      updated: 2026-12-10-04-46-48
+      updated: 2026-12-18-16-33-53
       followers: 172
       likes: 61
       comments: !c Cw+AkZPLQnW5U3luAACuamFzb24tZi1oZWxsZXKk8J+RjQM=
@@ -6304,7 +6306,7 @@
       id: BTLoxf1jfRQ
       mediaId: '17878175179011033'
       published: 2017-04-22-09-00-40
-      updated: 2026-12-10-04-46-47
+      updated: 2026-12-18-16-33-51
       followers: 172
       likes: 60
     - service: vk
@@ -6384,7 +6386,7 @@
       id: BTOOO4ND_81
       mediaId: '17880398932035643'
       published: 2017-04-23-09-06-28
-      updated: 2026-12-10-04-46-47
+      updated: 2026-12-18-16-33-50
       followers: 172
       likes: 55
     - service: vk
@@ -6415,7 +6417,7 @@
       id: BTQ2XVdDO6L
       mediaId: '17878830856027650'
       published: 2017-04-24-09-35-38
-      updated: 2026-12-10-04-46-46
+      updated: 2026-12-18-16-33-49
       followers: 172
       likes: 55
     - service: vk
@@ -6466,7 +6468,7 @@
       id: BTTICgXDXmf
       mediaId: '17854139413193785'
       published: 2017-04-25-06-48-33
-      updated: 2026-12-10-04-46-45
+      updated: 2026-12-18-16-33-48
       followers: 172
       likes: 60
     - service: vk
@@ -6524,7 +6526,7 @@
       id: BTVyiFijUKs
       mediaId: '17865286210081004'
       published: 2017-04-26-07-38-21
-      updated: 2026-12-10-04-46-45
+      updated: 2026-12-18-16-33-47
       followers: 172
       likes: 75
     - service: vk
@@ -6590,7 +6592,7 @@
       id: BTYfIxOjZg3
       mediaId: '17854355353186088'
       published: 2017-04-27-08-46-35
-      updated: 2026-12-10-04-46-44
+      updated: 2026-12-18-16-33-46
       followers: 172
       likes: 56
     - service: vk
@@ -6676,7 +6678,7 @@
       id: BTalkVND0Lj
       mediaId: '17865202315085808'
       published: 2017-04-28-04-21-16
-      updated: 2026-12-10-04-46-43
+      updated: 2026-12-18-16-33-45
       followers: 172
       likes: 54
     - service: vk
@@ -6731,7 +6733,7 @@
       id: BTdtPkKDR9N
       mediaId: '17866958740124251'
       published: 2017-04-29-09-26-03
-      updated: 2026-12-10-04-46-42
+      updated: 2026-12-18-16-33-44
       followers: 172
       likes: 69
     - service: vk
@@ -6785,7 +6787,7 @@
       id: BTgPnBsDnCq
       mediaId: '17854697623171805'
       published: 2017-04-30-09-04-50
-      updated: 2026-12-10-04-46-42
+      updated: 2026-12-18-16-33-43
       followers: 172
       likes: 73
     - service: vk
@@ -6842,7 +6844,7 @@
       id: BTi1nVsjZdM
       mediaId: '17873314318064538'
       published: 2017-05-01-09-15-24
-      updated: 2026-12-10-04-46-41
+      updated: 2026-12-18-16-33-42
       followers: 172
       likes: 55
     - service: vk
@@ -6875,7 +6877,7 @@
       id: BTlC09gDc9-
       mediaId: '17856376969151483'
       published: 2017-05-02-05-49-20
-      updated: 2026-12-10-04-46-40
+      updated: 2026-12-18-16-33-41
       followers: 173
       likes: 62
     - service: vk
@@ -6901,7 +6903,7 @@
       id: BToBhOEDGBg
       mediaId: '17865703555086591'
       published: 2017-05-03-09-35-38
-      updated: 2026-12-10-04-46-40
+      updated: 2026-12-18-16-33-40
       followers: 174
       likes: 64
       comments: !c iw2AkZPLQnW83znzgAClbDNua3WqdGhhbmsgeW91IQM=
@@ -7010,7 +7012,7 @@
       id: BTqhBN1D91G
       mediaId: '17857995247143565'
       published: 2017-05-04-08-49-22
-      updated: 2026-12-10-04-46-38
+      updated: 2026-12-18-16-33-39
       followers: 175
       likes: 59
     - service: vk
@@ -7090,7 +7092,7 @@
       id: BTs9UQPDJLG
       mediaId: '17879363173043410'
       published: 2017-05-05-07-35-06
-      updated: 2026-12-10-04-46-38
+      updated: 2026-12-18-16-33-38
       followers: 175
       likes: 61
       comments: !c iw+AkZPLQnW9g79iAACqamF1ZmZyZWphbalCZWF1dGlmdWwD
@@ -7117,7 +7119,7 @@
       id: BTvMA-vjmOh
       mediaId: '17856541657148141'
       published: 2017-05-06-04-22-02
-      updated: 2026-12-10-04-46-37
+      updated: 2026-12-18-16-33-37
       followers: 175
       likes: 58
     - service: vk
@@ -7171,7 +7173,7 @@
       code: BTyQ7NWD3MK
       mediaId: '17866052908092301'
       published: 2017-05-07-09-02-39
-      updated: 2026-12-10-04-46-36
+      updated: 2026-12-18-16-33-36
       followers: 176
       likes: 51
     - service: vk
@@ -7233,7 +7235,7 @@
       id: BT0zP5AjPDU
       mediaId: '17880823381008990'
       published: 2017-05-08-08-41-03
-      updated: 2026-12-10-04-46-35
+      updated: 2026-12-18-16-33-35
       followers: 178
       likes: 65
     - service: vk
@@ -7317,7 +7319,7 @@
       id: BT3aibiDN0B
       mediaId: '17855750581165466'
       published: 2017-05-09-09-02-51
-      updated: 2026-12-10-04-46-35
+      updated: 2026-12-18-16-33-34
       followers: 178
       likes: 86
       comments: !c |-
@@ -7429,7 +7431,7 @@
       id: BT59fN0D0tm
       mediaId: '17880567262056529'
       published: 2017-05-10-08-46-44
-      updated: 2026-12-10-04-46-34
+      updated: 2026-12-18-16-33-33
       followers: 178
       likes: 65
       comments: !c ixWAkZPLQnW/IIvlgACrc3ludGF4M3JydXK0RnJlZSBhbGwgdGhlIHNsYXZlcyED
@@ -7519,7 +7521,7 @@
       id: BT8Y5hzjtQ7
       mediaId: '17856614053155049'
       published: 2017-05-11-07-24-44
-      updated: 2026-12-10-04-46-33
+      updated: 2026-12-18-16-33-31
       followers: 178
       likes: 63
     - service: vk
@@ -7549,7 +7551,7 @@
       id: BT_IQ_IDBHB
       mediaId: '17868699610106085'
       published: 2017-05-12-08-57-07
-      updated: 2026-12-10-04-46-32
+      updated: 2026-12-18-16-33-31
       followers: 178
       likes: 65
       comments: !c |-
@@ -7579,7 +7581,7 @@
       id: BUBziOwjjJc
       mediaId: '17869113277100852'
       published: 2017-05-13-09-53-41
-      updated: 2026-12-10-04-46-31
+      updated: 2026-12-18-16-33-29
       followers: 178
       likes: 59
       comments: !c |-
@@ -7635,7 +7637,7 @@
       id: BUEUMuOjtTo
       mediaId: '17881199458033485'
       published: 2017-05-14-09-17-35
-      updated: 2026-12-10-04-46-30
+      updated: 2026-12-18-16-33-28
       followers: 178
       likes: 57
     - service: vk
@@ -7724,7 +7726,7 @@
       id: BUG3cZnD1DK
       mediaId: '17869321045098474'
       published: 2017-05-15-09-04-03
-      updated: 2026-12-10-04-46-29
+      updated: 2026-12-18-16-33-27
       followers: 178
       likes: 52
     - service: vk
@@ -7813,7 +7815,7 @@
       id: BUJVeyhjb-N
       mediaId: '17880404230037277'
       published: 2017-05-16-08-05-00
-      updated: 2026-12-10-04-46-28
+      updated: 2026-12-18-16-33-26
       followers: 178
       likes: 62
     - service: vk
@@ -7874,7 +7876,7 @@
       id: BUMBZg4jSWB
       mediaId: '17859137539142973'
       published: 2017-05-17-09-07-14
-      updated: 2026-12-10-04-46-27
+      updated: 2026-12-18-16-33-25
       followers: 178
       likes: 65
     - service: vk
@@ -7903,7 +7905,7 @@
       id: BUOlqpUDVgf
       mediaId: '17880548941005316'
       published: 2017-05-18-09-02-38
-      updated: 2026-12-10-04-46-27
+      updated: 2026-12-18-16-33-24
       followers: 178
       likes: 57
     - service: vk
@@ -8002,7 +8004,7 @@
       id: BURIM6vDb3r
       mediaId: '17858869927130950'
       published: 2017-05-19-08-42-53
-      updated: 2026-12-10-04-46-26
+      updated: 2026-12-18-16-33-23
       followers: 178
       likes: 57
     - service: vk
@@ -8032,7 +8034,7 @@
       id: BUTvUYijqU8
       mediaId: '17869482838105138'
       published: 2017-05-20-09-03-10
-      updated: 2026-12-10-04-46-25
+      updated: 2026-12-18-16-33-22
       followers: 178
       likes: 56
     - service: vk
@@ -8096,7 +8098,7 @@
       id: BUWOl0YjaUz
       mediaId: '17870312788100964'
       published: 2017-05-21-08-14-55
-      updated: 2026-12-10-04-46-24
+      updated: 2026-12-18-16-33-21
       followers: 178
       likes: 61
     - service: vk
@@ -8149,7 +8151,7 @@
       id: BUYZRJcDbjz
       mediaId: '17859308140138957'
       published: 2017-05-22-04-26-42
-      updated: 2026-12-10-04-46-24
+      updated: 2026-12-18-16-33-20
       followers: 178
       likes: 58
     - service: vk
@@ -8210,7 +8212,7 @@
       id: BUbel3zDkf_
       mediaId: '17869913752104270'
       published: 2017-05-23-09-10-56
-      updated: 2026-12-10-04-46-23
+      updated: 2026-12-18-16-33-19
       followers: 178
       likes: 60
       comments: !c iw2AkZPLQnXDZpQpgACpZ29ibGluLXVrpuKYoO+4jwM=
@@ -8270,7 +8272,7 @@
       id: BUd_0EqDzzK
       mediaId: '17869738588098277'
       published: 2017-05-24-08-39-43
-      updated: 2026-12-10-04-46-21
+      updated: 2026-12-18-16-33-17
       followers: 178
       likes: 56
     - service: vk
@@ -8355,7 +8357,7 @@
       id: BUgnc0SD-Fn
       mediaId: '17881413106006284'
       published: 2017-05-25-09-04-33
-      updated: 2026-12-10-04-46-21
+      updated: 2026-12-18-16-33-17
       followers: 178
       likes: 65
     - service: vk
@@ -8414,7 +8416,7 @@
       id: BUjDXqGDVnz
       mediaId: '17858109895144694'
       published: 2017-05-26-07-46-59
-      updated: 2026-12-10-04-46-20
+      updated: 2026-12-18-16-33-16
       followers: 178
       likes: 54
     - service: vk
@@ -8444,7 +8446,7 @@
       id: BUlgFZOj0g0
       mediaId: '17872929931077010'
       published: 2017-05-27-06-36-23
-      updated: 2026-12-10-04-46-19
+      updated: 2026-12-18-16-33-15
       followers: 179
       likes: 56
     - service: vk
@@ -8474,7 +8476,7 @@
       id: BUoeWBsjSOV
       mediaId: '17867698450090526'
       published: 2017-05-28-10-18-54
-      updated: 2026-12-10-04-46-18
+      updated: 2026-12-18-16-33-14
       followers: 179
       likes: 75
       comments: !c CxOAkZPLQnXFDeqsgACqamF1ZmZyZWphbbBTbyBiZWF1dGlmdWwgeCcoAw==
@@ -8540,7 +8542,7 @@
       id: BUrAom1jWMD
       mediaId: '17859896359138809'
       published: 2017-05-29-09-57-01
-      updated: 2026-12-10-04-46-17
+      updated: 2026-12-18-16-33-12
       followers: 179
       likes: 61
     - service: vk
@@ -8614,7 +8616,7 @@
       id: BUtfliEjIJ1
       mediaId: '17842630315198731'
       published: 2017-05-30-09-05-57
-      updated: 2026-12-10-04-46-16
+      updated: 2026-12-18-16-33-11
       followers: 179
       likes: 55
     - service: vk
@@ -8680,7 +8682,7 @@
       id: BUv_1mHDIES
       mediaId: '17860134193131154'
       published: 2017-05-31-08-26-15
-      updated: 2026-12-10-04-46-16
+      updated: 2026-12-18-16-33-10
       followers: 180
       likes: 55
       comments: !c |-
@@ -8744,7 +8746,7 @@
       id: BUysEf5jA2Z
       mediaId: '17873403373078969'
       published: 2017-06-01-09-31-15
-      updated: 2026-12-10-04-46-14
+      updated: 2026-12-18-16-33-09
       followers: 180
       likes: 54
     - service: vk
@@ -8772,7 +8774,7 @@
       id: BU1WeeEjfN2
       mediaId: '17842798618197392'
       published: 2017-06-02-10-20-16
-      updated: 2026-12-10-04-46-14
+      updated: 2026-12-18-16-33-08
       followers: 180
       likes: 46
     - service: vk
@@ -8873,7 +8875,7 @@
       id: BU31Vq8D-s3
       mediaId: '17878323253069917'
       published: 2017-06-03-09-28-26
-      updated: 2026-12-10-04-46-13
+      updated: 2026-12-18-16-33-07
       followers: 180
       likes: 65
     - service: vk
@@ -8929,7 +8931,7 @@
       id: BU6XP6PjrYK
       mediaId: '17882478715043757'
       published: 2017-06-04-09-03-14
-      updated: 2026-12-10-04-46-12
+      updated: 2026-12-18-16-33-06
       followers: 181
       likes: 67
       comments: !c iw2AkZPLQnXHON6LgACrc3ludGF4M3JydXKk8J+YjQM=
@@ -8961,7 +8963,7 @@
       id: BU857Ruju2V
       mediaId: '17868435508095744'
       published: 2017-06-05-08-44-44
-      updated: 2026-12-10-04-46-11
+      updated: 2026-12-18-16-33-04
       followers: 181
       likes: 44
     - service: vk
@@ -9051,7 +9053,7 @@
       id: BU_m468DHuX
       mediaId: '17858090503183303'
       published: 2017-06-06-09-56-06
-      updated: 2026-12-10-04-46-11
+      updated: 2026-12-18-16-33-03
       followers: 181
       likes: 63
     - service: vk
@@ -9108,7 +9110,7 @@
       id: BVCJ8xHDrD1
       mediaId: '17877443368070767'
       published: 2017-06-07-09-40-57
-      updated: 2026-12-10-04-46-10
+      updated: 2026-12-18-16-33-01
       followers: 181
       likes: 45
     - service: vk
@@ -9199,7 +9201,7 @@
       id: BVEwivGDjp5
       mediaId: '17878301884065362'
       published: 2017-06-08-09-56-39
-      updated: 2026-12-10-04-46-09
+      updated: 2026-12-18-16-33-00
       followers: 181
       likes: 54
       comments: !c |-
@@ -9228,7 +9230,7 @@
       id: BVHX33BjjNG
       mediaId: '17883131902032208'
       published: 2017-06-09-10-18-49
-      updated: 2026-12-10-04-46-08
+      updated: 2026-12-18-16-32-59
       followers: 181
       likes: 50
     - service: vk
@@ -9286,7 +9288,7 @@
       id: BVJ8asqDoaZ
       mediaId: '17858037517170965'
       published: 2017-06-10-10-16-37
-      updated: 2026-12-10-04-46-07
+      updated: 2026-12-18-16-32-58
       followers: 181
       likes: 57
     - service: vk
@@ -9339,7 +9341,7 @@
       id: BVMW6uADMz_
       mediaId: '17861575543136479'
       published: 2017-06-11-08-46-40
-      updated: 2026-12-10-04-46-07
+      updated: 2026-12-18-16-32-57
       followers: 181
       likes: 71
     - service: vk
@@ -9369,7 +9371,7 @@
       id: BVPEU_EDX2r
       mediaId: '17885268082029202'
       published: 2017-06-12-10-01-57
-      updated: 2026-12-10-04-46-06
+      updated: 2026-12-18-16-32-56
       followers: 181
       likes: 50
     - service: vk
@@ -9404,7 +9406,7 @@
       id: BVRq3-gD7aJ
       mediaId: '17883483580037808'
       published: 2017-06-13-10-17-15
-      updated: 2026-12-10-04-46-05
+      updated: 2026-12-18-16-32-55
       followers: 181
       likes: 52
     - service: vk
@@ -9471,7 +9473,7 @@
       id: BVUJFMKD7Cn
       mediaId: '17844089356199133'
       published: 2017-06-14-09-19-41
-      updated: 2026-12-10-04-46-05
+      updated: 2026-12-18-16-32-54
       followers: 181
       likes: 58
       comments: !c |-
@@ -9507,7 +9509,7 @@
       id: BVWwjAaDKUE
       mediaId: '17884594912020011'
       published: 2017-06-15-09-43-01
-      updated: 2026-12-10-04-46-03
+      updated: 2026-12-18-16-32-52
       followers: 181
       likes: 59
     - service: vk
@@ -9536,7 +9538,7 @@
       id: BVZNCu5DtBk
       mediaId: '17872291573118305'
       published: 2017-06-16-08-30-30
-      updated: 2026-12-10-04-46-02
+      updated: 2026-12-18-16-32-51
       followers: 181
       likes: 64
     - service: vk
@@ -9567,7 +9569,7 @@
       id: BVb7U63j0AD
       mediaId: '17884713823014177'
       published: 2017-06-17-09-53-25
-      updated: 2026-12-10-04-46-01
+      updated: 2026-12-18-16-32-50
       followers: 182
       likes: 59
       comments: !c Cw2AkZPLQnXLWpBSAAClbDNua3WpaXRzIEdyZWF0Aw==
@@ -9618,7 +9620,7 @@
       id: BVef-PFDgLw
       mediaId: '17859119206189162'
       published: 2017-06-18-09-52-07
-      updated: 2026-12-10-04-46-00
+      updated: 2026-12-18-16-32-49
       followers: 183
       likes: 53
     - service: vk
@@ -9647,7 +9649,7 @@
       id: BVhARdRjtxh
       mediaId: '17860608670157980'
       published: 2017-06-19-09-12-51
-      updated: 2026-12-10-04-45-59
+      updated: 2026-12-18-16-32-48
       followers: 183
       likes: 75
     - service: vk
@@ -9712,7 +9714,7 @@
       id: BVjreN8j6PO
       mediaId: '17861023939151576'
       published: 2017-06-20-10-08-48
-      updated: 2026-12-10-04-45-59
+      updated: 2026-12-18-16-32-47
       followers: 183
       likes: 54
       comments: !c |-
@@ -9753,7 +9755,7 @@
       id: BVmJpE9jSWG
       mediaId: '17873406850128270'
       published: 2017-06-21-09-10-55
-      updated: 2026-12-10-04-45-58
+      updated: 2026-12-18-16-32-45
       followers: 183
       likes: 57
       comments: !c CwuAkZPLQnXMpru4gAClbDNua3WlbW9vZHkD
@@ -9808,7 +9810,7 @@
       id: BVos0xMjGAw
       mediaId: '17872116574126854'
       published: 2017-06-22-08-56-50
-      updated: 2026-12-10-04-45-57
+      updated: 2026-12-18-16-32-44
       followers: 183
       likes: 54
     - service: vk
@@ -9834,7 +9836,7 @@
       id: BVrSHbUj-IW
       mediaId: '17885358151005893'
       published: 2017-06-23-09-01-10
-      updated: 2026-12-10-04-45-56
+      updated: 2026-12-18-16-32-43
       followers: 183
       likes: 58
     - service: vk
@@ -9938,7 +9940,7 @@
       id: BVuARDAjhD4
       mediaId: '17884869976039057'
       published: 2017-06-24-10-22-55
-      updated: 2026-12-10-04-45-55
+      updated: 2026-12-18-16-32-42
       followers: 183
       likes: 52
     - service: vk
@@ -9992,7 +9994,7 @@
       id: BVwhJnrDLbo
       mediaId: '17885816401037360'
       published: 2017-06-25-09-48-44
-      updated: 2026-12-10-04-45-55
+      updated: 2026-12-18-16-32-41
       followers: 184
       likes: 60
     - service: vk
@@ -10052,7 +10054,7 @@
       id: BVzIxzXj8mN
       mediaId: '17887482493031337'
       published: 2017-06-26-10-13-30
-      updated: 2026-12-10-04-45-54
+      updated: 2026-12-18-16-32-40
       followers: 184
       likes: 65
     - service: vk
@@ -10111,7 +10113,7 @@
       id: BV1flatjVUU
       mediaId: '17860015963169493'
       published: 2017-06-27-08-11-16
-      updated: 2026-12-10-04-45-53
+      updated: 2026-12-18-16-32-39
       followers: 184
       likes: 67
       comments: !c ixaAkZPLQnZEWx1kAACrbXloaWdoLXRlY2i2dml2ZSBsYSB0ZWNobm9sb2dpZSAhIQM=
@@ -10181,7 +10183,7 @@
       id: BV4Em9ijWux
       mediaId: '17874033550115251'
       published: 2017-06-28-08-13-16
-      updated: 2026-12-10-04-45-52
+      updated: 2026-12-18-16-32-38
       followers: 184
       likes: 59
     - service: vk
@@ -10210,7 +10212,7 @@
       id: BV61ZaHjl-m
       mediaId: '17861331220178215'
       published: 2017-06-29-09-58-04
-      updated: 2026-12-10-04-45-51
+      updated: 2026-12-18-16-32-36
       followers: 185
       likes: 53
       comments: !c |-
@@ -10270,7 +10272,7 @@
       id: BV9WXw3DKxY
       mediaId: '17887565731020251'
       published: 2017-06-30-09-24-41
-      updated: 2026-12-10-04-45-50
+      updated: 2026-12-18-16-32-35
       followers: 185
       likes: 51
     - service: vk
@@ -10360,7 +10362,7 @@
       id: BV_5E3ZDjxJ
       mediaId: '17886753547052761'
       published: 2017-07-01-09-06-25
-      updated: 2026-12-10-04-45-49
+      updated: 2026-12-18-16-32-33
       followers: 185
       likes: 47
       comments: !c |-
@@ -10391,7 +10393,7 @@
       id: BWCdT_PDw9I
       mediaId: '17874738397113536'
       published: 2017-07-02-09-01-32
-      updated: 2026-12-10-04-45-48
+      updated: 2026-12-18-16-32-31
       followers: 185
       likes: 52
     - service: vk
@@ -10421,7 +10423,7 @@
       id: BWE8IcMjA52
       mediaId: '17887898323006542'
       published: 2017-07-03-08-09-19
-      updated: 2026-12-10-04-45-47
+      updated: 2026-12-18-16-32-30
       followers: 185
       likes: 55
       comments: !c Cw2AkZPLQnXQgWFDgAClbDNua3WpVGhhbmsgeW91Aw==
@@ -10448,7 +10450,7 @@
       id: BWHlMMlDoHo
       mediaId: '17887525483042184'
       published: 2017-07-04-08-46-35
-      updated: 2026-12-10-04-45-46
+      updated: 2026-12-18-16-32-28
       followers: 186
       likes: 64
       comments: !c |-
@@ -10509,7 +10511,7 @@
       id: BWKHtX6jJT8
       mediaId: '17875252255116009'
       published: 2017-07-05-08-26-41
-      updated: 2026-12-09-13-51-46
+      updated: 2026-12-18-16-32-26
       followers: 186
       likes: 53
     - service: vk
@@ -10587,7 +10589,7 @@
       id: BWM1QxDjnkl
       mediaId: '17887072807024329'
       published: 2017-07-06-09-43-13
-      updated: 2026-12-09-13-51-45
+      updated: 2026-12-18-16-32-25
       followers: 186
       likes: 63
     - service: vk
@@ -10657,7 +10659,7 @@
       id: BWPUM15j2T1
       mediaId: '17887832467045931'
       published: 2017-07-07-08-52-02
-      updated: 2026-12-09-13-51-43
+      updated: 2026-12-18-16-32-24
       followers: 186
       likes: 68
     - service: vk

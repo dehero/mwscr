@@ -560,7 +560,7 @@ ansis:
   profiles:
     - service: tg
       id: '517050552'
-      updated: 2026-12-18-10-53-10
+      updated: 2026-12-18-16-32-44
       accessHash: '5231096655311395455'
       username: ansis
       name: ansis
@@ -1421,10 +1421,10 @@ daemon-tools:
   profiles:
     - service: vk
       id: '1066853973'
-      updated: 2026-11-20-14-29-12
+      updated: 2026-12-18-16-34-17
       username: id1066853973
-      name: Daemon Tools
-      avatar: store:/avatars/vk-012835a3.jpg
+      avatar: store:/avatars/vk-7f160215.jpg
+      deleted: true
 dagoth-ur:
   profiles:
     - service: tg
@@ -1543,7 +1543,7 @@ darkness-rifho:
       deleted: true
     - service: tg
       id: '5704974271'
-      updated: 2026-12-18-10-54-25
+      updated: 2026-12-18-16-32-34
       accessHash: '3506423524566292179'
       username: C4H6O4
       name: Уна
@@ -1642,7 +1642,7 @@ dehero:
       avatar: store:/avatars/gh-c8afe641.jpg
     - service: vk
       id: '3652910'
-      updated: 2026-12-18-10-55-08
+      updated: 2026-12-18-16-32-30
       username: dehero
       name: Антон Курьянов
       avatar: store:/avatars/vk-00bb5317.jpg
@@ -2402,7 +2402,7 @@ fadeev-alexxx:
   profiles:
     - service: vk
       id: '305246543'
-      updated: 2026-12-17-20-57-40
+      updated: 2026-12-18-16-32-27
       username: fadeev_alexxx
       name: Алексей Фадеев
       avatar: store:/avatars/vk-6a4ed023.jpg
@@ -3322,7 +3322,7 @@ ivan-uralov:
   profiles:
     - service: vk
       id: '16497155'
-      updated: 2026-12-18-10-52-21
+      updated: 2026-12-18-16-32-27
       username: id16497155
       name: Иван Уралов
       avatar: store:/avatars/vk-51775759.jpg
@@ -3475,7 +3475,7 @@ joderpedr0:
 john-marston18731911:
   profiles:
     - service: ig
-      updated: 2026-11-20-14-29-00
+      updated: 2026-12-18-16-34-15
       username: john.marston18731911
 johnmara:
   profiles:
@@ -3563,7 +3563,7 @@ july31:
   profiles:
     - service: vk
       id: '1105909109'
-      updated: 2026-12-18-10-52-12
+      updated: 2026-12-18-16-32-25
       username: july31
       name: Иван Пластинин
       avatar: store:/avatars/vk-799f77a4.jpg
@@ -3685,7 +3685,7 @@ kevy-c:
   profiles:
     - service: tg
       id: '5067683234'
-      updated: 2026-12-18-10-52-20
+      updated: 2026-12-18-16-32-24
       accessHash: '-903667913374325979'
       username: thedash35
       name: Dash
@@ -4020,6 +4020,11 @@ loftydelusion:
       username: Loftydelusion
       name: Ꭰelusion‌
       avatar: store:/avatars/tg-5841412714251621726.jpg
+logan-stephens5150:
+  profiles:
+    - service: ig
+      updated: 2026-12-18-16-32-21
+      username: logan_stephens5150
 logodesign-logodaku:
   profiles:
     - service: ig
@@ -5320,7 +5325,7 @@ parlsey:
 partizan-ussr:
   profiles:
     - service: ig
-      updated: 2026-11-20-14-32-15
+      updated: 2026-12-18-16-34-15
       username: partizan_ussr
 patrickthebest08:
   profiles:
@@ -5434,7 +5439,7 @@ pkellerman:
   profiles:
     - service: vk
       id: '11823909'
-      updated: 2026-12-18-10-53-16
+      updated: 2026-12-18-16-32-36
       username: pkellerman
       name: Антон Подлужный
       avatar: store:/avatars/vk-cb658cbf.jpg
@@ -6110,7 +6115,7 @@ sergey-b:
   profiles:
     - service: vk
       id: '889222999'
-      updated: 2026-12-18-10-55-09
+      updated: 2026-12-18-16-32-30
       username: id889222999
       avatar: store:/avatars/vk-7f160215.jpg
       deleted: true
@@ -6124,7 +6129,7 @@ sergey-b-2:
   profiles:
     - service: vk
       id: '1077446394'
-      updated: 2026-12-18-10-52-41
+      updated: 2026-12-18-16-32-26
       username: id1077446394
       name: Сергей Б
       avatar: store:/avatars/vk-37ccb8f9.jpg
@@ -6333,7 +6338,7 @@ slavaisaykin:
   profiles:
     - service: vk
       id: '64157384'
-      updated: 2026-12-18-10-55-13
+      updated: 2026-12-18-16-32-33
       username: slavaisaykin
       name: Слава Исайкин
       avatar: store:/avatars/vk-f145c72b.jpg
@@ -6490,11 +6495,11 @@ sonnykotya:
   profiles:
     - service: tg
       id: '7937963458'
-      updated: 2026-12-10-20-25-36
+      updated: 2026-12-18-16-32-33
       accessHash: '6311850478953577755'
       username: sonnykotya
       name: дракоша
-      avatar: store:/avatars/tg-5249124629505321402.jpg
+      avatar: store:/avatars/tg-5269651545228256495.jpg
 sothaseel:
   profiles:
     - service: ig
@@ -8182,7 +8187,7 @@ zhechka-drv:
   profiles:
     - service: tg
       id: '5876502612'
-      updated: 2026-12-18-10-54-13
+      updated: 2026-12-18-16-32-44
       accessHash: '1326663562799751033'
       deleted: true
 zhelnovpv:
