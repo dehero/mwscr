@@ -2427,7 +2427,7 @@
     - service: vk
       id: 2147
       published: 2025-02-24-18-11-42
-      updated: 2026-12-11-10-44-39
+      updated: 2026-12-18-20-53-40
       followers: 1124
       likes: 35
       views: 457
@@ -3748,7 +3748,7 @@
     - service: vk
       id: 2072
       published: 2025-01-19-18-09-17
-      updated: 2026-12-11-10-45-47
+      updated: 2026-12-18-20-54-02
       followers: 1054
       likes: 43
       views: 413
@@ -5640,7 +5640,7 @@
     - service: vk
       id: 2075
       published: 2025-01-21-18-11-42
-      updated: 2026-12-11-10-45-45
+      updated: 2026-12-18-20-54-00
       followers: 1054
       likes: 52
       views: 592
@@ -8411,7 +8411,7 @@
     - service: vk
       id: 2067
       published: 2025-01-15-18-10-29
-      updated: 2026-12-11-10-45-52
+      updated: 2026-12-18-20-54-06
       followers: 1053
       likes: 45
       views: 550
@@ -9998,7 +9998,7 @@
     - service: vk
       id: 2179
       published: 2025-03-08-18-08-14
-      updated: 2026-12-11-10-44-20
+      updated: 2026-12-18-20-53-33
       followers: 1174
       likes: 61
       views: 534
@@ -10613,10 +10613,10 @@
     - service: vk
       id: 2269
       published: 2025-04-11-18-22-27
-      updated: 2026-12-11-10-42-57
+      updated: 2026-12-18-20-53-09
       followers: 1247
       likes: 59
-      views: 570
+      views: 571
       reposts: 6
       comments: !c |-
         G4gA+B2J6caCfOzYLxUaz1e3wAJdoEPfrCkLJNCbRCNL3scg21ZSEYMhPcODR9202bFnlhS0tWV3
@@ -12744,7 +12744,7 @@
     - service: vk
       id: 2144
       published: 2025-02-22-18-12-14
-      updated: 2026-12-11-10-44-43
+      updated: 2026-12-18-20-53-42
       followers: 1116
       likes: 53
       views: 555
@@ -13509,7 +13509,7 @@
     - service: vk
       id: 2205
       published: 2025-03-18-18-12-44
-      updated: 2026-12-11-10-44-00
+      updated: 2026-12-18-20-53-23
       followers: 1191
       likes: 52
       views: 600
@@ -16411,6 +16411,23 @@
       updated: 2026-12-17-03-41-20
       likes: 1
       views: 238
+    - service: ig
+      id: DhGqSK_j_O-
+      mediaId: '18023095388953986'
+      published: 2026-12-18-20-55-47
+      followers: 4688
+    - service: vk
+      id: 3839
+      published: 2026-12-18-20-55-54
+      followers: 1470
+    - service: tg
+      id: 1409
+      published: 2026-12-18-20-56-00
+      followers: 954
+    - service: mx
+      id: '1797627365388'
+      published: 2026-12-18-20-56-06
+      followers: 48
 2018-10-20-the-mead-hall:
   title: The Mead Hall
   titleRu: Медовый зал
@@ -18711,7 +18728,7 @@
     - service: vk
       id: 2069
       published: 2025-01-17-18-52-43
-      updated: 2026-12-11-10-45-50
+      updated: 2026-12-18-20-54-05
       followers: 1053
       likes: 38
       views: 358
