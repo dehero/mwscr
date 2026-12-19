@@ -2466,9 +2466,9 @@
       id: DgleDdyDDbK
       mediaId: '17921621253467360'
       published: 2026-12-05-23-33-58
-      updated: 2026-12-12-19-02-12
+      updated: 2026-12-19-19-24-07
       followers: 4613
-      likes: 450
+      likes: 472
       comments: !c |-
         G94AQOTvx9VP8a00HUQGmeG6DcAhlA1p64VyOjnhwPiLsrI0sAAsLEtTzm0MHc12RJ0QV7fR8C0q
         4n+1HoSWEUc+7kmG8sWL3R+DsCf93mZALJMuLZ78Yx2tPfFAGMntcKY+ZINDlFJiSDly4ABJ0pPx
@@ -2477,10 +2477,10 @@
     - service: vk
       id: 3820
       published: 2026-12-05-23-34-04
-      updated: 2026-12-12-19-02-14
+      updated: 2026-12-19-19-24-13
       followers: 1466
-      likes: 41
-      views: 522
+      likes: 43
+      views: 542
       reposts: 3
       comments: !c |-
         G6IA6C0OeBPLZSUQd9SL6VFtjFDp8LzdjvCHQUcexbcVRG2HUcAlWBo3T97Dg5obpXSaISkbGz54
@@ -2489,10 +2489,10 @@
     - service: tg
       id: 1403
       published: 2026-12-05-23-34-09
-      updated: 2026-12-12-19-02-09
+      updated: 2026-12-19-19-24-06
       followers: 954
-      likes: 42
-      views: 311
+      likes: 47
+      views: 426
     - service: mx
       id: '1796513654231'
       published: 2026-12-05-23-34-14
