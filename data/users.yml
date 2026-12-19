@@ -560,7 +560,7 @@ ansis:
   profiles:
     - service: tg
       id: '517050552'
-      updated: 2026-12-19-19-26-09
+      updated: 2026-12-19-22-37-52
       accessHash: '5231096655311395455'
       username: ansis
       name: ansis
@@ -648,7 +648,7 @@ artem-solovev:
   profiles:
     - service: vk
       id: '733007624'
-      updated: 2026-12-19-09-46-27
+      updated: 2026-12-19-22-38-01
       username: id733007624
       name: Twin Lamps
       avatar: store:/avatars/vk-d5fe3159.jpg
@@ -2402,10 +2402,10 @@ fadeev-alexxx:
   profiles:
     - service: vk
       id: '305246543'
-      updated: 2026-12-18-20-53-03
+      updated: 2026-12-19-22-37-59
       username: fadeev_alexxx
       name: Алексей Фадеев
-      avatar: store:/avatars/vk-6a4ed023.jpg
+      avatar: store:/avatars/vk-a4fb675c.jpg
 fainebrayne:
   profiles:
     - service: ig
@@ -3322,10 +3322,10 @@ ivan-uralov:
   profiles:
     - service: vk
       id: '16497155'
-      updated: 2026-12-19-19-24-44
+      updated: 2026-12-19-22-37-59
       username: id16497155
       name: Иван Уралов
-      avatar: store:/avatars/vk-51775759.jpg
+      avatar: store:/avatars/vk-2f752bb1.jpg
 ivanovic:
   profiles:
     - service: tg
@@ -3563,7 +3563,7 @@ july31:
   profiles:
     - service: vk
       id: '1105909109'
-      updated: 2026-12-19-19-24-32
+      updated: 2026-12-19-22-37-54
       username: july31
       name: Иван Пластинин
       avatar: store:/avatars/vk-799f77a4.jpg
@@ -6134,7 +6134,7 @@ sergey-b-2:
   profiles:
     - service: vk
       id: '1077446394'
-      updated: 2026-12-19-19-24-46
+      updated: 2026-12-19-22-38-01
       username: id1077446394
       name: Сергей Б
       avatar: store:/avatars/vk-37ccb8f9.jpg
