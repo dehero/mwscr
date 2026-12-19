@@ -689,7 +689,7 @@ arya-stark:
   profiles:
     - service: vk
       id: '820702664'
-      updated: 2026-12-18-20-53-52
+      updated: 2026-12-19-03-40-20
       username: id820702664
       name: Арья Старк
       avatar: store:/avatars/vk-689aa89d.jpg
@@ -1642,7 +1642,7 @@ dehero:
       avatar: store:/avatars/gh-c8afe641.jpg
     - service: vk
       id: '3652910'
-      updated: 2026-12-19-00-00-34
+      updated: 2026-12-19-03-40-05
       username: dehero
       name: Антон Курьянов
       avatar: store:/avatars/vk-00bb5317.jpg
@@ -2358,7 +2358,7 @@ evil-kit:
   profiles:
     - service: vk
       id: '153155138'
-      updated: 2026-12-19-00-00-09
+      updated: 2026-12-19-03-40-04
       username: evil_kit
       name: Никита Метелкин
       avatar: store:/avatars/vk-adb64972.jpg
@@ -3322,7 +3322,7 @@ ivan-uralov:
   profiles:
     - service: vk
       id: '16497155'
-      updated: 2026-12-18-23-58-27
+      updated: 2026-12-19-03-38-28
       username: id16497155
       name: Иван Уралов
       avatar: store:/avatars/vk-51775759.jpg
@@ -3563,7 +3563,7 @@ july31:
   profiles:
     - service: vk
       id: '1105909109'
-      updated: 2026-12-18-23-58-26
+      updated: 2026-12-19-03-38-28
       username: july31
       name: Иван Пластинин
       avatar: store:/avatars/vk-799f77a4.jpg
@@ -4123,7 +4123,7 @@ lycanthropy:
   profiles:
     - service: vk
       id: '5386912'
-      updated: 2026-12-18-00-02-17
+      updated: 2026-12-19-03-39-11
       username: lycanthropy
       name: Филипп Суворов
       avatar: store:/avatars/vk-96cd2c06.jpg
@@ -5598,7 +5598,7 @@ pupushu:
 purelymetaphysicalbeing:
   profiles:
     - service: ig
-      updated: 2026-11-21-03-36-22
+      updated: 2026-12-19-03-40-21
       username: purelymetaphysicalbeing
 purple-flame-1985:
   profiles:
@@ -6129,7 +6129,7 @@ sergey-b-2:
   profiles:
     - service: vk
       id: '1077446394'
-      updated: 2026-12-18-20-53-02
+      updated: 2026-12-19-03-40-20
       username: id1077446394
       name: Сергей Б
       avatar: store:/avatars/vk-37ccb8f9.jpg
@@ -6520,10 +6520,10 @@ soulilight:
   profiles:
     - service: vk
       id: '347703822'
-      updated: 2026-12-19-00-00-39
+      updated: 2026-12-19-03-38-48
       username: soulilight
       name: Dima Boev
-      avatar: store:/avatars/vk-4a3f332e.jpg
+      avatar: store:/avatars/vk-281afeb3.jpg
 southtextman:
   profiles:
     - service: ig
@@ -7471,7 +7471,7 @@ user-36:
   profiles:
     - service: vk
       id: '227500203'
-      updated: 2026-12-19-00-00-34
+      updated: 2026-12-19-03-39-10
       username: id227500203
       avatar: store:/avatars/vk-7f160215.jpg
       deleted: true
