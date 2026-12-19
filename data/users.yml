@@ -664,7 +664,7 @@ artyom-karpov:
   profiles:
     - service: vk
       id: '178018548'
-      updated: 2026-11-29-02-46-41
+      updated: 2026-12-19-00-00-40
       username: id178018548
       name: Артём Карпов
       avatar: store:/avatars/vk-72fe5d60.jpg
@@ -1560,7 +1560,7 @@ daryna-dmytrenko:
   profiles:
     - service: vk
       id: '164064457'
-      updated: 2026-11-29-02-46-17
+      updated: 2026-12-19-00-00-16
       username: daryna_dmytrenko
       name: Дарина Дмитренко
       avatar: store:/avatars/vk-0d327853.jpg
@@ -1642,7 +1642,7 @@ dehero:
       avatar: store:/avatars/gh-c8afe641.jpg
     - service: vk
       id: '3652910'
-      updated: 2026-12-18-20-53-06
+      updated: 2026-12-19-00-00-34
       username: dehero
       name: Антон Курьянов
       avatar: store:/avatars/vk-00bb5317.jpg
@@ -2358,7 +2358,7 @@ evil-kit:
   profiles:
     - service: vk
       id: '153155138'
-      updated: 2026-11-29-11-09-22
+      updated: 2026-12-19-00-00-09
       username: evil_kit
       name: Никита Метелкин
       avatar: store:/avatars/vk-adb64972.jpg
@@ -3079,7 +3079,7 @@ idalexeyvav:
   profiles:
     - service: vk
       id: '417783044'
-      updated: 2026-12-10-20-27-15
+      updated: 2026-12-19-00-00-13
       username: idalexeyvav
       name: Алексей Вавилов
       avatar: store:/avatars/vk-6717456e.jpg
@@ -3322,10 +3322,10 @@ ivan-uralov:
   profiles:
     - service: vk
       id: '16497155'
-      updated: 2026-12-18-20-53-03
+      updated: 2026-12-18-23-58-27
       username: id16497155
       name: Иван Уралов
-      avatar: store:/avatars/vk-2f752bb1.jpg
+      avatar: store:/avatars/vk-51775759.jpg
 ivanovic:
   profiles:
     - service: tg
@@ -3563,7 +3563,7 @@ july31:
   profiles:
     - service: vk
       id: '1105909109'
-      updated: 2026-12-18-20-53-02
+      updated: 2026-12-18-23-58-26
       username: july31
       name: Иван Пластинин
       avatar: store:/avatars/vk-799f77a4.jpg
@@ -4204,7 +4204,7 @@ maks-perunov:
   profiles:
     - service: vk
       id: '35868942'
-      updated: 2026-12-16-16-24-59
+      updated: 2026-12-18-23-59-25
       username: id35868942
       name: Макс Перунов
       avatar: store:/avatars/vk-3bb92045.jpg
@@ -6520,7 +6520,7 @@ soulilight:
   profiles:
     - service: vk
       id: '347703822'
-      updated: 2026-12-18-04-10-36
+      updated: 2026-12-19-00-00-39
       username: soulilight
       name: Dima Boev
       avatar: store:/avatars/vk-4a3f332e.jpg
@@ -7471,7 +7471,7 @@ user-36:
   profiles:
     - service: vk
       id: '227500203'
-      updated: 2026-11-29-02-47-23
+      updated: 2026-12-19-00-00-34
       username: id227500203
       avatar: store:/avatars/vk-7f160215.jpg
       deleted: true
