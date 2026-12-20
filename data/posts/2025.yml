@@ -159,10 +159,10 @@
     - service: vk
       id: 3622
       published: 2026-10-16-19-21-50
-      updated: 2026-12-13-08-19-44
+      updated: 2026-12-20-13-53-07
       followers: 1456
-      likes: 64
-      views: 640
+      likes: 65
+      views: 643
       reposts: 1
       comments: !c |-
         G1QCoK0OeDPmKqGmdgNkqreD8PH/9Bdbwje+fZDAE8+wSTDC5FxVlR33u+OeQOKYQOK4jJtoaVMb
@@ -174,10 +174,10 @@
     - service: tg
       id: 1345
       published: 2026-10-16-19-21-55
-      updated: 2026-12-13-08-19-38
+      updated: 2026-12-20-13-52-58
       followers: 951
       likes: 63
-      views: 727
+      views: 734
     - service: mx
       id: '1792178520043'
       published: 2026-10-16-19-22-02
@@ -998,7 +998,7 @@
       id: DeSzRVwmD3e
       mediaId: '17989612188060202'
       published: 2026-10-10-00-30-59
-      updated: 2026-12-13-08-19-41
+      updated: 2026-12-20-13-53-02
       followers: 3379
       likes: 356
 2025-03-29-bridle-of-foreigners:
@@ -1043,18 +1043,18 @@
     - service: vk
       id: 3686
       published: 2026-10-30-18-20-39
-      updated: 2026-12-13-08-19-41
+      updated: 2026-12-20-13-53-05
       followers: 1462
       likes: 64
-      views: 679
+      views: 685
       reposts: 1
     - service: tg
       id: 1371
       published: 2026-10-30-18-20-44
-      updated: 2026-12-13-08-19-37
+      updated: 2026-12-20-13-52-58
       followers: 948
       likes: 49
-      views: 464
+      views: 471
     - service: mx
       id: '1793384447549'
       published: 2026-10-30-18-20-48
@@ -1063,9 +1063,9 @@
       id: DfIrkbcFGcU
       mediaId: '18069122609610430'
       published: 2026-10-30-22-42-39
-      updated: 2026-12-13-08-19-39
+      updated: 2026-12-20-13-53-01
       followers: 4029
-      likes: 252
+      likes: 253
       comments: !c |-
         G2QAQBQhyezUza+Esh/ctHRR5/EYm/KiEglL+IGCDThwiiTQVTb9cDQmRGr5r5vqG0+5cwfP1tTd
         MCbJl7hFVAepwin1wh5bhMMG4PVqtwq7yG2asNPqx8Sxghh/WUQWIYQA
@@ -1429,9 +1429,9 @@
       id: DgA3UW2jT8h
       mediaId: '18230498404337851'
       published: 2026-11-21-18-22-48
-      updated: 2026-12-13-08-19-38
+      updated: 2026-12-20-13-52-59
       followers: 4345
-      likes: 386
+      likes: 388
       comments: !c |-
         G5UBIByHcUyyUC+mhh2sue+zEHdt89DwPkgmb3qcoIku3sWiJlL90jDtydvdZZFkuSMNA+F7KCn4
         tgeMWy1pUUCBR5bXPLTg31033RXNX9vBSwnl7YiHN6r/qpvGDaOYjBEGmKSu5LNciIT0Pioogrg3
@@ -1441,18 +1441,18 @@
     - service: vk
       id: 3782
       published: 2026-11-21-18-22-54
-      updated: 2026-12-13-08-19-36
+      updated: 2026-12-20-13-52-58
       followers: 1465
       likes: 56
-      views: 563
+      views: 567
       reposts: 2
     - service: tg
       id: 1394
       published: 2026-11-21-18-22-58
-      updated: 2026-12-13-08-19-36
+      updated: 2026-12-20-13-52-55
       followers: 951
-      likes: 47
-      views: 457
+      likes: 48
+      views: 481
     - service: mx
       id: '1795285385130'
       published: 2026-11-21-18-23-05
