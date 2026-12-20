@@ -9894,9 +9894,9 @@
       id: Dg3A4BxnB77
       mediaId: '17895240882622304'
       published: 2026-12-12-19-05-19
-      updated: 2026-12-19-15-15-01
+      updated: 2026-12-20-18-00-36
       followers: 4655
-      likes: 413
+      likes: 424
       comments: !c |-
         GxQBABylR7Ukh8/nWevtrb58F1gXkIpG6A+dZN0IZhOqqLDnb5I+ai3QiO6P1RxMAQaalhT19m5w
         omFA3PMED4TjNg8Ke8qUgknK7Ve1PHv7XxRYUQ/psnUp2hvzF2q0Qs5IaOtxlG667aLW9gJ0kezZ
@@ -9905,18 +9905,18 @@
     - service: vk
       id: 3828
       published: 2026-12-12-19-05-25
-      updated: 2026-12-19-15-15-03
+      updated: 2026-12-20-18-00-35
       followers: 1469
       likes: 47
-      views: 498
+      views: 501
       reposts: 1
     - service: tg
       id: 1406
       published: 2026-12-12-19-05-29
-      updated: 2026-12-19-15-15-00
+      updated: 2026-12-20-18-00-32
       followers: 952
-      likes: 55
-      views: 400
+      likes: 56
+      views: 410
     - service: mx
       id: '1797102335459'
       published: 2026-12-12-19-05-35
@@ -15851,6 +15851,23 @@
       followers: 84
       likes: 9
       views: 153
+    - service: ig
+      id: DhLf3AHCU6j
+      mediaId: '18089124077529117'
+      published: 2026-12-20-18-00-53
+      followers: 4700
+    - service: vk
+      id: 3841
+      published: 2026-12-20-18-01-03
+      followers: 1468
+    - service: tg
+      id: 1411
+      published: 2026-12-20-18-01-08
+      followers: 953
+    - service: mx
+      id: '1797789673559'
+      published: 2026-12-20-18-01-14
+      followers: 49
 2017-10-07-hazy-ravine:
   title: Hazy Ravine
   titleRu: Туманное ущелье
