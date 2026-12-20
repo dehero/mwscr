@@ -3322,10 +3322,10 @@ ivan-uralov:
   profiles:
     - service: vk
       id: '16497155'
-      updated: 2026-12-20-13-53-06
+      updated: 2026-12-20-21-11-10
       username: id16497155
       name: Иван Уралов
-      avatar: store:/avatars/vk-2f752bb1.jpg
+      avatar: store:/avatars/vk-51775759.jpg
 ivanovic:
   profiles:
     - service: tg
@@ -3563,7 +3563,7 @@ july31:
   profiles:
     - service: vk
       id: '1105909109'
-      updated: 2026-12-19-22-37-54
+      updated: 2026-12-20-21-11-10
       username: july31
       name: Иван Пластинин
       avatar: store:/avatars/vk-799f77a4.jpg
@@ -4167,6 +4167,11 @@ m4niou:
       username: m4niou
       name: Damian Antoniak
       avatar: store:/avatars/ig-da46f5b8.jpg
+machaqk:
+  profiles:
+    - service: ig
+      updated: 2026-12-20-21-11-07
+      username: machaqk
 machine-v2:
   profiles:
     - service: tg
