@@ -3366,10 +3366,10 @@
     - service: vk
       id: 3830
       published: 2026-12-16-23-19-20
-      updated: 2026-12-19-22-37-59
+      updated: 2026-12-21-06-33-40
       followers: 1470
-      likes: 50
-      views: 503
+      likes: 55
+      views: 545
       reposts: 2
       comments: !c |-
         G30CACwKbGPJ6GGhMC795h5lw523NfpHBhuZkj4NNoiRdTKFkgw6QzXoSMlyz8lmKdX+UDh+HmWb
@@ -15855,24 +15855,28 @@
       id: DhLf3AHCU6j
       mediaId: '18089124077529117'
       published: 2026-12-20-18-00-53
-      updated: 2026-12-21-00-48-57
+      updated: 2026-12-21-06-33-32
       followers: 4700
-      likes: 196
+      likes: 231
       comments: !c CxqAkZPLQnopTlZ8AACnbWFjaGFxa9kg8J+HtPCfh7Lwn4e08J+HsvCfh7Twn4ey8J+HtPCfh7ID
     - service: vk
       id: 3841
       published: 2026-12-20-18-01-03
-      updated: 2026-12-21-00-48-57
+      updated: 2026-12-21-06-33-33
       followers: 1468
-      likes: 14
-      views: 159
+      likes: 25
+      views: 229
+      reposts: 1
+      comments: !c |-
+        Cx2AkZPLQnopb1AigACraXZhbi11cmFsb3bZItCQ0LPQsCwg0LLQvtGCINGN0YLQuCDRgNC10LHR
+        j9GC0LAD
     - service: tg
       id: 1411
       published: 2026-12-20-18-01-08
-      updated: 2026-12-21-00-48-56
+      updated: 2026-12-21-06-33-31
       followers: 953
-      likes: 27
-      views: 119
+      likes: 31
+      views: 136
     - service: mx
       id: '1797789673559'
       published: 2026-12-20-18-01-14

@@ -2402,10 +2402,10 @@ fadeev-alexxx:
   profiles:
     - service: vk
       id: '305246543'
-      updated: 2026-12-19-22-37-59
+      updated: 2026-12-21-06-33-40
       username: fadeev_alexxx
       name: Алексей Фадеев
-      avatar: store:/avatars/vk-a4fb675c.jpg
+      avatar: store:/avatars/vk-94f940a3.jpg
 fainebrayne:
   profiles:
     - service: ig
@@ -3322,7 +3322,7 @@ ivan-uralov:
   profiles:
     - service: vk
       id: '16497155'
-      updated: 2026-12-21-00-49-31
+      updated: 2026-12-21-06-33-40
       username: id16497155
       name: Иван Уралов
       avatar: store:/avatars/vk-2f752bb1.jpg
@@ -3563,7 +3563,7 @@ july31:
   profiles:
     - service: vk
       id: '1105909109'
-      updated: 2026-12-21-00-49-01
+      updated: 2026-12-21-06-33-35
       username: july31
       name: Иван Пластинин
       avatar: store:/avatars/vk-799f77a4.jpg
@@ -6139,7 +6139,7 @@ sergey-b-2:
   profiles:
     - service: vk
       id: '1077446394'
-      updated: 2026-12-21-00-49-31
+      updated: 2026-12-21-06-33-35
       username: id1077446394
       name: Сергей Б
       avatar: store:/avatars/vk-37ccb8f9.jpg
