@@ -1279,10 +1279,10 @@
     - service: tg
       id: 1193
       published: 2026-03-25-19-08-16
-      updated: 2026-12-14-15-01-25
+      updated: 2026-12-21-23-20-37
       followers: 898
       likes: 68
-      views: 641
+      views: 642
       comments: !c |-
         izOAk5PLQnnSvDOmAACmY2hhY2FstXN0b3AgZG94eGluZyBteSBob3VzZZPLQnnSsYe3AACob2Jl
         cmhvcnS00KjQuNC60LDRgNC90L4uIPCfkY2Ty0J50mdVFgAAqG15bmRvd2VupPCflbcD
@@ -9674,10 +9674,10 @@
     - service: tg
       id: 1346
       published: 2026-10-17-18-11-58
-      updated: 2026-12-14-14-59-54
+      updated: 2026-12-21-23-20-27
       followers: 951
       likes: 64
-      views: 425
+      views: 428
       comments: !c iw+AkZPLQnoVLmZ9AACra2FyYXRlZGFuY2Wo0LLQsNGDLi4D
     - service: mx
       id: '1792312764818'
@@ -15365,6 +15365,23 @@
         i0WAkpPLQnmLZUeLAACwc2Npb24tb2YtYmFsYW5jZa5UaGUgQ2xpZmZyYWNlcpPLQnmLRBnkAACr
         a2F3YXpha3kyMjPZSUxvZGtvNGthICYgVFZBUiBQT0RMQVlBLCBVTVJJIFRZU0lDSEEgUFJPS0xZ
         QVRJSSwgU0tPVElOQSBQVEVST0RBS1RFTE5BWUED
+    - service: ig
+      id: DhOpRovld4x
+      mediaId: '17886531924630668'
+      published: 2026-12-21-23-20-53
+      followers: 4712
+    - service: vk
+      id: 3843
+      published: 2026-12-21-23-21-00
+      followers: 1468
+    - service: tg
+      id: 1412
+      published: 2026-12-21-23-21-05
+      followers: 953
+    - service: mx
+      id: '1797895270104'
+      published: 2026-12-21-23-21-10
+      followers: 49
 2017-09-28-mining-company-office:
   title: Mining Company Office
   titleRu: Офис Горнодобывающей Компании
@@ -15855,20 +15872,20 @@
       id: DhLf3AHCU6j
       mediaId: '18089124077529117'
       published: 2026-12-20-18-00-53
-      updated: 2026-12-21-16-23-06
+      updated: 2026-12-21-23-20-24
       followers: 4700
-      likes: 259
+      likes: 279
       comments: !c |-
-        G4MAIC0SeA71caNhtgPom0qGps498hMkWOSyRUIgbTehDWjV+NkgN0KHOiXJCl7hZDvlOLDAPLQC
-        ajkd/OAhm5JkSbDPY1m/BuYXAFesY23rHkIqDrGCe6XVtKkC6RUhpJBMq7TgSRJR07HFXDqehz//
-        Ee5t
+        G4UAIC0K7DZioWYyJV/I1T4OocGbQ5nJwO7pPaESiM4TKqC1U2Pkpwa5ETqUOEnwGWaV4pTjwALz
+        0Aqo5XTwg4dsSpIlwT6vefkb6hOArdTFUCkuAyQZELGCZpyNm6qQfhGCCok4iwUOWeTpWD2qcG4T
+        /yvc2w==
     - service: vk
       id: 3841
       published: 2026-12-20-18-01-03
-      updated: 2026-12-21-16-23-08
+      updated: 2026-12-21-23-20-26
       followers: 1468
-      likes: 37
-      views: 328
+      likes: 42
+      views: 354
       reposts: 1
       comments: !c |-
         Cx2AkZPLQnopb1AigACraXZhbi11cmFsb3bZItCQ0LPQsCwg0LLQvtGCINGN0YLQuCDRgNC10LHR
@@ -15876,10 +15893,10 @@
     - service: tg
       id: 1411
       published: 2026-12-20-18-01-08
-      updated: 2026-12-21-16-23-06
+      updated: 2026-12-21-23-20-23
       followers: 953
-      likes: 37
-      views: 160
+      likes: 40
+      views: 166
     - service: mx
       id: '1797789673559'
       published: 2026-12-20-18-01-14

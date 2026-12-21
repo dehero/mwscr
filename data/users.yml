@@ -1185,10 +1185,10 @@ chacal:
   profiles:
     - service: tg
       id: '8095034962'
-      updated: 2026-12-14-15-01-24
+      updated: 2026-12-21-23-20-36
       accessHash: '-7146146524014681806'
-      name: Nifty 🇩🇴
-      avatar: store:/avatars/tg-4942853170212311171.jpg
+      name: Muad'Dib (Nifty 🇩🇴)
+      avatar: store:/avatars/tg-4983604253708455280.jpg
 chaor-seyda:
   profiles:
     - service: ig
@@ -2466,7 +2466,7 @@ filippov-iurii:
 filthy-animal:
   profiles:
     - service: ig
-      updated: 2026-11-23-21-46-53
+      updated: 2026-12-21-23-20-38
       username: _filthy.animal_
 finnverberg:
   profiles:
@@ -3322,10 +3322,10 @@ ivan-uralov:
   profiles:
     - service: vk
       id: '16497155'
-      updated: 2026-12-21-16-25-39
+      updated: 2026-12-21-23-20-30
       username: id16497155
       name: Иван Уралов
-      avatar: store:/avatars/vk-51775759.jpg
+      avatar: store:/avatars/vk-2f752bb1.jpg
 ivanovic:
   profiles:
     - service: tg
@@ -3563,7 +3563,7 @@ july31:
   profiles:
     - service: vk
       id: '1105909109'
-      updated: 2026-12-21-06-33-35
+      updated: 2026-12-21-23-20-30
       username: july31
       name: Иван Пластинин
       avatar: store:/avatars/vk-799f77a4.jpg
@@ -3625,7 +3625,7 @@ karatedance:
   profiles:
     - service: tg
       id: '1037255094'
-      updated: 2026-12-21-16-24-14
+      updated: 2026-12-21-23-20-27
       accessHash: '-5098047197051495291'
       username: karatedance
       name: танцы карате
@@ -4778,7 +4778,7 @@ myndowen:
   profiles:
     - service: tg
       id: '720784420'
-      updated: 2026-12-21-16-24-38
+      updated: 2026-12-21-23-20-37
       accessHash: '4385662928393121475'
       username: myndowen
       name: Daniel Beilin
@@ -5093,7 +5093,7 @@ oberhort:
   profiles:
     - service: tg
       id: '19254498'
-      updated: 2026-12-16-05-20-02
+      updated: 2026-12-21-23-20-37
       accessHash: '-564270059565994883'
       username: oberhort
       name: Игорь
@@ -6004,6 +6004,11 @@ sata-andagi:
       username: sata.andagi
       name: Пылает Мир
       avatar: store:/avatars/vk-da979347.jpg
+saxonthegn-88:
+  profiles:
+    - service: ig
+      updated: 2026-12-21-23-20-24
+      username: saxonthegn_88
 scdlbx:
   profiles:
     - service: ig
