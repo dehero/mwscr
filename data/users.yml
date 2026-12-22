@@ -560,7 +560,7 @@ ansis:
   profiles:
     - service: tg
       id: '517050552'
-      updated: 2026-12-22-12-16-12
+      updated: 2026-12-22-19-43-18
       accessHash: '5231096655311395455'
       username: ansis
       name: ansis
@@ -689,7 +689,7 @@ arya-stark:
   profiles:
     - service: vk
       id: '820702664'
-      updated: 2026-12-22-12-17-02
+      updated: 2026-12-22-19-43-19
       username: id820702664
       name: Арья Старк
       avatar: store:/avatars/vk-689aa89d.jpg
@@ -1209,7 +1209,7 @@ chernosotinec:
   profiles:
     - service: vk
       id: '355750944'
-      updated: 2026-12-21-16-26-01
+      updated: 2026-12-22-19-43-19
       username: Chernosotinec
       name: Артём Стекольщиков
       avatar: store:/avatars/vk-44422ab5.jpg
@@ -2855,7 +2855,7 @@ h4shirama-s3nju:
   profiles:
     - service: tg
       id: '5619748563'
-      updated: 2026-12-22-12-16-20
+      updated: 2026-12-22-19-43-18
       accessHash: '-759856355370590559'
       deleted: true
 half-elf0:
@@ -3650,7 +3650,7 @@ kawazaky223:
   profiles:
     - service: tg
       id: '5641856113'
-      updated: 2026-12-22-12-16-21
+      updated: 2026-12-22-19-43-18
       accessHash: '7421309771527577818'
       username: Kawazaky223
       name: Максим
