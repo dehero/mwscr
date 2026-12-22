@@ -560,7 +560,7 @@ ansis:
   profiles:
     - service: tg
       id: '517050552'
-      updated: 2026-12-21-16-25-52
+      updated: 2026-12-22-04-34-41
       accessHash: '5231096655311395455'
       username: ansis
       name: ansis
@@ -3322,10 +3322,10 @@ ivan-uralov:
   profiles:
     - service: vk
       id: '16497155'
-      updated: 2026-12-21-23-20-30
+      updated: 2026-12-22-04-34-41
       username: id16497155
       name: Иван Уралов
-      avatar: store:/avatars/vk-2f752bb1.jpg
+      avatar: store:/avatars/vk-51775759.jpg
 ivanovic:
   profiles:
     - service: tg
