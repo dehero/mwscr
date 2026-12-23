@@ -3700,15 +3700,28 @@
     - service: vk
       id: 3846
       published: 2026-12-22-19-43-35
+      updated: 2026-12-23-00-00-21
       followers: 1468
+      likes: 13
+      views: 100
+      reposts: 1
     - service: tg
       id: 1413
       published: 2026-12-22-19-43-39
+      updated: 2026-12-23-00-00-24
       followers: 952
+      likes: 29
+      views: 105
+      comments: !c iw+AkZPLQnop9Jn2AAClYW5zaXOuQmVhdXRpZnVsIHZpZXcD
     - service: mx
       id: '1797968624177'
       published: 2026-12-22-19-43-44
       followers: 49
+    - service: ig
+      id: DhRSoPGmo_4
+      mediaId: '18124370747321536'
+      published: 2026-12-23-00-00-42
+      followers: 4719
 2017-03-10-aldruhn-guild-of-mages:
   title: Ald'ruhn, Guild of Mages
   titleRu: Альд'рун, Гильдия Магов
@@ -15381,24 +15394,24 @@
       id: DhOpRovld4x
       mediaId: '17886531924630668'
       published: 2026-12-21-23-20-53
-      updated: 2026-12-22-19-43-15
+      updated: 2026-12-23-00-00-20
       followers: 4712
-      likes: 273
+      likes: 281
     - service: vk
       id: 3843
       published: 2026-12-21-23-21-00
-      updated: 2026-12-22-19-43-16
+      updated: 2026-12-23-00-00-23
       followers: 1468
-      likes: 38
-      views: 369
+      likes: 39
+      views: 376
       reposts: 5
     - service: tg
       id: 1412
       published: 2026-12-21-23-21-05
-      updated: 2026-12-22-19-43-15
+      updated: 2026-12-23-00-00-25
       followers: 953
-      likes: 36
-      views: 144
+      likes: 41
+      views: 176
     - service: mx
       id: '1797895270104'
       published: 2026-12-21-23-21-10

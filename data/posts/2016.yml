@@ -2014,24 +2014,30 @@
       id: DhG_eSOjsIq
       mediaId: '17918907030576294'
       published: 2026-12-19-00-00-55
-      updated: 2026-12-21-23-20-25
+      updated: 2026-12-23-00-00-21
       followers: 4692
-      likes: 297
+      likes: 313
     - service: vk
       id: 3840
       published: 2026-12-19-00-01-01
-      updated: 2026-12-21-23-20-27
+      updated: 2026-12-23-00-00-26
       followers: 1470
-      likes: 46
-      views: 364
+      likes: 50
+      views: 400
       reposts: 3
+      comments: !c |-
+        G2YB4JwH2bnihCtXfyjY04j+iYuR/sObSTEJNAuwKeAosmQfWTqdwtlLcXGx5ML2DJYeQrHcxZyk
+        en8Ptf23WxZwYIlFnu1ynFqH6ChSFNH2w7K2PujgQA8KJ4qTCGOeRwFnHDjHqqGbhunj957vX72f
+        /1yvfG++TIKwzrn/lhbTARjGMktrRphtcmPgmBsccZZ/isVYocjBRrlMBtSTeV1iBT5iZNMcoQAg
+        LAYGYixrLarUNJGfGMoisBSnwC9RMez8yKIQiKHm52sI3Vj9XKGovOZRZbqMosK6hjTkIv0Pmgav
+        CTwk/u9+AA==
     - service: tg
       id: 1410
       published: 2026-12-19-00-01-05
-      updated: 2026-12-21-23-20-23
+      updated: 2026-12-23-00-00-26
       followers: 953
-      likes: 46
-      views: 208
+      likes: 49
+      views: 273
     - service: mx
       id: '1797638469135'
       published: 2026-12-19-00-01-09

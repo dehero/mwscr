@@ -16417,9 +16417,9 @@
       id: DhGqSK_j_O-
       mediaId: '18023095388953986'
       published: 2026-12-18-20-55-47
-      updated: 2026-12-21-23-20-26
+      updated: 2026-12-23-00-00-22
       followers: 4688
-      likes: 248
+      likes: 263
       comments: !c |-
         izqAkpPLQnooxiEZgACtc2F4b250aGVnbi04ONkmSSBnb3QgdGhlIHJlZCBnbGFzcyBhcm1vciBh
         cm91bmQgdGhlcmWTy0J6KLoRsoAAr3N0ZWVscmVpbnZlbnRlcrpXZSBBTEwgbG92ZSBNb3Jyb3dp
@@ -16427,18 +16427,18 @@
     - service: vk
       id: 3839
       published: 2026-12-18-20-55-54
-      updated: 2026-12-21-23-20-28
+      updated: 2026-12-23-00-00-28
       followers: 1470
       likes: 32
-      views: 344
+      views: 359
       reposts: 1
     - service: tg
       id: 1409
       published: 2026-12-18-20-56-00
-      updated: 2026-12-21-23-20-24
+      updated: 2026-12-23-00-00-26
       followers: 954
-      likes: 48
-      views: 222
+      likes: 51
+      views: 281
     - service: mx
       id: '1797627365388'
       published: 2026-12-18-20-56-06

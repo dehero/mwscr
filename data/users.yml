@@ -560,7 +560,7 @@ ansis:
   profiles:
     - service: tg
       id: '517050552'
-      updated: 2026-12-22-19-43-18
+      updated: 2026-12-23-00-00-24
       accessHash: '5231096655311395455'
       username: ansis
       name: ansis
@@ -1649,7 +1649,7 @@ dehero:
     - type: channel
       service: vk
       id: '138249959'
-      updated: 2026-12-22-12-16-01
+      updated: 2026-12-23-00-00-26
       username: mwscr
       name: Morrowind Screenshots
       avatar: store:/avatars/vk-8e97fd4f.jpg
@@ -3131,7 +3131,7 @@ ilya-denisov:
   profiles:
     - service: vk
       id: '134482858'
-      updated: 2026-12-22-12-15-36
+      updated: 2026-12-23-00-00-26
       username: id134482858
       name: Илья Денисов
       avatar: store:/avatars/vk-45d9d8dd.jpg
@@ -3322,7 +3322,7 @@ ivan-uralov:
   profiles:
     - service: vk
       id: '16497155'
-      updated: 2026-12-22-12-16-25
+      updated: 2026-12-23-00-00-29
       username: id16497155
       name: Иван Уралов
       avatar: store:/avatars/vk-51775759.jpg
@@ -3563,7 +3563,7 @@ july31:
   profiles:
     - service: vk
       id: '1105909109'
-      updated: 2026-12-22-12-14-39
+      updated: 2026-12-23-00-00-29
       username: july31
       name: Иван Пластинин
       avatar: store:/avatars/vk-799f77a4.jpg
