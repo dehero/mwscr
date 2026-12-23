@@ -47,10 +47,10 @@
     - service: tg
       id: 246
       published: 2022-06-23
-      updated: 2026-12-16-16-25-45
+      updated: 2026-12-23-18-21-42
       followers: 226
       likes: 86
-      views: 1258
+      views: 1259
       comments: !c |-
         G+gCQBwHzpkvYGj442p6XkzoDCoa01fyIkxio1Q0AMpYVAQSscbgrFLt4M2AMbD9y92H3P+/v/qn
         zzQ3KBELIY/v/URbsu3pg1CXKby6Ff6fc+kyPk51M6ygpI2K8g4jgQ61gur5mVtDVNRXUNFomWNw
@@ -148,7 +148,7 @@
     - service: tg
       id: 247
       published: 2022-06-24
-      updated: 2026-12-16-16-25-41
+      updated: 2026-12-23-18-21-38
       followers: 236
       likes: 58
       views: 736
@@ -203,7 +203,7 @@
         - 252
         - 253
       published: 2022-06-26
-      updated: 2026-12-16-16-25-36
+      updated: 2026-12-23-18-21-36
       followers: 242
       likes: 57
       views: 698
@@ -422,7 +422,7 @@
     - service: vk
       id: 2523
       published: 2025-07-20-18-36-19
-      updated: 2026-12-16-16-26-01
+      updated: 2026-12-23-18-22-34
       followers: 1349
       likes: 34
       views: 481
@@ -441,7 +441,7 @@
       id: DMfFKlHNxqa
       mediaId: '18094952209623610'
       published: 2025-07-24-09-33-10
-      updated: 2026-12-16-16-24-12
+      updated: 2026-12-23-18-19-55
       followers: 1572
       likes: 57
 2022-07-01-tel-aruhn-at-dawn:
@@ -833,13 +833,13 @@
       id: DNEFRoMsHSh
       mediaId: '18122328346483039'
       published: 2025-08-07-18-25-59
-      updated: 2026-12-16-05-19-40
+      updated: 2026-12-23-18-19-38
       followers: 1574
       likes: 54
     - service: vk
       id: 2561
       published: 2025-08-07-18-26-04
-      updated: 2026-12-16-16-25-42
+      updated: 2026-12-23-18-22-12
       followers: 1362
       likes: 31
       views: 645
@@ -1411,7 +1411,7 @@
     - service: vk
       id: 1345
       published: 2022-07-15
-      updated: 2026-12-16-16-26-31
+      updated: 2026-12-23-18-23-07
       followers: 771
       likes: 72
       views: 731
@@ -1427,7 +1427,7 @@
       id: DJhfDECR-oE
       mediaId: '17878519680307342'
       published: 2025-05-11-18-23-34
-      updated: 2026-12-16-16-25-15
+      updated: 2026-12-23-18-21-01
       followers: 1540
       likes: 82
     - service: vk
@@ -1446,7 +1446,7 @@
     - service: tg
       id: 838
       published: 2025-05-11-18-23-53
-      updated: 2026-12-16-16-24-55
+      updated: 2026-12-23-18-20-47
       followers: 738
       likes: 63
       views: 638
@@ -1475,7 +1475,7 @@
     - service: vk
       id: 1346
       published: 2022-07-16
-      updated: 2026-12-16-16-26-30
+      updated: 2026-12-23-18-23-07
       followers: 778
       likes: 60
       views: 534
@@ -2058,7 +2058,7 @@
     - service: vk
       id: 2573
       published: 2025-08-12-18-24-42
-      updated: 2026-12-16-16-25-34
+      updated: 2026-12-23-18-22-04
       followers: 1362
       likes: 44
       views: 551
