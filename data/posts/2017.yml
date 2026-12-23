@@ -3700,11 +3700,11 @@
     - service: vk
       id: 3846
       published: 2026-12-22-19-43-35
-      updated: 2026-12-23-18-19-38
+      updated: 2026-12-23-23-35-47
       followers: 1468
-      likes: 60
-      views: 555
-      reposts: 3
+      likes: 65
+      views: 620
+      reposts: 4
       comments: !c |-
         G30CIJwHto1sOxwM/kSwNiWN/0fuUWgq/rj5/eqFNl7BTnDZSCbnAk6tDTFCo7ndTbjQffnQNhnU
         NqN5jObhfCkKzcxuJW5RUCf2P8nBnJ0PqWO2Ay4amHbpU/MRP0cRdD4eTzCTxCLTnJvH7t1REywa
@@ -3715,10 +3715,10 @@
     - service: tg
       id: 1413
       published: 2026-12-22-19-43-39
-      updated: 2026-12-23-18-19-36
+      updated: 2026-12-23-23-35-46
       followers: 952
-      likes: 41
-      views: 160
+      likes: 47
+      views: 194
       comments: !c iw+AkZPLQnop9Jn2AAClYW5zaXOuQmVhdXRpZnVsIHZpZXcD
     - service: mx
       id: '1797968624177'
@@ -3728,9 +3728,9 @@
       id: DhRSoPGmo_4
       mediaId: '18124370747321536'
       published: 2026-12-23-00-00-42
-      updated: 2026-12-23-18-19-34
+      updated: 2026-12-23-23-35-45
       followers: 4719
-      likes: 311
+      likes: 338
       comments: !c CxmAkZPLQnoqBEnUgACrdGhlLXRlbXBlc3S7SXRzIHNvIGJlYXV0aWZ1bCwgaW0gY3J5aW5nAw==
 2017-03-10-aldruhn-guild-of-mages:
   title: Ald'ruhn, Guild of Mages
