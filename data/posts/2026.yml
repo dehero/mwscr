@@ -829,10 +829,10 @@
     - service: vk
       id: 3631
       published: 2026-10-19-19-05-13
-      updated: 2026-12-17-20-57-30
+      updated: 2026-12-24-22-18-15
       followers: 1456
       likes: 46
-      views: 549
+      views: 556
       reposts: 2
       comments: !c |-
         G/YAQC0ObBtG+ZjBeIV1nlIsnn+58QG3Fb95AWdSa4kFXAEXRF84OZfs63fjS8iqwinqPHbnt6nb
@@ -845,17 +845,17 @@
         - 1350
         - 1351
       published: 2026-10-19-19-05-25
-      updated: 2026-12-17-20-57-06
+      updated: 2026-12-24-22-17-29
       followers: 948
       likes: 61
-      views: 472
+      views: 476
     - service: ig
       id: DevN-n3nb0x
       mediaId: '17916071298271668'
       published: 2026-10-21-01-23-06
-      updated: 2026-12-17-20-57-12
+      updated: 2026-12-24-22-17-21
       followers: 3781
-      likes: 269
+      likes: 268
 2026-10-20-1-table-for-two: 2018-05-04-table-for-two
 2026-10-21-1-kaushtarari: 2019-02-13-kaushtarari
 2026-10-22-1-grazing-guar: 2017-08-10-grazing-guar
@@ -904,3 +904,4 @@
 2026-12-21-1-aground: 2017-09-27-aground
 2026-12-22-1-dirty-muriels-cornerclub-under-mushrooms: 2017-03-09-dirty-muriels-cornerclub-under-mushrooms
 2026-12-23-1-leaving-the-barrow: 2020-10-16-leaving-the-barrow
+2026-12-24-1-entrance-to-punammu: 2025-05-07-entrance-to-punammu
