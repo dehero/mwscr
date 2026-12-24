@@ -3353,9 +3353,9 @@
       id: DhBxHDBHfcy
       mediaId: '17956277367050069'
       published: 2026-12-16-23-19-12
-      updated: 2026-12-23-04-53-34
+      updated: 2026-12-24-11-00-35
       followers: 4673
-      likes: 651
+      likes: 671
       comments: !c |-
         G5gBAB0HjtssSZA8+CPUxJ0tF0ITT8bRJbaVNYrMXmm7N2Rnj2ZkE4Yg6cai27vP6fBCqyCQJAuf
         6S720fGuLy1Vy50G+GB8t9/aBxbgS1vtScKIAgrC0m1en8mwGkvLo4fd7pWbynb2lsJTUYBpM3T3
@@ -3382,10 +3382,10 @@
     - service: tg
       id: 1407
       published: 2026-12-16-23-19-26
-      updated: 2026-12-23-04-53-36
+      updated: 2026-12-24-11-00-34
       followers: 954
       likes: 58
-      views: 374
+      views: 398
       comments: !c ixSAkZPLQnooFyKEAAClYW5zaXO4VGhlIGdob3N0IGlzIGFuY2VzdG9yaW5nAw==
     - service: mx
       id: '1797463171552'
@@ -3700,26 +3700,29 @@
     - service: vk
       id: 3846
       published: 2026-12-22-19-43-35
-      updated: 2026-12-24-03-51-46
+      updated: 2026-12-24-11-00-33
       followers: 1468
-      likes: 67
-      views: 648
+      likes: 78
+      views: 790
       reposts: 4
       comments: !c |-
-        G30CIJwHto1sOxwM/kSwNiWN/0fuUWgq/rj5/eqFNl7BTnDZSCbnAk6tDTFCo7ndTbjQffnQNhnU
-        NqN5jObhfCkKzcxuJW5RUCf2P8nBnJ0PqWO2Ay4amHbpU/MRP0cRdD4eTzCTxCLTnJvH7t1REywa
-        IUKvfL7+xvuml/92fD+IZfdgOH+/+lhIQ/tFjvbrLyAqWlOc9RWLaVag0YbEweKYqwrs6XL3eSR1
-        kWDukIlJwTGYGIEtgBCXAlTCgEk5m0WeJmZyT6bYLNiS55xzcYS829M5w7C3RpLB07c8vNLEiMVe
-        uybskcgcocXNOSdaaHimhGbmglj7zgKNk0alwRam8hgMXIcqQgfaWPVNSiuBpVrDJMnE/FizGIyU
-        RpaO+iSIZPkJfp/o0aaFU+k83/QNsPOZItM4do/9ISM2Y3cu8j+HxlkA
+        G88CAJwHxi3zhkHwJ07ZVVGGhQwmCcH41wSwHgEGh7EYuWxTYqYn5NSaDKElQqN33IFQWfnus7YJ
+        UHqKdZBdzMP1G0JUrbcSiQ/qpSzUzz6MY8w3IUXMdsDZwPj5LYkCSYfBsIu487B8KpF1kVnmrUiP
+        10i7nZWSE93y+fz199ke/8vj667U8SxqQ389eVtIQ/tKzkzYX0DUbU5x1lcsplmBRhsSB4vLHGVg
+        Txe7ziWpgwRzhkxMCi6DiRHYAghxKUAlDJiUs1nkaWImd2WKzYIteQOvOThCbu7NQmPjHhrJFO7e
+        +HhrE10We84IOGzqFFGB4gQtNLxXCbdmurT6TC4im2mjgFYvTAU7pdjEKsIJtLA8OEVyRWLNDaOA
+        JkSoNIveTG1kaEffMkSc+d78PKjuIrhHU6xv+EB/QD7TzTSOnWN/yIjNBCNNfugQvYulhHgefl+8
+        Et+Ssl7DP/01XzDzZ43MsUBqIW47V88v0Mkv
     - service: tg
       id: 1413
       published: 2026-12-22-19-43-39
-      updated: 2026-12-24-03-51-44
+      updated: 2026-12-24-11-00-32
       followers: 952
-      likes: 47
-      views: 195
-      comments: !c iw+AkZPLQnop9Jn2AAClYW5zaXOuQmVhdXRpZnVsIHZpZXcD
+      likes: 49
+      views: 202
+      comments: !c |-
+        iy2AkpPLQnoqaCAuAAC1eWEtaHMtY2hlLXN1ZGEtc3Rhdml0u9Cp0LDRgSDQsdGLINC20LjRgtGM
+        INGC0LDQvJPLQnop9Jn2AAClYW5zaXOuQmVhdXRpZnVsIHZpZXcD
     - service: mx
       id: '1797968624177'
       published: 2026-12-22-19-43-44
@@ -3728,9 +3731,9 @@
       id: DhRSoPGmo_4
       mediaId: '18124370747321536'
       published: 2026-12-23-00-00-42
-      updated: 2026-12-24-03-51-43
+      updated: 2026-12-24-11-00-31
       followers: 4719
-      likes: 350
+      likes: 360
       comments: !c CxmAkZPLQnoqBEnUgACrdGhlLXRlbXBlc3S7SXRzIHNvIGJlYXV0aWZ1bCwgaW0gY3J5aW5nAw==
 2017-03-10-aldruhn-guild-of-mages:
   title: Ald'ruhn, Guild of Mages
