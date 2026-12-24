@@ -496,7 +496,7 @@ andrey-alekseev:
   profiles:
     - service: vk
       id: '255901656'
-      updated: 2026-12-17-03-41-58
+      updated: 2026-12-24-03-53-59
       username: id255901656
       name: Андрей Алексеев
       avatar: store:/avatars/vk-caadcef9.jpg
@@ -565,7 +565,7 @@ ansis:
   profiles:
     - service: tg
       id: '517050552'
-      updated: 2026-12-23-23-36-30
+      updated: 2026-12-24-03-51-44
       accessHash: '5231096655311395455'
       username: ansis
       name: ansis
@@ -661,7 +661,7 @@ artofpiano:
   profiles:
     - service: vk
       id: '175068856'
-      updated: 2026-12-23-23-37-42
+      updated: 2026-12-24-03-52-46
       username: artofpiano
       name: Артем Савинов
       avatar: store:/avatars/vk-3c696f59.jpg
@@ -694,7 +694,7 @@ arya-stark:
   profiles:
     - service: vk
       id: '820702664'
-      updated: 2026-12-23-23-36-02
+      updated: 2026-12-24-03-52-02
       username: id820702664
       name: Арья Старк
       avatar: store:/avatars/vk-689aa89d.jpg
@@ -1358,10 +1358,10 @@ crazycyrodiliccat:
   profiles:
     - service: vk
       id: '90554843'
-      updated: 2026-12-23-23-37-10
+      updated: 2026-12-24-03-54-31
       username: crazycyrodiliccat
       name: Александр Невский
-      avatar: store:/avatars/vk-0db1296b.jpg
+      avatar: store:/avatars/vk-7c3052f8.jpg
 crazyeti:
   profiles:
     - service: vk
@@ -1605,7 +1605,7 @@ dead-end:
   profiles:
     - service: vk
       id: '172608176'
-      updated: 2026-12-17-10-40-32
+      updated: 2026-12-24-03-54-59
       username: dead___end
       avatar: store:/avatars/vk-7f160215.jpg
       deleted: true
@@ -1647,14 +1647,14 @@ dehero:
       avatar: store:/avatars/gh-c8afe641.jpg
     - service: vk
       id: '3652910'
-      updated: 2026-12-23-23-38-13
+      updated: 2026-12-24-03-54-45
       username: dehero
       name: Антон Курьянов
       avatar: store:/avatars/vk-00bb5317.jpg
     - type: channel
       service: vk
       id: '138249959'
-      updated: 2026-12-23-23-36-56
+      updated: 2026-12-24-03-51-48
       username: mwscr
       name: Morrowind Screenshots
       avatar: store:/avatars/vk-8e97fd4f.jpg
@@ -1942,7 +1942,7 @@ dremarretres:
   profiles:
     - service: vk
       id: '801308664'
-      updated: 2026-12-23-23-36-02
+      updated: 2026-12-24-03-52-03
       username: dremarretres
       name: Джон Шепард
       avatar: store:/avatars/vk-ac4f0700.jpg
@@ -1958,7 +1958,7 @@ dropnz:
   profiles:
     - service: vk
       id: '142480'
-      updated: 2026-12-17-17-00-10
+      updated: 2026-12-24-03-54-59
       username: dropnz
       name: Вячеслав Беляев
       avatar: store:/avatars/vk-a7fd4520.jpg
@@ -2167,7 +2167,7 @@ elfikichki:
     - type: channel
       service: vk
       id: '136597043'
-      updated: 2026-12-17-03-41-04
+      updated: 2026-12-24-03-53-05
       username: club136597043
       name: эльфикички
       avatar: store:/avatars/vk-63be2516.jpg
@@ -3129,7 +3129,7 @@ ilovebashlyk:
   profiles:
     - service: vk
       id: '5362174'
-      updated: 2026-12-17-03-42-11
+      updated: 2026-12-24-03-54-06
       username: ilovebashlyk
       avatar: store:/avatars/vk-7f160215.jpg
       deleted: true
@@ -3137,10 +3137,10 @@ ilya-denisov:
   profiles:
     - service: vk
       id: '134482858'
-      updated: 2026-12-23-18-22-11
+      updated: 2026-12-24-03-51-48
       username: id134482858
       name: Илья Денисов
-      avatar: store:/avatars/vk-45d9d8dd.jpg
+      avatar: store:/avatars/vk-8bb23418.jpg
 ilya-goryachev:
   profiles:
     - service: vk
@@ -3328,7 +3328,7 @@ ivan-uralov:
   profiles:
     - service: vk
       id: '16497155'
-      updated: 2026-12-23-23-35-46
+      updated: 2026-12-24-03-51-52
       username: id16497155
       name: Иван Уралов
       avatar: store:/avatars/vk-51775759.jpg
@@ -3569,7 +3569,7 @@ july31:
   profiles:
     - service: vk
       id: '1105909109'
-      updated: 2026-12-23-18-19-47
+      updated: 2026-12-24-03-51-52
       username: july31
       name: Иван Пластинин
       avatar: store:/avatars/vk-799f77a4.jpg
@@ -4244,7 +4244,7 @@ maksim-solovev:
   profiles:
     - service: vk
       id: '658767771'
-      updated: 2026-12-23-23-35-47
+      updated: 2026-12-24-03-51-46
       username: id658767771
       name: Максим Соловьев
       avatar: store:/avatars/vk-bee5815b.jpg
@@ -4356,10 +4356,10 @@ max-nafig:
   profiles:
     - service: vk
       id: '55201916'
-      updated: 2026-12-23-23-37-12
+      updated: 2026-12-24-03-54-41
       username: srakorez
       name: Макс Нафиг
-      avatar: store:/avatars/vk-e99f7f69.jpg
+      avatar: store:/avatars/vk-7e0444b7.jpg
 max-tsei:
   profiles:
     - service: vk
@@ -4520,7 +4520,7 @@ mikhail-aleksandrov:
   profiles:
     - service: vk
       id: '199993738'
-      updated: 2026-12-17-03-42-31
+      updated: 2026-12-24-03-54-17
       username: id199993738
       name: Михаил Александров
       avatar: store:/avatars/vk-30216be3.jpg
@@ -4881,7 +4881,7 @@ ndukhanin2014:
   profiles:
     - service: vk
       id: '220389383'
-      updated: 2026-12-17-03-43-25
+      updated: 2026-12-24-03-54-08
       username: ndukhanin2014
       name: Никита Духанин
       avatar: store:/avatars/vk-5dc2cbb0.jpg
@@ -4897,7 +4897,7 @@ nerevarin2316:
   profiles:
     - service: tg
       id: '523863148'
-      updated: 2026-12-23-23-36-06
+      updated: 2026-12-24-03-51-48
       accessHash: '-5274270946709719507'
       username: nerevarin166
       name: VV
@@ -4996,10 +4996,10 @@ nk2806:
   profiles:
     - service: vk
       id: '18835691'
-      updated: 2026-12-17-10-39-28
+      updated: 2026-12-24-03-54-06
       username: nk2806
       name: Никита Макеев
-      avatar: store:/avatars/vk-ea7c2d6d.jpg
+      avatar: store:/avatars/vk-28ab79b9.jpg
 no-aesthetic1:
   profiles:
     - service: ig
@@ -5292,10 +5292,10 @@ p40jla:
   profiles:
     - service: vk
       id: '365527711'
-      updated: 2026-12-21-00-50-23
+      updated: 2026-12-24-03-54-31
       username: p40jla
       name: Николай Хорошун
-      avatar: store:/avatars/vk-c9387c2d.jpg
+      avatar: store:/avatars/vk-d10d8650.jpg
 painkiller1986:
   profiles:
     - service: tg
@@ -5397,10 +5397,10 @@ peteevandrew:
   profiles:
     - service: vk
       id: '307619379'
-      updated: 2026-12-23-23-38-12
+      updated: 2026-12-24-03-54-06
       username: peteevandrew
       name: Андрей Петеев
-      avatar: store:/avatars/vk-1abdc90f.jpg
+      avatar: store:/avatars/vk-2e8407ba.jpg
     - service: ig
       id: '1804750086'
       updated: 2026-11-27-23-05-08
@@ -5435,7 +5435,7 @@ pinchinium:
   profiles:
     - service: vk
       id: '178716135'
-      updated: 2026-12-23-23-37-58
+      updated: 2026-12-24-03-53-04
       username: pinchinium
       name: Агзам Мубаракшин
       avatar: store:/avatars/vk-77942374.jpg
@@ -5625,7 +5625,7 @@ purple-flame-1985:
   profiles:
     - service: vk
       id: '361431078'
-      updated: 2026-12-17-03-41-09
+      updated: 2026-12-24-03-53-12
       username: purple_flame_1985
       name: Леся Андропова
       avatar: store:/avatars/vk-70e4af53.jpg
@@ -5709,7 +5709,7 @@ ramm777:
   profiles:
     - service: vk
       id: '2389752'
-      updated: 2026-12-17-03-43-11
+      updated: 2026-12-24-03-54-49
       username: ramm777
       name: Арсений Посупонько
       avatar: store:/avatars/vk-ffa06a86.jpg
@@ -6155,7 +6155,7 @@ sergey-b-2:
   profiles:
     - service: vk
       id: '1077446394'
-      updated: 2026-12-23-23-36-02
+      updated: 2026-12-24-03-52-02
       username: id1077446394
       name: Сергей Б
       avatar: store:/avatars/vk-37ccb8f9.jpg
@@ -7378,7 +7378,7 @@ user-21:
   profiles:
     - service: tg
       id: '233003892'
-      updated: 2026-12-23-23-36-06
+      updated: 2026-12-24-03-51-48
       accessHash: '1118022610212064494'
       deleted: true
 user-22:
@@ -7423,7 +7423,7 @@ user-27:
   profiles:
     - service: vk
       id: '223132255'
-      updated: 2026-12-17-16-59-50
+      updated: 2026-12-24-03-54-44
       username: id223132255
       avatar: store:/avatars/vk-7f160215.jpg
       deleted: true
@@ -7431,7 +7431,7 @@ user-28:
   profiles:
     - service: vk
       id: '183896034'
-      updated: 2026-12-17-03-42-49
+      updated: 2026-12-24-03-54-30
       username: id183896034
       avatar: store:/avatars/vk-7f160215.jpg
       deleted: true
@@ -7439,7 +7439,7 @@ user-29:
   profiles:
     - service: vk
       id: '245390134'
-      updated: 2026-12-17-03-43-09
+      updated: 2026-12-24-03-54-46
       username: id245390134
       avatar: store:/avatars/vk-7f160215.jpg
       deleted: true
@@ -7454,7 +7454,7 @@ user-30:
   profiles:
     - service: vk
       id: '380363858'
-      updated: 2026-12-17-03-43-23
+      updated: 2026-12-24-03-55-01
       username: id380363858
       avatar: store:/avatars/vk-7f160215.jpg
       deleted: true
@@ -7676,7 +7676,7 @@ variks2004:
   profiles:
     - service: vk
       id: '324009986'
-      updated: 2026-12-23-23-37-45
+      updated: 2026-12-24-03-54-46
       username: variks2004
       name: Данил Бурухин
       avatar: store:/avatars/vk-11efd025.jpg
@@ -7707,7 +7707,7 @@ velikiyh:
   profiles:
     - service: vk
       id: '235491727'
-      updated: 2026-12-23-23-37-43
+      updated: 2026-12-24-03-54-03
       username: velikiyh
       name: Ростислав Князев
       avatar: store:/avatars/vk-8866c5a8.jpg
