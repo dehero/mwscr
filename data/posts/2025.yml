@@ -1777,15 +1777,27 @@
     - service: vk
       id: 3854
       published: 2026-12-24-22-20-59
+      updated: 2026-12-25-02-49-33
       followers: 1467
+      likes: 11
+      views: 87
+      reposts: 1
     - service: tg
       id: 1415
       published: 2026-12-24-22-21-03
+      updated: 2026-12-25-02-49-33
       followers: 953
+      likes: 19
+      views: 73
     - service: mx
       id: '1798150867331'
       published: 2026-12-24-22-21-07
       followers: 49
+    - service: ig
+      id: DhWv7R8jovJ
+      mediaId: '17995162875094661'
+      published: 2026-12-25-02-52-54
+      followers: 4742
 2025-05-08-prayer:
   title: Prayer
   titleRu: Молитва
