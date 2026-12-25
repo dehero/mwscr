@@ -1358,7 +1358,7 @@ crazycyrodiliccat:
   profiles:
     - service: vk
       id: '90554843'
-      updated: 2026-12-25-02-52-31
+      updated: 2026-12-25-09-39-30
       username: crazycyrodiliccat
       name: Александр Невский
       avatar: store:/avatars/vk-0db1296b.jpg
@@ -1647,14 +1647,14 @@ dehero:
       avatar: store:/avatars/gh-c8afe641.jpg
     - service: vk
       id: '3652910'
-      updated: 2026-12-25-02-51-55
+      updated: 2026-12-25-09-40-40
       username: dehero
       name: Антон Курьянов
       avatar: store:/avatars/vk-00bb5317.jpg
     - type: channel
       service: vk
       id: '138249959'
-      updated: 2026-12-25-02-52-31
+      updated: 2026-12-25-09-40-02
       username: mwscr
       name: Morrowind Screenshots
       avatar: store:/avatars/vk-8e97fd4f.jpg
@@ -1723,10 +1723,10 @@ denis-romanchuk:
   profiles:
     - service: vk
       id: '293582114'
-      updated: 2026-12-16-16-24-07
+      updated: 2026-12-25-09-38-48
       username: denis__romanchuk
       name: Денис Романчук
-      avatar: store:/avatars/vk-1872d8ee.jpg
+      avatar: store:/avatars/vk-a2f27acc.jpg
 deus-en-shell:
   profiles:
     - service: tg
@@ -2708,7 +2708,7 @@ gleb-zheltuhin:
   profiles:
     - service: vk
       id: '29014473'
-      updated: 2026-12-24-22-18-17
+      updated: 2026-12-25-09-38-48
       username: gleb_zheltuhin
       name: Глеб Желтухин
       avatar: store:/avatars/vk-971eefc1.jpg
@@ -3137,15 +3137,15 @@ ilya-denisov:
   profiles:
     - service: vk
       id: '134482858'
-      updated: 2026-12-24-03-51-48
+      updated: 2026-12-25-09-38-37
       username: id134482858
       name: Илья Денисов
-      avatar: store:/avatars/vk-8bb23418.jpg
+      avatar: store:/avatars/vk-45d9d8dd.jpg
 ilya-goryachev:
   profiles:
     - service: vk
       id: '448748807'
-      updated: 2026-12-18-04-09-08
+      updated: 2026-12-25-09-40-10
       username: id448748807
       name: Илья Горячев
       avatar: store:/avatars/vk-6df633e5.jpg
@@ -3328,7 +3328,7 @@ ivan-uralov:
   profiles:
     - service: vk
       id: '16497155'
-      updated: 2026-12-24-22-18-14
+      updated: 2026-12-25-09-38-40
       username: id16497155
       name: Иван Уралов
       avatar: store:/avatars/vk-51775759.jpg
@@ -3569,7 +3569,7 @@ july31:
   profiles:
     - service: vk
       id: '1105909109'
-      updated: 2026-12-24-22-17-11
+      updated: 2026-12-25-09-38-40
       username: july31
       name: Иван Пластинин
       avatar: store:/avatars/vk-799f77a4.jpg
@@ -3856,7 +3856,7 @@ kurov-alexander:
   profiles:
     - service: vk
       id: '233557'
-      updated: 2026-12-18-04-08-52
+      updated: 2026-12-25-09-39-53
       username: kurov.alexander
       name: Александр Куров
       avatar: store:/avatars/vk-c64fc9de.jpg
@@ -3872,7 +3872,7 @@ kydinov91:
   profiles:
     - service: vk
       id: '36104583'
-      updated: 2026-12-25-02-50-30
+      updated: 2026-12-25-09-40-55
       username: kydinov91
       name: Илья Кудинов
       avatar: store:/avatars/vk-03d8a48a.jpg
@@ -4129,7 +4129,7 @@ lycanthropy:
   profiles:
     - service: vk
       id: '5386912'
-      updated: 2026-12-19-03-39-11
+      updated: 2026-12-25-09-38-53
       username: lycanthropy
       name: Филипп Суворов
       avatar: store:/avatars/vk-96cd2c06.jpg
@@ -4364,7 +4364,7 @@ max-tsei:
   profiles:
     - service: vk
       id: '353284524'
-      updated: 2026-12-24-17-37-43
+      updated: 2026-12-25-09-40-02
       username: id353284524
       avatar: store:/avatars/vk-7f160215.jpg
       deleted: true
@@ -7494,7 +7494,7 @@ user-34:
   profiles:
     - service: vk
       id: '266402374'
-      updated: 2026-12-25-02-52-30
+      updated: 2026-12-25-09-38-51
       username: id266402374
       avatar: store:/avatars/vk-7f160215.jpg
       deleted: true
@@ -7502,7 +7502,7 @@ user-35:
   profiles:
     - service: vk
       id: '281861772'
-      updated: 2026-12-18-04-10-30
+      updated: 2026-12-25-09-40-55
       username: id281861772
       avatar: store:/avatars/vk-7f160215.jpg
       deleted: true
@@ -8152,7 +8152,7 @@ yellow-submarine:
   profiles:
     - service: vk
       id: '21865013'
-      updated: 2026-12-24-22-17-16
+      updated: 2026-12-25-09-38-49
       username: yellowsubm
       name: Yellow Submarine
       avatar: store:/avatars/vk-8254b201.jpg
