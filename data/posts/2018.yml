@@ -2429,7 +2429,7 @@
     - service: vk
       id: 2147
       published: 2025-02-24-18-11-42
-      updated: 2026-12-18-20-53-40
+      updated: 2026-12-25-21-43-51
       followers: 1124
       likes: 35
       views: 457
@@ -3750,7 +3750,7 @@
     - service: vk
       id: 2072
       published: 2025-01-19-18-09-17
-      updated: 2026-12-18-20-54-02
+      updated: 2026-12-25-21-44-11
       followers: 1054
       likes: 43
       views: 413
@@ -5643,10 +5643,10 @@
     - service: vk
       id: 2075
       published: 2025-01-21-18-11-42
-      updated: 2026-12-18-20-54-00
+      updated: 2026-12-25-21-44-10
       followers: 1054
       likes: 52
-      views: 592
+      views: 595
       reposts: 6
       comments: !c |-
         G/AA6J0Htq0l+zgYfsGOuBjj/3lONsJ/fBv6EDuRJJ7cB1pQ6maMmSTBIp+nJWWjN8tbTEqRkmQM
@@ -8414,10 +8414,10 @@
     - service: vk
       id: 2067
       published: 2025-01-15-18-10-29
-      updated: 2026-12-18-20-54-06
+      updated: 2026-12-25-21-44-15
       followers: 1053
       likes: 45
-      views: 550
+      views: 552
       reposts: 2
     - service: tg
       id: 668
@@ -10001,7 +10001,7 @@
     - service: vk
       id: 2179
       published: 2025-03-08-18-08-14
-      updated: 2026-12-18-20-53-33
+      updated: 2026-12-25-21-43-45
       followers: 1174
       likes: 61
       views: 534
@@ -10616,7 +10616,7 @@
     - service: vk
       id: 2269
       published: 2025-04-11-18-22-27
-      updated: 2026-12-18-20-53-09
+      updated: 2026-12-25-21-43-27
       followers: 1247
       likes: 59
       views: 571
@@ -12747,7 +12747,7 @@
     - service: vk
       id: 2144
       published: 2025-02-22-18-12-14
-      updated: 2026-12-18-20-53-42
+      updated: 2026-12-25-21-43-53
       followers: 1116
       likes: 53
       views: 555
@@ -13512,7 +13512,7 @@
     - service: vk
       id: 2205
       published: 2025-03-18-18-12-44
-      updated: 2026-12-18-20-53-23
+      updated: 2026-12-25-21-43-38
       followers: 1191
       likes: 52
       views: 600
@@ -18744,7 +18744,7 @@
     - service: vk
       id: 2069
       published: 2025-01-17-18-52-43
-      updated: 2026-12-18-20-54-05
+      updated: 2026-12-25-21-44-13
       followers: 1053
       likes: 38
       views: 358

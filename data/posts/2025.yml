@@ -138,7 +138,7 @@
     - service: vk
       id: 2089
       published: 2025-01-26-18-09-31
-      updated: 2026-12-18-20-53-56
+      updated: 2026-12-25-21-44-06
       followers: 1055
       likes: 55
       views: 475
@@ -146,10 +146,10 @@
     - service: tg
       id: 682
       published: 2025-01-26-18-09-37
-      updated: 2026-12-18-20-53-14
+      updated: 2026-12-25-21-43-31
       followers: 660
       likes: 75
-      views: 627
+      views: 628
       comments: !c |-
         G74CoByJcSzJguYWpK6Ja/4NBzjQKBxGCnzmss7zo3gdIuMWGq6CPqsD+f9u8m39iLcKeQ6BXhQl
         MLZKx7mm20Q9xMezZ9Eq8Qh61dR7pCaOoWcXuJ2diygUvTRT5Im89zaCHCe/1gX0man+wwBwKGCM
@@ -228,10 +228,10 @@
     - service: vk
       id: 2090
       published: 2025-01-27-18-11-00
-      updated: 2026-12-18-20-53-55
+      updated: 2026-12-25-21-44-05
       followers: 1055
       likes: 66
-      views: 889
+      views: 890
       reposts: 4
       comments: !c |-
         G4sA+J0HdsOH0dC4I69zVBERdYvw9OEVf/KiBJsSiDzZ07mFXInxIJ9M4Tjl2NuRz6/gkpRKYtkl
@@ -399,7 +399,7 @@
     - service: vk
       id: 2115
       published: 2025-02-06-18-11-33
-      updated: 2026-12-18-20-53-49
+      updated: 2026-12-25-21-43-59
       followers: 1061
       likes: 40
       views: 643
@@ -475,7 +475,7 @@
     - service: vk
       id: 2190
       published: 2025-03-13-18-12-13
-      updated: 2026-12-18-20-53-28
+      updated: 2026-12-25-21-43-41
       followers: 1182
       likes: 64
       views: 510
@@ -519,7 +519,7 @@
     - service: vk
       id: 2191
       published: 2025-03-14-18-11-24
-      updated: 2026-12-18-20-53-27
+      updated: 2026-12-25-21-43-41
       followers: 1182
       likes: 53
       views: 578
@@ -645,7 +645,7 @@
     - service: vk
       id: 2201
       published: 2025-03-17-18-11-59
-      updated: 2026-12-18-20-53-25
+      updated: 2026-12-25-21-43-39
       followers: 1191
       likes: 61
       views: 497
@@ -688,7 +688,7 @@
     - service: vk
       id: 2208
       published: 2025-03-19-19-01-51
-      updated: 2026-12-18-20-53-21
+      updated: 2026-12-25-21-43-36
       followers: 1193
       likes: 40
       views: 443
@@ -781,7 +781,7 @@
     - service: vk
       id: 2216
       published: 2025-03-21-18-11-38
-      updated: 2026-12-18-20-53-19
+      updated: 2026-12-25-21-43-35
       followers: 1200
       likes: 67
       views: 541
@@ -957,7 +957,7 @@
     - service: vk
       id: 2238
       published: 2025-03-28-18-21-53
-      updated: 2026-12-18-20-53-17
+      updated: 2026-12-25-21-43-33
       followers: 1217
       likes: 70
       views: 485
@@ -1029,7 +1029,7 @@
     - service: vk
       id: 2241
       published: 2025-03-29-18-19-18
-      updated: 2026-12-18-20-53-15
+      updated: 2026-12-25-21-43-32
       followers: 1217
       likes: 53
       views: 421
@@ -1098,7 +1098,7 @@
     - service: vk
       id: 2242
       published: 2025-03-30-18-19-26
-      updated: 2026-12-18-20-53-13
+      updated: 2026-12-25-21-43-30
       followers: 1220
       likes: 45
       views: 489
@@ -1142,10 +1142,10 @@
     - service: vk
       id: 2245
       published: 2025-03-31-18-21-31
-      updated: 2026-12-18-20-53-12
+      updated: 2026-12-25-21-43-29
       followers: 1221
       likes: 72
-      views: 841
+      views: 842
       reposts: 2
       comments: !c |-
         iyCAkZPLQnle2u4UAACqcGtlbGxlcm1hbtkq0JrQvtC70L7QutC+0LvQsCDQutGA0LjQv9C+0LLQ
@@ -1182,7 +1182,7 @@
     - service: vk
       id: 2252
       published: 2025-04-02-18-21-44
-      updated: 2026-12-18-20-53-10
+      updated: 2026-12-25-21-43-28
       followers: 1228
       likes: 51
       views: 417
@@ -1777,18 +1777,18 @@
     - service: vk
       id: 3854
       published: 2026-12-24-22-20-59
-      updated: 2026-12-25-16-55-35
+      updated: 2026-12-25-21-43-20
       followers: 1467
-      likes: 40
-      views: 347
+      likes: 44
+      views: 384
       reposts: 2
     - service: tg
       id: 1415
       published: 2026-12-24-22-21-03
-      updated: 2026-12-25-16-55-35
+      updated: 2026-12-25-21-43-20
       followers: 953
-      likes: 33
-      views: 132
+      likes: 36
+      views: 140
     - service: mx
       id: '1798150867331'
       published: 2026-12-24-22-21-07
@@ -1797,9 +1797,9 @@
       id: DhWv7R8jovJ
       mediaId: '17995162875094661'
       published: 2026-12-25-02-52-54
-      updated: 2026-12-25-16-55-34
+      updated: 2026-12-25-21-43-19
       followers: 4742
-      likes: 174
+      likes: 195
 2025-05-08-prayer:
   title: Prayer
   titleRu: Молитва
@@ -1982,10 +1982,10 @@
     - service: vk
       id: 3593
       published: 2026-10-07-21-48-04
-      updated: 2026-12-18-20-53-05
+      updated: 2026-12-25-21-43-21
       followers: 1451
       likes: 52
-      views: 577
+      views: 583
       reposts: 2
     - service: tg
       id: 1334
@@ -2044,6 +2044,23 @@
       updated: 2026-12-23-18-20-56
       followers: 1537
       likes: 104
+    - service: ig
+      id: DhYxmI_mqLs
+      mediaId: '17950259403366242'
+      published: 2026-12-25-21-45-58
+      followers: 4746
+    - service: vk
+      id: 3856
+      published: 2026-12-25-21-46-06
+      followers: 1468
+    - service: tg
+      id: 1416
+      published: 2026-12-25-21-46-11
+      followers: 952
+    - service: mx
+      id: '1798235175067'
+      published: 2026-12-25-21-46-15
+      followers: 50
 2025-05-17-skaal-circle: 2019-10-21-skaal-circle
 2025-05-18-moon-and-stars: 2017-04-15-moon-and-stars
 2025-05-19-entrance-control:
