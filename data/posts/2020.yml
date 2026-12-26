@@ -1432,9 +1432,9 @@
       id: DhTQ0cgDAG3
       mediaId: '17916730452668708'
       published: 2026-12-23-18-23-21
-      updated: 2026-12-25-16-55-35
+      updated: 2026-12-26-19-11-21
       followers: 4729
-      likes: 357
+      likes: 402
       comments: !c |-
         G+UAAJwHts14C9v/3dSsDGMylHbomkd4/EUPFFEY0YIbePlMlm2AyxXqHCC2PA0x5/8oLOg6jyY0
         tfFEhjrd4XOVjEQaLcXx+HhO3Yge9AB8bd2WZWSRfwPT41ct8Ouioo/masHB1P81kSFc1g8gbP0a
@@ -1443,18 +1443,18 @@
     - service: vk
       id: 3850
       published: 2026-12-23-18-23-28
-      updated: 2026-12-25-16-55-37
+      updated: 2026-12-26-19-11-22
       followers: 1466
-      likes: 53
-      views: 466
+      likes: 59
+      views: 545
       reposts: 4
     - service: tg
       id: 1414
       published: 2026-12-23-18-23-35
-      updated: 2026-12-25-16-55-35
+      updated: 2026-12-26-19-11-20
       followers: 953
-      likes: 40
-      views: 201
+      likes: 44
+      views: 231
     - service: mx
       id: '1798050220393'
       published: 2026-12-23-18-23-40
