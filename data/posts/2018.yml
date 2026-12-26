@@ -233,15 +233,24 @@
       id: DhbEvaMFbCH
       mediaId: '18137457319924321'
       published: 2026-12-26-19-11-44
+      updated: 2026-12-26-23-11-34
       followers: 4753
+      likes: 218
     - service: vk
       id: 3858
       published: 2026-12-26-19-11-53
+      updated: 2026-12-26-23-11-35
       followers: 1468
+      likes: 15
+      views: 142
+      reposts: 1
     - service: tg
       id: 1417
       published: 2026-12-26-19-11-58
+      updated: 2026-12-26-23-11-35
       followers: 952
+      likes: 22
+      views: 191
     - service: mx
       id: '1798312322899'
       published: 2026-12-26-19-12-03
@@ -403,7 +412,7 @@
       id: C8xOkhoJ1Rz
       mediaId: '18054318169635796'
       published: 2024-06-28-18-19-16
-      updated: 2026-12-19-19-26-06
+      updated: 2026-12-26-23-14-24
       followers: 1421
       likes: 72
       views: 11
@@ -560,9 +569,9 @@
       id: C-YOaKVtdQ9
       mediaId: '18017034962210431'
       published: 2024-08-07-18-19-40
-      updated: 2026-12-19-19-25-13
+      updated: 2026-12-26-23-13-12
       followers: 1437
-      likes: 176
+      likes: 175
       views: 1105
       comments: !c |-
         CyCAkZPLQnkS7pMMAACtY2hlbWljYWx0YWludNkmVHJ1bXBldHkgc2xlZXBlcnMgYXJlIG15IGZh
@@ -570,7 +579,7 @@
     - service: vk
       id: 1673
       published: 2024-08-07-18-19-48
-      updated: 2026-12-19-19-26-59
+      updated: 2026-12-26-23-15-19
       followers: 927
       likes: 47
       views: 346
@@ -578,7 +587,7 @@
     - service: tg
       id: 493
       published: 2024-08-07-18-19-54
-      updated: 2026-12-19-19-25-30
+      updated: 2026-12-26-23-13-39
       followers: 504
       likes: 75
       views: 793
@@ -651,7 +660,7 @@
       id: C92wJd9PEVU
       mediaId: '18062175985541627'
       published: 2024-07-25-18-20-17
-      updated: 2026-12-19-19-25-30
+      updated: 2026-12-26-23-13-34
       followers: 1430
       likes: 99
       views: 421
@@ -661,15 +670,15 @@
     - service: vk
       id: 1656
       published: 2024-07-25-18-20-25
-      updated: 2026-12-19-19-27-13
+      updated: 2026-12-26-23-15-36
       followers: 921
       likes: 44
-      views: 320
+      views: 321
       reposts: 2
     - service: tg
       id: 480
       published: 2024-07-25-18-20-32
-      updated: 2026-12-19-19-25-53
+      updated: 2026-12-26-23-14-09
       followers: 399
       likes: 73
       views: 718
@@ -805,10 +814,10 @@
     - service: vk
       id: 3615
       published: 2026-10-15-18-02-12
-      updated: 2026-12-19-19-24-41
+      updated: 2026-12-26-23-12-04
       followers: 1456
       likes: 51
-      views: 692
+      views: 700
       reposts: 3
       comments: !c |-
         G3gEgCwKbOccUUG8xbNLHVNubfzz//esVkQXa633v8UZBXFEFQQ+M8IjI/sgjIpLa3EBJ2OiMZ86
@@ -824,10 +833,10 @@
     - service: tg
       id: 1344
       published: 2026-10-15-18-02-19
-      updated: 2026-12-19-19-24-11
+      updated: 2026-12-26-23-11-47
       followers: 951
       likes: 56
-      views: 438
+      views: 443
     - service: mx
       id: '1792087347953'
       published: 2026-10-15-18-02-28
@@ -1096,7 +1105,7 @@
     - service: vk
       id: 1739
       published: 2024-09-06-18-29-47
-      updated: 2026-12-19-19-26-23
+      updated: 2026-12-26-23-14-36
       followers: 943
       likes: 33
       views: 358
@@ -1112,10 +1121,10 @@
     - service: tg
       id: 524
       published: 2024-09-06-18-29-55
-      updated: 2026-12-19-19-24-43
+      updated: 2026-12-26-23-12-39
       followers: 551
       likes: 66
-      views: 624
+      views: 625
       comments: !c |-
         G9EAYIyUbsI8eB6O2QjWPtAomlBEU0TZKNImGHfv48TuWudGCZlIMdT7iVOUu8GJxphDGJXQprtO
         tMfYeLboS8nxxfxuLSlvqa+KXcpBnycYcRm86fzLgQPpSF3LB1KTgRZQUuNAGmkRU6pSZ7OAjKSm
@@ -1125,7 +1134,7 @@
       id: C_sBQlKssUQ
       mediaId: '18092210938479247'
       published: 2024-09-09-07-20-58
-      updated: 2026-12-19-19-24-33
+      updated: 2026-12-26-23-12-22
       followers: 1456
       likes: 96
       views: 369
@@ -1376,7 +1385,7 @@
     - service: vk
       id: 1747
       published: 2024-09-10-23-20-58
-      updated: 2026-12-19-19-26-17
+      updated: 2026-12-26-23-14-21
       followers: 945
       likes: 28
       views: 373
@@ -1388,7 +1397,7 @@
     - service: tg
       id: 528
       published: 2024-09-10-23-21-05
-      updated: 2026-12-19-19-24-37
+      updated: 2026-12-26-23-12-29
       followers: 554
       likes: 55
       views: 600
@@ -1837,14 +1846,14 @@
       id: C_bMI-pTI1Z
       mediaId: '17871606204172109'
       published: 2024-09-02-18-28-58
-      updated: 2026-12-19-19-24-38
+      updated: 2026-12-26-23-12-30
       followers: 1455
       likes: 90
       views: 361
     - service: vk
       id: 1732
       published: 2024-09-02-18-29-04
-      updated: 2026-12-19-19-26-28
+      updated: 2026-12-26-23-14-44
       followers: 942
       likes: 40
       views: 417
@@ -1855,10 +1864,10 @@
     - service: tg
       id: 520
       published: 2024-09-02-18-29-11
-      updated: 2026-12-19-19-24-49
+      updated: 2026-12-26-23-12-46
       followers: 550
       likes: 62
-      views: 704
+      views: 705
     - service: tg
       id: 1282
       published: 2026-08-07-18-37-15
@@ -1919,14 +1928,14 @@
       id: C-VpvfoNu-W
       mediaId: '17979463679710227'
       published: 2024-08-06-18-20-44
-      updated: 2026-12-19-19-25-14
+      updated: 2026-12-26-23-13-13
       followers: 1435
       likes: 76
       views: 487
     - service: vk
       id: 1669
       published: 2024-08-06-18-20-57
-      updated: 2026-12-19-19-27-00
+      updated: 2026-12-26-23-15-20
       followers: 926
       likes: 28
       views: 297
@@ -1934,7 +1943,7 @@
     - service: tg
       id: 492
       published: 2024-08-06-18-21-04
-      updated: 2026-12-19-19-25-32
+      updated: 2026-12-26-23-13-40
       followers: 502
       likes: 70
       views: 680
@@ -1964,9 +1973,9 @@
       id: Dd94y46GGYK
       mediaId: '18113709692327717'
       published: 2026-10-01-21-35-12
-      updated: 2026-12-19-19-24-26
+      updated: 2026-12-26-23-12-10
       followers: 2791
-      likes: 236
+      likes: 235
 2018-02-04-sadrith-mora:
   title: Sadrith Mora
   titleRu: Садрит Мора
@@ -2043,14 +2052,14 @@
       id: C_LuWTjPpEs
       mediaId: '18010020152338786'
       published: 2024-08-27-18-20-03
-      updated: 2026-12-19-19-24-46
+      updated: 2026-12-26-23-12-40
       followers: 1458
       likes: 78
       views: 409
     - service: vk
       id: 1712
       published: 2024-08-27-18-20-10
-      updated: 2026-12-19-19-26-36
+      updated: 2026-12-26-23-14-53
       followers: 939
       likes: 30
       views: 451
@@ -2058,7 +2067,7 @@
     - service: tg
       id: 514
       published: 2024-08-27-18-20-15
-      updated: 2026-12-19-19-24-58
+      updated: 2026-12-26-23-12-57
       followers: 544
       likes: 62
       views: 663
@@ -2319,7 +2328,7 @@
       id: C-TE6hwpIqR
       mediaId: '17977294379733597'
       published: 2024-08-05-18-20-28
-      updated: 2026-12-19-19-25-15
+      updated: 2026-12-26-23-13-15
       followers: 1434
       likes: 119
       views: 628
@@ -2327,7 +2336,7 @@
     - service: vk
       id: 1668
       published: 2024-08-05-18-20-39
-      updated: 2026-12-19-19-27-01
+      updated: 2026-12-26-23-15-21
       followers: 926
       likes: 43
       views: 331
@@ -2335,7 +2344,7 @@
     - service: tg
       id: 491
       published: 2024-08-05-18-20-53
-      updated: 2026-12-19-19-25-33
+      updated: 2026-12-26-23-13-41
       followers: 490
       likes: 75
       views: 736
@@ -3132,21 +3141,21 @@
       id: C-f8spUt9pE
       mediaId: '17898003072024605'
       published: 2024-08-10-18-18-47
-      updated: 2026-12-19-19-25-09
+      updated: 2026-12-26-23-13-04
       followers: 1436
       likes: 67
       views: 324
     - service: vk
       id: 1686
       published: 2024-08-10-18-18-59
-      updated: 2026-12-19-19-26-56
+      updated: 2026-12-26-23-15-15
       followers: 927
       likes: 26
       views: 280
     - service: tg
       id: 497
       published: 2024-08-10-18-19-08
-      updated: 2026-12-19-19-25-25
+      updated: 2026-12-26-23-13-32
       followers: 514
       likes: 55
       views: 622
@@ -3585,14 +3594,14 @@
       id: C-3H8E9pYOC
       mediaId: '18007422095632329'
       published: 2024-08-19-18-19-34
-      updated: 2026-12-19-19-24-56
+      updated: 2026-12-26-23-12-51
       followers: 1455
       likes: 91
       views: 605
     - service: vk
       id: 1698
       published: 2024-08-19-18-19-41
-      updated: 2026-12-19-19-26-46
+      updated: 2026-12-26-23-15-04
       followers: 934
       likes: 32
       views: 313
@@ -3600,7 +3609,7 @@
     - service: tg
       id: 506
       published: 2024-08-19-18-19-47
-      updated: 2026-12-19-19-25-08
+      updated: 2026-12-26-23-13-08
       followers: 534
       likes: 66
       views: 643
@@ -4216,7 +4225,7 @@
     - service: vk
       id: 1795
       published: 2024-10-01-18-12-42
-      updated: 2026-12-19-19-25-27
+      updated: 2026-12-26-23-13-12
       followers: 957
       likes: 36
       views: 589
@@ -4613,7 +4622,7 @@
     - service: vk
       id: 1792
       published: 2024-09-30-18-10-27
-      updated: 2026-12-19-19-25-29
+      updated: 2026-12-26-23-13-17
       followers: 957
       likes: 45
       views: 382
@@ -5075,14 +5084,14 @@
       id: C_BbGpzuG4v
       mediaId: '17923658099841263'
       published: 2024-08-23-18-19-28
-      updated: 2026-12-19-19-24-51
+      updated: 2026-12-26-23-12-45
       followers: 1457
       likes: 71
       views: 332
     - service: vk
       id: 1702
       published: 2024-08-23-18-19-34
-      updated: 2026-12-19-19-26-42
+      updated: 2026-12-26-23-14-59
       followers: 939
       likes: 42
       views: 298
@@ -5105,7 +5114,7 @@
     - service: tg
       id: 510
       published: 2024-08-23-18-19-41
-      updated: 2026-12-19-19-25-04
+      updated: 2026-12-26-23-13-03
       followers: 538
       likes: 60
       views: 626
@@ -5139,7 +5148,7 @@
       id: DeNxFD9GCvx
       mediaId: '18120943852893571'
       published: 2026-10-08-01-35-37
-      updated: 2026-12-19-19-24-21
+      updated: 2026-12-26-23-12-01
       followers: 3274
       likes: 179
       comments: !c |-
@@ -5415,31 +5424,31 @@
       id: C-GS_cMAUNx
       mediaId: '18038112679858729'
       published: 2024-07-31-19-13-21
-      updated: 2026-12-19-19-25-20
+      updated: 2026-12-26-23-13-24
       followers: 1433
       likes: 107
       views: 558
     - service: vk
       id: 1662
       published: 2024-07-31-19-13-29
-      updated: 2026-12-19-19-27-07
+      updated: 2026-12-26-23-15-28
       followers: 924
       likes: 38
       views: 296
     - service: tg
       id: 486
       published: 2024-07-31-19-13-35
-      updated: 2026-12-19-19-25-43
+      updated: 2026-12-26-23-13-53
       followers: 419
       likes: 61
       views: 1126
     - service: vk
       id: 3580
       published: 2026-10-01-21-35-21
-      updated: 2026-12-19-19-24-47
+      updated: 2026-12-26-23-12-12
       followers: 1445
       likes: 52
-      views: 739
+      views: 749
       reposts: 5
       comments: !c |-
         G6cAWJyHsY0j+1hYVKbwIgJvI3ygoQ4oCiQZSIkFkST3UHMrLdl/TByCfw6eG0q+tMgimirtIkdd
@@ -5448,10 +5457,10 @@
     - service: tg
       id: 1328
       published: 2026-10-01-21-35-25
-      updated: 2026-12-19-19-24-14
+      updated: 2026-12-26-23-11-50
       followers: 944
       likes: 62
-      views: 510
+      views: 517
     - service: mx
       id: '1790890529941'
       published: 2026-10-01-21-35-30
@@ -5748,7 +5757,7 @@
     - service: tg
       id: 468
       published: 2024-07-13-18-19-05
-      updated: 2026-12-19-19-26-09
+      updated: 2026-12-26-23-14-27
       followers: 398
       likes: 61
       views: 536
@@ -5756,7 +5765,7 @@
       id: C9ZBvgVxQqH
       mediaId: '17951687612696908'
       published: 2024-07-14-05-16-47
-      updated: 2026-12-19-19-25-44
+      updated: 2026-12-26-23-13-56
       followers: 1427
       likes: 80
       views: 390
@@ -5909,14 +5918,14 @@
       id: C-dYCEEz5hV
       mediaId: '17879270427099815'
       published: 2024-08-09-18-19-55
-      updated: 2026-12-19-19-25-10
+      updated: 2026-12-26-23-13-06
       followers: 1437
       likes: 80
       views: 395
     - service: vk
       id: 1683
       published: 2024-08-09-18-20-05
-      updated: 2026-12-19-19-26-57
+      updated: 2026-12-26-23-15-16
       followers: 927
       likes: 33
       views: 305
@@ -5924,7 +5933,7 @@
     - service: tg
       id: 496
       published: 2024-08-09-18-20-14
-      updated: 2026-12-19-19-25-26
+      updated: 2026-12-26-23-13-34
       followers: 513
       likes: 72
       views: 688
@@ -6252,7 +6261,7 @@
     - service: vk
       id: 1824
       published: 2024-10-14-18-10-26
-      updated: 2026-12-19-19-24-57
+      updated: 2026-12-26-23-12-24
       followers: 964
       likes: 49
       views: 434
@@ -6623,7 +6632,7 @@
     - service: vk
       id: 1790
       published: 2024-09-29-18-09-02
-      updated: 2026-12-19-19-25-32
+      updated: 2026-12-26-23-13-20
       followers: 957
       likes: 38
       views: 337
@@ -6861,7 +6870,7 @@
     - service: vk
       id: 1796
       published: 2024-10-02-18-10-34
-      updated: 2026-12-19-19-25-24
+      updated: 2026-12-26-23-13-10
       followers: 957
       likes: 34
       views: 361
@@ -7499,7 +7508,7 @@
     - service: tg
       id: 464
       published: 2024-07-09-18-20-26
-      updated: 2026-12-19-19-26-14
+      updated: 2026-12-26-23-14-32
       followers: 396
       likes: 69
       views: 499
@@ -7507,7 +7516,7 @@
       id: C9VfE-NtTXs
       mediaId: '18072831043475404'
       published: 2024-07-12-20-16-10
-      updated: 2026-12-19-19-25-49
+      updated: 2026-12-26-23-14-03
       followers: 1427
       likes: 63
       views: 296
@@ -7810,7 +7819,7 @@
       id: C9p4OKHt-4Z
       mediaId: '18062996623596268'
       published: 2024-07-20-18-20-43
-      updated: 2026-12-19-19-25-36
+      updated: 2026-12-26-23-13-42
       followers: 1426
       likes: 99
       views: 568
@@ -7826,7 +7835,7 @@
     - service: tg
       id: 475
       published: 2024-07-20-18-21-00
-      updated: 2026-12-19-19-26-00
+      updated: 2026-12-26-23-14-16
       followers: 400
       likes: 68
       views: 657
@@ -8552,7 +8561,7 @@
     - service: vk
       id: 1745
       published: 2024-09-09-18-29-21
-      updated: 2026-12-19-19-26-19
+      updated: 2026-12-26-23-14-26
       followers: 945
       likes: 41
       views: 322
@@ -8563,7 +8572,7 @@
     - service: tg
       id: 527
       published: 2024-09-09-18-29-28
-      updated: 2026-12-19-19-24-39
+      updated: 2026-12-26-23-12-33
       followers: 552
       likes: 66
       views: 597
@@ -8575,7 +8584,7 @@
       id: C_u6_wnNRdH
       mediaId: '18344943052192432'
       published: 2024-09-10-10-23-56
-      updated: 2026-12-19-19-24-30
+      updated: 2026-12-26-23-12-16
       followers: 1457
       likes: 87
       views: 400
@@ -8809,14 +8818,14 @@
       id: C95U9yItRqn
       mediaId: '17924417234825588'
       published: 2024-07-26-18-20-29
-      updated: 2026-12-19-19-25-28
+      updated: 2026-12-26-23-13-33
       followers: 1430
       likes: 84
       views: 522
     - service: vk
       id: 1657
       published: 2024-07-26-18-20-40
-      updated: 2026-12-19-19-27-12
+      updated: 2026-12-26-23-15-34
       followers: 923
       likes: 34
       views: 288
@@ -8824,7 +8833,7 @@
     - service: tg
       id: 481
       published: 2024-07-26-18-20-48
-      updated: 2026-12-19-19-25-50
+      updated: 2026-12-26-23-14-05
       followers: 400
       likes: 69
       views: 673
@@ -9024,7 +9033,7 @@
       id: C9O19DjtjrY
       mediaId: '17907523406989990'
       published: 2024-07-10-06-21-22
-      updated: 2026-12-19-19-26-00
+      updated: 2026-12-26-23-14-17
       followers: 1423
       likes: 90
       views: 491
@@ -9248,7 +9257,7 @@
       id: C9MOc3uo650
       mediaId: '18054168718726961'
       published: 2024-07-09-05-57-45
-      updated: 2026-12-19-19-26-05
+      updated: 2026-12-26-23-14-23
       followers: 1421
       likes: 137
       views: 754
@@ -9553,21 +9562,21 @@
       id: C_JJkgzvCqD
       mediaId: '18017561102445866'
       published: 2024-08-26-18-20-10
-      updated: 2026-12-19-19-24-48
+      updated: 2026-12-26-23-12-41
       followers: 1457
       likes: 109
       views: 441
     - service: vk
       id: 1710
       published: 2024-08-26-18-20-16
-      updated: 2026-12-19-19-26-37
+      updated: 2026-12-26-23-14-54
       followers: 940
       likes: 33
       views: 333
     - service: tg
       id: 513
       published: 2024-08-26-18-20-21
-      updated: 2026-12-19-19-25-00
+      updated: 2026-12-26-23-12-59
       followers: 544
       likes: 67
       views: 637
@@ -9754,7 +9763,7 @@
       id: C-Qf406SXhK
       mediaId: '18036187178042222'
       published: 2024-08-04-18-18-26
-      updated: 2026-12-19-19-25-17
+      updated: 2026-12-26-23-13-18
       followers: 1434
       likes: 89
       views: 536
@@ -9762,14 +9771,14 @@
     - service: vk
       id: 1667
       published: 2024-08-04-18-18-36
-      updated: 2026-12-19-19-27-02
+      updated: 2026-12-26-23-15-23
       followers: 927
       likes: 34
       views: 295
     - service: tg
       id: 490
       published: 2024-08-04-18-18-43
-      updated: 2026-12-19-19-25-36
+      updated: 2026-12-26-23-13-45
       followers: 476
       likes: 64
       views: 881
@@ -10070,7 +10079,7 @@
       id: C-BDYFOzGbE
       mediaId: '17855726970227801'
       published: 2024-07-29-18-20-42
-      updated: 2026-12-19-19-25-23
+      updated: 2026-12-26-23-13-28
       followers: 1432
       likes: 112
       views: 433
@@ -10081,7 +10090,7 @@
     - service: vk
       id: 1660
       published: 2024-07-29-18-20-53
-      updated: 2026-12-19-19-27-09
+      updated: 2026-12-26-23-15-30
       followers: 924
       likes: 34
       views: 281
@@ -10089,7 +10098,7 @@
     - service: tg
       id: 484
       published: 2024-07-29-18-21-01
-      updated: 2026-12-19-19-25-45
+      updated: 2026-12-26-23-13-58
       followers: 414
       likes: 59
       views: 710
@@ -10538,21 +10547,21 @@
       id: C-8RjrEOZBz
       mediaId: '17871768504158345'
       published: 2024-08-21-18-19-50
-      updated: 2026-12-19-19-24-53
+      updated: 2026-12-26-23-12-48
       followers: 1459
       likes: 86
       views: 352
     - service: vk
       id: 1700
       published: 2024-08-21-18-19-57
-      updated: 2026-12-19-19-26-44
+      updated: 2026-12-26-23-15-02
       followers: 937
       likes: 41
       views: 310
     - service: tg
       id: 508
       published: 2024-08-21-18-20-03
-      updated: 2026-12-19-19-25-06
+      updated: 2026-12-26-23-13-07
       followers: 538
       likes: 60
       views: 601
@@ -11246,24 +11255,24 @@
       id: C-N7Ma0tkLR
       mediaId: '18002253002427793'
       published: 2024-08-03-18-19-19
-      updated: 2026-12-19-19-25-17
+      updated: 2026-12-26-23-13-19
       followers: 1434
       likes: 83
       views: 388
     - service: vk
       id: 1666
       published: 2024-08-03-18-19-32
-      updated: 2026-12-19-19-27-03
+      updated: 2026-12-26-23-15-24
       followers: 925
       likes: 33
       views: 307
     - service: tg
       id: 489
       published: 2024-08-03-18-19-41
-      updated: 2026-12-19-19-25-38
+      updated: 2026-12-26-23-13-48
       followers: 428
       likes: 57
-      views: 6828
+      views: 6829
       comments: !c |-
         izGAkZTLQnkRxbvWAACremhlY2hrYS1kcnak8J+YjZPLQnkRxdocAAClYW5zaXPZNmV2ZXJ5IGdy
         YXplbGFuZGVyIGJveSBsb3ZlcyBoaW1zZWxmIGEgZ3VhciBoZXJkZXIgZ2lybAM=
@@ -11389,7 +11398,7 @@
       id: C9kur6MPT8G
       mediaId: '18044941120917928'
       published: 2024-07-18-18-21-10
-      updated: 2026-12-19-19-25-37
+      updated: 2026-12-26-23-13-44
       followers: 1426
       likes: 85
       views: 491
@@ -11407,7 +11416,7 @@
     - service: tg
       id: 473
       published: 2024-07-18-18-21-26
-      updated: 2026-12-19-19-26-02
+      updated: 2026-12-26-23-14-18
       followers: 402
       likes: 61
       views: 734
@@ -11502,7 +11511,7 @@
     - service: vk
       id: 1829
       published: 2024-10-15-18-10-16
-      updated: 2026-12-19-19-24-55
+      updated: 2026-12-26-23-12-22
       followers: 964
       likes: 58
       views: 724
@@ -12099,19 +12108,19 @@
       id: DgTRlJwDBbN
       mediaId: '18079239956770499'
       published: 2026-11-28-21-58-36
-      updated: 2026-12-19-19-24-08
+      updated: 2026-12-26-23-11-42
       followers: 4458
-      likes: 371
+      likes: 373
       comments: !c |-
         iyeAkZPLQnoiSsXvAACqZmllbGRmbGFrZdk4Ui5JLlAuIFRoZSBEd2VtZXIgeW91IGd1eXMgd291
         bGQndmUgbG92ZWQgQWthdmlyaSBNZWNoYXMD
     - service: vk
       id: 3803
       published: 2026-11-28-21-58-42
-      updated: 2026-12-19-19-24-17
+      updated: 2026-12-26-23-11-45
       followers: 1465
-      likes: 51
-      views: 746
+      likes: 52
+      views: 760
       reposts: 2
       comments: !c |-
         G9ADAJwFbizZWKkzkR/HxCv+n7HHLVvSwzbQDwtpKSuGdVNTsATVlCznhixdVSeeAHbp4KyaCliU
@@ -12126,10 +12135,10 @@
     - service: tg
       id: 1400
       published: 2026-11-28-21-58-47
-      updated: 2026-12-19-19-24-07
+      updated: 2026-12-26-23-11-40
       followers: 953
       likes: 45
-      views: 443
+      views: 502
     - service: mx
       id: '1795903131174'
       published: 2026-11-28-21-58-51
@@ -12514,14 +12523,14 @@
       id: C_i6eUrs1dW
       mediaId: '18032722124330991'
       published: 2024-09-05-18-28-30
-      updated: 2026-12-19-19-24-35
+      updated: 2026-12-26-23-12-25
       followers: 1455
       likes: 76
       views: 335
     - service: vk
       id: 1737
       published: 2024-09-05-18-28-36
-      updated: 2026-12-19-19-26-24
+      updated: 2026-12-26-23-14-39
       followers: 943
       likes: 27
       views: 292
@@ -12532,10 +12541,10 @@
     - service: tg
       id: 523
       published: 2024-09-05-18-28-44
-      updated: 2026-12-19-19-24-45
+      updated: 2026-12-26-23-12-41
       followers: 551
       likes: 57
-      views: 576
+      views: 577
 2018-08-16-wall-of-suran:
   title: Wall of Suran
   titleRu: Стена Сурана
@@ -13004,17 +13013,17 @@
     - service: vk
       id: 1772
       published: 2024-09-18-18-20-17
-      updated: 2026-12-19-19-25-57
+      updated: 2026-12-26-23-13-50
       followers: 947
       likes: 37
       views: 322
     - service: tg
       id: 537
       published: 2024-09-18-18-20-25
-      updated: 2026-12-19-19-24-26
+      updated: 2026-12-26-23-12-13
       followers: 556
       likes: 58
-      views: 563
+      views: 564
 2018-08-25-on-the-background-of-carpet:
   title: On the Background of Carpet
   titleRu: На фоне ковра
@@ -13229,7 +13238,7 @@
       id: C-azUnhJNPE
       mediaId: '18042652126778108'
       published: 2024-08-08-18-20-40
-      updated: 2026-12-19-19-25-11
+      updated: 2026-12-26-23-13-09
       followers: 1437
       likes: 93
       views: 476
@@ -13242,7 +13251,7 @@
     - service: vk
       id: 1674
       published: 2024-08-08-18-20-48
-      updated: 2026-12-19-19-26-58
+      updated: 2026-12-26-23-15-18
       followers: 927
       likes: 38
       views: 405
@@ -13253,7 +13262,7 @@
     - service: tg
       id: 494
       published: 2024-08-08-18-20-54
-      updated: 2026-12-19-19-25-28
+      updated: 2026-12-26-23-13-36
       followers: 508
       likes: 66
       views: 665
@@ -13632,22 +13641,22 @@
       id: C_Gkjg6Nfuj
       mediaId: '17929160141924204'
       published: 2024-08-25-18-18-13
-      updated: 2026-12-19-19-24-48
+      updated: 2026-12-26-23-12-42
       followers: 1455
       likes: 94
       views: 422
     - service: vk
       id: 1707
       published: 2024-08-25-18-18-20
-      updated: 2026-12-19-19-26-38
+      updated: 2026-12-26-23-14-55
       followers: 940
       likes: 34
-      views: 303
+      views: 304
       reposts: 1
     - service: tg
       id: 512
       published: 2024-08-25-18-18-26
-      updated: 2026-12-19-19-25-01
+      updated: 2026-12-26-23-13-00
       followers: 542
       likes: 62
       views: 645
@@ -13883,7 +13892,7 @@
     - service: vk
       id: 1743
       published: 2024-09-08-18-28-17
-      updated: 2026-12-19-19-26-21
+      updated: 2026-12-26-23-14-28
       followers: 944
       likes: 59
       views: 623
@@ -13894,17 +13903,17 @@
     - service: tg
       id: 526
       published: 2024-09-08-18-28-25
-      updated: 2026-12-19-19-24-40
+      updated: 2026-12-26-23-12-35
       followers: 554
       likes: 69
-      views: 697
+      views: 698
     - service: ig
       id: C_t_VnJxftA
       mediaId: '18019278437441496'
       published: 2024-09-10-01-42-39
-      updated: 2026-12-19-19-24-31
+      updated: 2026-12-26-23-12-18
       followers: 1457
-      likes: 105
+      likes: 104
       views: 502
     - service: ig
       id: DYnDVx7EWML
@@ -14293,7 +14302,7 @@
     - service: tg
       id: 460
       published: 2024-07-05-18-19-50
-      updated: 2026-12-19-19-26-17
+      updated: 2026-12-26-23-14-37
       followers: 393
       likes: 52
       views: 488
@@ -14309,7 +14318,7 @@
       id: C9Ru5oGNV8s
       mediaId: '18357955564098159'
       published: 2024-07-11-09-17-28
-      updated: 2026-12-19-19-25-54
+      updated: 2026-12-26-23-14-10
       followers: 1427
       likes: 81
       views: 379
@@ -14967,7 +14976,7 @@
       id: C9sczv1M3FM
       mediaId: '18002206568418684'
       published: 2024-07-21-18-18-52
-      updated: 2026-12-19-19-25-34
+      updated: 2026-12-26-23-13-40
       followers: 1426
       likes: 83
       views: 388
@@ -14984,7 +14993,7 @@
     - service: tg
       id: 476
       published: 2024-07-21-18-19-07
-      updated: 2026-12-19-19-25-59
+      updated: 2026-12-26-23-14-14
       followers: 400
       likes: 52
       views: 612
@@ -15070,10 +15079,10 @@
     - service: tg
       id: 1322
       published: 2026-09-24-20-16-00
-      updated: 2026-12-19-19-24-15
+      updated: 2026-12-26-23-11-51
       followers: 942
       likes: 50
-      views: 551
+      views: 557
     - service: mx
       id: 1790280974426
       published: 2026-09-24-20-16-00
@@ -15607,14 +15616,14 @@
       id: C-s02fCI7m7
       mediaId: '18197312713292587'
       published: 2024-08-15-18-20-29
-      updated: 2026-12-19-19-25-01
+      updated: 2026-12-26-23-12-57
       followers: 1439
       likes: 90
       views: 443
     - service: vk
       id: 1691
       published: 2024-08-15-18-20-37
-      updated: 2026-12-19-19-26-51
+      updated: 2026-12-26-23-15-10
       followers: 932
       likes: 36
       views: 336
@@ -15624,7 +15633,7 @@
     - service: tg
       id: 502
       published: 2024-08-15-18-20-44
-      updated: 2026-12-19-19-25-16
+      updated: 2026-12-26-23-13-18
       followers: 527
       likes: 60
       views: 680
@@ -15854,7 +15863,7 @@
       id: DeQXG9TFZk2
       mediaId: '18104968538263945'
       published: 2026-10-09-01-46-24
-      updated: 2026-12-19-19-24-16
+      updated: 2026-12-26-23-11-54
       followers: 3343
       likes: 276
 2018-10-09-severe-innkeeper:
@@ -16076,7 +16085,7 @@
       id: C-vZmm-zwsc
       mediaId: '18022081085131254'
       published: 2024-08-16-18-20-02
-      updated: 2026-12-19-19-25-00
+      updated: 2026-12-26-23-12-56
       followers: 1440
       likes: 141
       views: 491
@@ -16084,14 +16093,14 @@
     - service: vk
       id: 1693
       published: 2024-08-16-18-20-13
-      updated: 2026-12-19-19-26-49
+      updated: 2026-12-26-23-15-08
       followers: 933
       likes: 46
       views: 300
     - service: tg
       id: 503
       published: 2024-08-16-18-20-22
-      updated: 2026-12-19-19-25-15
+      updated: 2026-12-26-23-13-16
       followers: 527
       likes: 67
       views: 694
@@ -16170,22 +16179,22 @@
     - service: vk
       id: 1742
       published: 2024-09-07-18-27-18
-      updated: 2026-12-19-19-26-22
+      updated: 2026-12-26-23-14-31
       followers: 943
       likes: 33
       views: 309
     - service: tg
       id: 525
       published: 2024-09-07-18-27-27
-      updated: 2026-12-19-19-24-42
+      updated: 2026-12-26-23-12-37
       followers: 552
       likes: 62
-      views: 586
+      views: 587
     - service: ig
       id: C_s4h4kvWJC
       mediaId: '17969542835645642'
       published: 2024-09-09-15-23-55
-      updated: 2026-12-19-19-24-32
+      updated: 2026-12-26-23-12-20
       followers: 1456
       likes: 69
       views: 324
@@ -17109,7 +17118,7 @@
     - service: vk
       id: 1783
       published: 2024-09-26-18-09-47
-      updated: 2026-12-19-19-25-40
+      updated: 2026-12-26-23-13-30
       followers: 958
       likes: 35
       views: 334
@@ -17319,7 +17328,7 @@
       id: DeOgVnGDJQv
       mediaId: '18378884458236007'
       published: 2026-10-08-08-28-33
-      updated: 2026-12-19-19-24-19
+      updated: 2026-12-26-23-12-00
       followers: 3290
       likes: 318
       comments: !c |-
@@ -17378,7 +17387,7 @@
     - service: vk
       id: 1819
       published: 2024-10-11-18-09-53
-      updated: 2026-12-19-19-25-04
+      updated: 2026-12-26-23-12-32
       followers: 961
       likes: 32
       views: 354
@@ -17747,10 +17756,10 @@
     - service: vk
       id: 1764
       published: 2024-09-15-18-29-14
-      updated: 2026-12-19-19-26-04
+      updated: 2026-12-26-23-13-59
       followers: 947
       likes: 57
-      views: 428
+      views: 429
       reposts: 2
       comments: !c |-
         G5EBQJwJdqyVgQvrMsrH/xP3LMIu1szPQkuiIEi8SXiFFlfOw3W2ZUnhy4eGup2oA9VtPNdXYxIM
@@ -17760,7 +17769,7 @@
     - service: tg
       id: 533
       published: 2024-09-15-18-29-22
-      updated: 2026-12-19-19-24-30
+      updated: 2026-12-26-23-12-19
       followers: 557
       likes: 70
       views: 577
@@ -18034,14 +18043,14 @@
     - service: vk
       id: 1762
       published: 2024-09-14-18-28-21
-      updated: 2026-12-19-19-26-05
+      updated: 2026-12-26-23-14-02
       followers: 946
       likes: 28
       views: 256
     - service: tg
       id: 532
       published: 2024-09-14-18-28-32
-      updated: 2026-12-19-19-24-31
+      updated: 2026-12-26-23-12-21
       followers: 556
       likes: 61
       views: 553
@@ -18098,7 +18107,7 @@
     - service: vk
       id: 1777
       published: 2024-09-22-18-28-15
-      updated: 2026-12-19-19-25-49
+      updated: 2026-12-26-23-13-38
       followers: 956
       likes: 59
       views: 506
@@ -18109,10 +18118,10 @@
     - service: tg
       id: 541
       published: 2024-09-22-18-28-23
-      updated: 2026-12-19-19-24-22
+      updated: 2026-12-26-23-12-07
       followers: 554
       likes: 69
-      views: 1034
+      views: 1035
       comments: !c ixKAkZPLQnkhuOWhgACtY2FpdXMtY29zYWRlc6xwZXJmZWN0IGRhdGUD
 2018-11-18-horror-of-the-red-corridor:
   title: Horror of the Red Corridor
@@ -18316,7 +18325,7 @@
     - service: vk
       id: 1774
       published: 2024-09-20-18-30-28
-      updated: 2026-12-19-19-25-54
+      updated: 2026-12-26-23-13-45
       followers: 949
       likes: 42
       views: 377
@@ -18326,7 +18335,7 @@
     - service: tg
       id: 539
       published: 2024-09-20-18-30-37
-      updated: 2026-12-19-19-24-24
+      updated: 2026-12-26-23-12-09
       followers: 555
       likes: 58
       views: 570
