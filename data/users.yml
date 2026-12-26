@@ -674,7 +674,7 @@ artyom-karpov:
   profiles:
     - service: vk
       id: '178018548'
-      updated: 2026-12-19-00-00-40
+      updated: 2026-12-26-07-54-40
       username: id178018548
       name: Артём Карпов
       avatar: store:/avatars/vk-72fe5d60.jpg
@@ -699,7 +699,7 @@ arya-stark:
   profiles:
     - service: vk
       id: '820702664'
-      updated: 2026-12-25-21-44-03
+      updated: 2026-12-26-07-56-38
       username: id820702664
       name: Арья Старк
       avatar: store:/avatars/vk-689aa89d.jpg
@@ -1652,7 +1652,7 @@ dehero:
       avatar: store:/avatars/gh-c8afe641.jpg
     - service: vk
       id: '3652910'
-      updated: 2026-12-26-01-56-21
+      updated: 2026-12-26-07-56-23
       username: dehero
       name: Антон Курьянов
       avatar: store:/avatars/vk-00bb5317.jpg
@@ -2368,7 +2368,7 @@ evil-kit:
   profiles:
     - service: vk
       id: '153155138'
-      updated: 2026-12-26-01-55-59
+      updated: 2026-12-26-07-56-22
       username: evil_kit
       name: Никита Метелкин
       avatar: store:/avatars/vk-adb64972.jpg
@@ -4133,7 +4133,7 @@ lycanthropy:
   profiles:
     - service: vk
       id: '5386912'
-      updated: 2026-12-25-09-38-53
+      updated: 2026-12-26-07-55-28
       username: lycanthropy
       name: Филипп Суворов
       avatar: store:/avatars/vk-96cd2c06.jpg
@@ -6167,7 +6167,7 @@ sergey-b-2:
   profiles:
     - service: vk
       id: '1077446394'
-      updated: 2026-12-26-01-53-47
+      updated: 2026-12-26-07-56-38
       username: id1077446394
       name: Сергей Б
       avatar: store:/avatars/vk-37ccb8f9.jpg
@@ -6234,7 +6234,7 @@ sharlin-richter:
 shaydurzz:
   profiles:
     - service: ig
-      updated: 2026-11-28-05-11-17
+      updated: 2026-12-26-07-56-39
       username: shaydurzz
 sheloboff:
   profiles:
@@ -6566,7 +6566,7 @@ soulilight:
   profiles:
     - service: vk
       id: '347703822'
-      updated: 2026-12-26-01-56-23
+      updated: 2026-12-26-07-55-04
       username: soulilight
       name: Dima Boev
       avatar: store:/avatars/vk-4a3f332e.jpg
@@ -7522,7 +7522,7 @@ user-36:
   profiles:
     - service: vk
       id: '227500203'
-      updated: 2026-12-26-01-56-21
+      updated: 2026-12-26-07-55-26
       username: id227500203
       avatar: store:/avatars/vk-7f160215.jpg
       deleted: true
@@ -8164,7 +8164,7 @@ yellow-submarine:
   profiles:
     - service: vk
       id: '21865013'
-      updated: 2026-12-25-09-38-49
+      updated: 2026-12-26-07-54-33
       username: yellowsubm
       name: Yellow Submarine
       avatar: store:/avatars/vk-8254b201.jpg

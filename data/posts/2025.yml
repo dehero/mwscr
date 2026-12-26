@@ -1777,18 +1777,18 @@
     - service: vk
       id: 3854
       published: 2026-12-24-22-20-59
-      updated: 2026-12-26-01-53-43
+      updated: 2026-12-26-07-54-34
       followers: 1467
-      likes: 45
-      views: 391
+      likes: 47
+      views: 411
       reposts: 2
     - service: tg
       id: 1415
       published: 2026-12-24-22-21-03
-      updated: 2026-12-26-01-53-42
+      updated: 2026-12-26-07-54-31
       followers: 953
-      likes: 39
-      views: 173
+      likes: 40
+      views: 187
     - service: mx
       id: '1798150867331'
       published: 2026-12-24-22-21-07
@@ -1797,9 +1797,9 @@
       id: DhWv7R8jovJ
       mediaId: '17995162875094661'
       published: 2026-12-25-02-52-54
-      updated: 2026-12-26-01-53-43
+      updated: 2026-12-26-07-54-32
       followers: 4742
-      likes: 205
+      likes: 213
       comments: !c ixKAkZPLQnoq+UjTAACuYWxleGFuZGVyYnJ5YW6rVnZhcmRlbmZlbGwD
 2025-05-08-prayer:
   title: Prayer
@@ -2049,24 +2049,27 @@
       id: DhYxmI_mqLs
       mediaId: '17950259403366242'
       published: 2026-12-25-21-45-58
-      updated: 2026-12-26-01-53-42
+      updated: 2026-12-26-07-54-31
       followers: 4746
-      likes: 237
+      likes: 310
     - service: vk
       id: 3856
       published: 2026-12-25-21-46-06
-      updated: 2026-12-26-01-53-42
+      updated: 2026-12-26-07-54-33
       followers: 1468
-      likes: 10
-      views: 117
+      likes: 24
+      views: 223
       reposts: 1
+      comments: !c |-
+        G3AA+J0Hto0sPyTxBqa9+BDx7y7CP28RhBhg1iJJPLmncyNnQzUWsBqc1WhI35wzCCddJuZgIofQ
+        Ugn8YHDYgBOTKBAObAC6BRjBkV7kub8smlvaK76en1cTfI5RKA9i6RLctF4yio6xjLKAoxBQNp4B
     - service: tg
       id: 1416
       published: 2026-12-25-21-46-11
-      updated: 2026-12-26-01-53-42
+      updated: 2026-12-26-07-54-31
       followers: 952
-      likes: 20
-      views: 91
+      likes: 33
+      views: 128
     - service: mx
       id: '1798235175067'
       published: 2026-12-25-21-46-15
