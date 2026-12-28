@@ -699,7 +699,7 @@ arya-stark:
   profiles:
     - service: vk
       id: '820702664'
-      updated: 2026-12-28-01-46-50
+      updated: 2026-12-28-08-56-18
       username: id820702664
       name: Арья Старк
       avatar: store:/avatars/vk-689aa89d.jpg
@@ -1083,7 +1083,7 @@ bulatmetal:
   profiles:
     - service: tg
       id: '5159568404'
-      updated: 2026-12-28-01-46-28
+      updated: 2026-12-28-08-56-15
       accessHash: '-7589226771447153320'
       username: bulatmetal
       name: Черепашка
@@ -1672,7 +1672,7 @@ dehero:
     - type: channel
       service: tg
       id: '1264795946'
-      updated: 2026-12-28-01-48-35
+      updated: 2026-12-28-08-56-28
       accessHash: '-5789257269249675714'
       username: mwscr
       name: Morrowind Screenshots
@@ -2008,11 +2008,11 @@ e-iisabeth:
   profiles:
     - service: tg
       id: '426695115'
-      updated: 2026-12-21-00-50-11
+      updated: 2026-12-28-08-56-26
       accessHash: '4612372684988055567'
       username: eIisabeth
       name: Елизавета
-      avatar: store:/avatars/tg-1832641564747959092.jpg
+      avatar: store:/avatars/tg-1832641564747959097.jpg
 eastcoast-lg:
   name: Luke Gordon
   profiles:
@@ -3332,7 +3332,7 @@ ivan-uralov:
   profiles:
     - service: vk
       id: '16497155'
-      updated: 2026-12-28-01-46-51
+      updated: 2026-12-28-08-56-21
       username: id16497155
       name: Иван Уралов
       avatar: store:/avatars/vk-51775759.jpg
@@ -4451,7 +4451,7 @@ metolkin:
   profiles:
     - service: tg
       id: '257037557'
-      updated: 2026-12-21-00-50-53
+      updated: 2026-12-28-08-56-28
       accessHash: '1831065187275455987'
       username: Metolkin
       name: Mck
@@ -4776,7 +4776,7 @@ mxmazur:
   profiles:
     - service: tg
       id: '812633742'
-      updated: 2026-12-28-01-48-24
+      updated: 2026-12-28-08-56-27
       accessHash: '-1446904807816208877'
       username: mxmazur
       name: Maxim Mazur
@@ -4966,7 +4966,7 @@ nihil-sum:
   profiles:
     - service: tg
       id: '563711962'
-      updated: 2026-12-28-01-47-50
+      updated: 2026-12-28-08-56-27
       accessHash: '4311900909005184860'
       username: syomadyoma
       botChatId: 563711962
@@ -6167,7 +6167,7 @@ sergey-b-2:
   profiles:
     - service: vk
       id: '1077446394'
-      updated: 2026-12-28-01-46-51
+      updated: 2026-12-28-08-56-19
       username: id1077446394
       name: Сергей Б
       avatar: store:/avatars/vk-37ccb8f9.jpg
@@ -6765,7 +6765,7 @@ striped-bear:
   profiles:
     - service: tg
       id: '41361419'
-      updated: 2026-12-21-00-50-12
+      updated: 2026-12-28-08-56-27
       accessHash: '-7366776363333243224'
       username: StripedBear
       name: Eman Name
@@ -8013,7 +8013,7 @@ wilywils:
   profiles:
     - service: tg
       id: '1134037902'
-      updated: 2026-12-21-00-50-12
+      updated: 2026-12-28-08-56-27
       accessHash: '-3855010093210460339'
       username: vvnrollier
       name: saskatchewan

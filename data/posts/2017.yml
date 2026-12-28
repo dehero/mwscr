@@ -322,23 +322,29 @@
       id: Dhd6XmvD-k9
       mediaId: '18386696914242125'
       published: 2026-12-27-21-38-51
-      updated: 2026-12-28-01-46-27
+      updated: 2026-12-28-08-56-13
       followers: 4766
-      likes: 155
+      likes: 227
     - service: vk
       id: 3861
       published: 2026-12-27-21-38-58
-      updated: 2026-12-28-01-46-26
+      updated: 2026-12-28-08-56-15
       followers: 1472
-      likes: 9
-      views: 108
+      likes: 24
+      views: 279
+      comments: !c |-
+        G58B4KwOeDPmKqGmdgPkjkH46B8ZnBR/h1BtWlNF67opUWqUe6puQluEJUEhELqMlZd/HVBzG7ma
+        E/c/A0Oh6mjTzo2tW8LetD09DQOVQErjBLIAM0y8BRjeDnY41A372bArG58u2X5//ud5fPtth++d
+        42E5Xg7oy1KnemQM3xdErjCSmAkm4TnpBagax5hNq/ESnsY54WeKmFRWbiAJJuehhUy4LgZ79jJX
+        aDcy64kxgqfECBKsfYsEkghCpIK6eXawQELAZc7ApGsXC8JyWnEDQoZzA8MCTOtqoyUGetEYLE7B
+        4IcPI/hdAQ==
     - service: tg
       id: 1418
       published: 2026-12-27-21-39-03
-      updated: 2026-12-28-01-46-29
+      updated: 2026-12-28-08-56-15
       followers: 960
-      likes: 19
-      views: 81
+      likes: 33
+      views: 139
       comments: !c CxqAkZPLQnorl5FVAACqYnVsYXRtZXRhbL5BaCBzaGl0LCBoZXJlIHdlIGdvIGFnYWlu4oCmLi4D
     - service: mx
       id: '1798407548510'
@@ -3758,9 +3764,9 @@
       id: DhRSoPGmo_4
       mediaId: '18124370747321536'
       published: 2026-12-23-00-00-42
-      updated: 2026-12-27-03-01-57
+      updated: 2026-12-28-08-56-16
       followers: 4719
-      likes: 404
+      likes: 418
       comments: !c CxmAkZPLQnoqBEnUgACrdGhlLXRlbXBlc3S7SXRzIHNvIGJlYXV0aWZ1bCwgaW0gY3J5aW5nAw==
 2017-03-10-aldruhn-guild-of-mages:
   title: Ald'ruhn, Guild of Mages
@@ -15434,16 +15440,16 @@
       id: DhOpRovld4x
       mediaId: '17886531924630668'
       published: 2026-12-21-23-20-53
-      updated: 2026-12-27-03-01-58
+      updated: 2026-12-28-08-56-18
       followers: 4712
-      likes: 343
+      likes: 348
     - service: vk
       id: 3843
       published: 2026-12-21-23-21-00
-      updated: 2026-12-27-03-01-59
+      updated: 2026-12-28-08-56-20
       followers: 1468
-      likes: 49
-      views: 521
+      likes: 52
+      views: 541
       reposts: 7
       comments: !c |-
         G5MA+C0SbFsL548K4nWH/LHRP/090wTvPPuJNBNqRE1ikSZ7MNBNfc4zlAnSaUHc9pwf45ti0AmC
@@ -15452,10 +15458,10 @@
     - service: tg
       id: 1412
       published: 2026-12-21-23-21-05
-      updated: 2026-12-27-03-01-55
+      updated: 2026-12-28-08-56-17
       followers: 953
       likes: 49
-      views: 284
+      views: 306
     - service: mx
       id: '1797895270104'
       published: 2026-12-21-23-21-10
@@ -15950,9 +15956,9 @@
       id: DhLf3AHCU6j
       mediaId: '18089124077529117'
       published: 2026-12-20-18-00-53
-      updated: 2026-12-27-03-02-00
+      updated: 2026-12-28-08-56-20
       followers: 4700
-      likes: 340
+      likes: 346
       comments: !c |-
         G4UAIC0K7DZioWYyJV/I1T4OocGbQ5nJwO7pPaESiM4TKqC1U2Pkpwa5ETqUOEnwGWaV4pTjwALz
         0Aqo5XTwg4dsSpIlwT6vefkb6hOArdTFUCkuAyQZELGCZpyNm6qQfhGCCok4iwUOWeTpWD2qcG4T
@@ -15960,10 +15966,10 @@
     - service: vk
       id: 3841
       published: 2026-12-20-18-01-03
-      updated: 2026-12-27-03-02-01
+      updated: 2026-12-28-08-56-21
       followers: 1468
-      likes: 51
-      views: 456
+      likes: 52
+      views: 466
       reposts: 1
       comments: !c |-
         Cx2AkZPLQnopb1AigACraXZhbi11cmFsb3bZItCQ0LPQsCwg0LLQvtGCINGN0YLQuCDRgNC10LHR
@@ -15971,10 +15977,10 @@
     - service: tg
       id: 1411
       published: 2026-12-20-18-01-08
-      updated: 2026-12-27-03-01-56
+      updated: 2026-12-28-08-56-19
       followers: 953
       likes: 52
-      views: 318
+      views: 348
     - service: mx
       id: '1797789673559'
       published: 2026-12-20-18-01-14
