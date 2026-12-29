@@ -18000,15 +18000,24 @@
       id: DhgRWoqmiHQ
       mediaId: '18171882571544724'
       published: 2026-12-28-19-38-11
+      updated: 2026-12-29-02-40-22
       followers: 4774
+      likes: 151
     - service: vk
       id: 3864
       published: 2026-12-28-19-38-19
+      updated: 2026-12-29-02-40-23
       followers: 1472
+      likes: 20
+      views: 149
+      reposts: 2
     - service: tg
       id: 1419
       published: 2026-12-28-19-38-25
+      updated: 2026-12-29-02-40-22
       followers: 962
+      likes: 26
+      views: 112
     - service: mx
       id: '1798486710058'
       published: 2026-12-28-19-38-30
@@ -18366,9 +18375,7 @@
 2018-11-22-three-trees-by-the-road:
   title: Three Trees by the Road
   titleRu: Три дерева у дороги
-  placement: Outdoors
-  location: Grazelands Region
-  content: store:/shots/2018-11-22-three-trees-by-the-road.png
+  placemtrees-by-the-road.png
   type: shot
   aspect: 1/1
   author: dehero
@@ -18945,6 +18952,10 @@
     - service: tg
       id: 135
       published: 2018-12-05
+      updated: 2026-12-23-23-37-22
+      likes: 2
+      views: 489
+ished: 2018-12-05
       updated: 2026-12-23-23-37-22
       likes: 2
       views: 489
